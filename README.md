@@ -35,7 +35,11 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Nov 27, 2026 · 98 pages · 36 design systems · 18 motion studies · 12 videos · 3 icon sets · 12 products.** Everything new lands here first: pages, design systems, motion studies, videos, icons and products. Each one is also listed in its own section below.
+**Updated Nov 28, 2026 · 98 pages · 36 design systems · 18 motion studies · 12 videos · 4 icon sets · 12 products.** Everything new lands here first: pages, design systems, motion studies, videos, icons and products. Each one is also listed in its own section below.
+
+<p><a href="icons/textured-mask-icons"><img src="icons/textured-mask-icons/preview.jpg" width="400" alt="Textured Mask Icons"></a></p>
+<p><b><a href="icons/textured-mask-icons">Textured Mask Icons</a></b> · <sub>ICONS · Nov 27, 2026</sub><br>Nine glossy icons cut from inline SVG masks over pure-CSS materials (a blue whirl cloud, a wooden apple, a brushed-metal robot, a velvet heart, a gold bell, a paper envelope, a lunar moon, a steel lock and a metal battery) that tilt toward the pointer, reveal a hidden detail on hover and loop it while you hold them down<br><sub>9 icons · HTML + CSS masks · inline SVG · a few lines of JavaScript for the tilt · <a href="https://instalanding.ai/icons/textured-mask-icons">Copy one live</a> · <a href="icons/textured-mask-icons/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="products/nineal-console"><img src="products/nineal-console/preview.jpg" width="400" alt="Nineal Support Agent Console"></a></p>
 <p><b><a href="products/nineal-console">Nineal Support Agent Console</a></b> · <sub>PRODUCT · Nov 27, 2026</sub><br>A soft, slate-blue console for running an AI support agent in production: a fine-tune run on a dial of twelve epochs you can pause or stop, live requests, latency, tokens and error rate, an output-tokens chart, a GPU fleet, deployments with their share of traffic and a streaming request log, all switchable between production and staging<br><sub>HTML + CSS + SVG · no libraries · 6 controls · <a href="https://instalanding.ai/products/nineal-console">Use it live</a> · <a href="products/nineal-console/index.html">Code</a></sub></p>
@@ -984,6 +988,10 @@ inlined: no video file, no install. Open `index.html` and press play, or watch t
 <!-- ICONS:START -->
 Each icon set is one HTML file with every icon, plus one standalone file per icon, so you can take a single
 icon or the set. Open any file from disk, or copy them at [instalanding.ai/icons](https://instalanding.ai/icons).
+
+<p><a href="icons/textured-mask-icons"><img src="icons/textured-mask-icons/preview.jpg" width="400" alt="Textured Mask Icons"></a></p>
+<p><b><a href="icons/textured-mask-icons">Textured Mask Icons</a></b> · <sub>icon set</sub><br>Nine glossy icons cut from inline SVG masks over pure-CSS materials (a blue whirl cloud, a wooden apple, a brushed-metal robot, a velvet heart, a gold bell, a paper envelope, a lunar moon, a steel lock and a metal battery) that tilt toward the pointer, reveal a hidden detail on hover and loop it while you hold them down<br><sub>9 icons · HTML + CSS masks · inline SVG · a few lines of JavaScript for the tilt · <a href="https://instalanding.ai/icons/textured-mask-icons">Copy one live</a> · <a href="icons/textured-mask-icons/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="icons/css-software-icons"><img src="icons/css-software-icons/preview.jpg" width="400" alt="Pure CSS Software Icons"></a></p>
 <p><b><a href="icons/css-software-icons">Pure CSS Software Icons</a></b> · <sub>icon set</sub><br>Nine software icons drawn in nothing but CSS (cloud upload, settings, terminal, code, sun, database, sync, lock and chat), white on near-black with a cyan accent, each idling on its own loop and doing its job when the pointer lands on it<br><sub>9 icons · HTML + CSS · no SVG, no JavaScript · <a href="https://instalanding.ai/icons/css-software-icons">Copy one live</a> · <a href="icons/css-software-icons/index.html">Code</a></sub></p>
