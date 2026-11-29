@@ -35,7 +35,19 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Nov 28, 2026 · 98 pages · 36 design systems · 18 motion studies · 12 videos · 4 icon sets · 12 products.** Everything new lands here first: pages, design systems, motion studies, videos, icons and products. Each one is also listed in its own section below.
+**Updated Nov 29, 2026 · 98 pages · 36 design systems · 18 motion studies · 12 videos · 4 icon sets · 15 products.** Everything new lands here first: pages, design systems, motion studies, videos, icons and products. Each one is also listed in its own section below.
+
+<p><a href="products/bento-dashboard"><img src="products/bento-dashboard/preview.jpg" width="400" alt="Bento Motion Studio Dashboard"></a></p>
+<p><b><a href="products/bento-dashboard">Bento Motion Studio Dashboard</a></b> · <sub>PRODUCT · Nov 29, 2026</sub><br>A dark bento-grid dashboard for a motion studio where every tile is a live vector scene: an AI render engine orb, a rotating top-skills ticker, a growth chart with a tracking dot, a live deliveries map, a GPU gauge that keeps moving, a speed switch, a fingerprint scanner that grants access and an Activate button, with a light theme the whole board animates into<br><sub>HTML + CSS + Canvas · vector scene engine · no libraries · 5 controls · <a href="https://instalanding.ai/products/bento-dashboard">Use it live</a> · <a href="products/bento-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/studio-dashboard"><img src="products/studio-dashboard/preview.jpg" width="400" alt="Studio Console Dashboard"></a></p>
+<p><b><a href="products/studio-dashboard">Studio Console Dashboard</a></b> · <sub>PRODUCT · Nov 28, 2026</sub><br>A soft, light studio console for listening back to masters: a dark waveform deck with a draggable playhead, live peak, loudness and listening-time cards with sparklines, a tactile transport, a big volume knob, three tone knobs over a live spectrum, stereo level meters and a filterable queue<br><sub>HTML + CSS + Canvas · no libraries · 6 controls · <a href="https://instalanding.ai/products/studio-dashboard">Use it live</a> · <a href="products/studio-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/keycap-dashboard"><img src="products/keycap-dashboard/preview.jpg" width="400" alt="Keycap Studio Dashboard"></a></p>
+<p><b><a href="products/keycap-dashboard">Keycap Studio Dashboard</a></b> · <sub>PRODUCT · Nov 28, 2026</sub><br>A dark, anodized workspace dashboard for a design team where every control is a mechanical keycap that presses down and clicks: seven keys of navigation under a sliding LED, KPI cards with sparklines, an edits-per-day chart you can scrub, component adoption bars, a recent-files table you can search, sort and select, and a live activity feed<br><sub>HTML + CSS + SVG · Web Audio · no libraries · 8 controls · <a href="https://instalanding.ai/products/keycap-dashboard">Use it live</a> · <a href="products/keycap-dashboard/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="icons/textured-mask-icons"><img src="icons/textured-mask-icons/preview.jpg" width="400" alt="Textured Mask Icons"></a></p>
 <p><b><a href="icons/textured-mask-icons">Textured Mask Icons</a></b> · <sub>ICONS · Nov 27, 2026</sub><br>Nine glossy icons cut from inline SVG masks over pure-CSS materials (a blue whirl cloud, a wooden apple, a brushed-metal robot, a velvet heart, a gold bell, a paper envelope, a lunar moon, a steel lock and a metal battery) that tilt toward the pointer, reveal a hidden detail on hover and loop it while you hold them down<br><sub>9 icons · HTML + CSS masks · inline SVG · a few lines of JavaScript for the tilt · <a href="https://instalanding.ai/icons/textured-mask-icons">Copy one live</a> · <a href="icons/textured-mask-icons/index.html">Code</a></sub></p>
@@ -1058,6 +1070,18 @@ Each product is a device or app concept in one HTML file, and every control in i
 
 <p><a href="products/nineal-console"><img src="products/nineal-console/preview.jpg" width="400" alt="Nineal Support Agent Console"></a></p>
 <p><b><a href="products/nineal-console">Nineal Support Agent Console</a></b> · <sub>web app ui</sub><br>A soft, slate-blue console for running an AI support agent in production: a fine-tune run on a dial of twelve epochs you can pause or stop, live requests, latency, tokens and error rate, an output-tokens chart, a GPU fleet, deployments with their share of traffic and a streaming request log, all switchable between production and staging<br><sub>HTML + CSS + SVG · no libraries · 6 controls · <a href="https://instalanding.ai/products/nineal-console">Use it live</a> · <a href="products/nineal-console/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/keycap-dashboard"><img src="products/keycap-dashboard/preview.jpg" width="400" alt="Keycap Studio Dashboard"></a></p>
+<p><b><a href="products/keycap-dashboard">Keycap Studio Dashboard</a></b> · <sub>web app ui</sub><br>A dark, anodized workspace dashboard for a design team where every control is a mechanical keycap that presses down and clicks: seven keys of navigation under a sliding LED, KPI cards with sparklines, an edits-per-day chart you can scrub, component adoption bars, a recent-files table you can search, sort and select, and a live activity feed<br><sub>HTML + CSS + SVG · Web Audio · no libraries · 8 controls · <a href="https://instalanding.ai/products/keycap-dashboard">Use it live</a> · <a href="products/keycap-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/studio-dashboard"><img src="products/studio-dashboard/preview.jpg" width="400" alt="Studio Console Dashboard"></a></p>
+<p><b><a href="products/studio-dashboard">Studio Console Dashboard</a></b> · <sub>web app ui</sub><br>A soft, light studio console for listening back to masters: a dark waveform deck with a draggable playhead, live peak, loudness and listening-time cards with sparklines, a tactile transport, a big volume knob, three tone knobs over a live spectrum, stereo level meters and a filterable queue<br><sub>HTML + CSS + Canvas · no libraries · 6 controls · <a href="https://instalanding.ai/products/studio-dashboard">Use it live</a> · <a href="products/studio-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/bento-dashboard"><img src="products/bento-dashboard/preview.jpg" width="400" alt="Bento Motion Studio Dashboard"></a></p>
+<p><b><a href="products/bento-dashboard">Bento Motion Studio Dashboard</a></b> · <sub>web app ui</sub><br>A dark bento-grid dashboard for a motion studio where every tile is a live vector scene: an AI render engine orb, a rotating top-skills ticker, a growth chart with a tracking dot, a live deliveries map, a GPU gauge that keeps moving, a speed switch, a fingerprint scanner that grants access and an Activate button, with a light theme the whole board animates into<br><sub>HTML + CSS + Canvas · vector scene engine · no libraries · 5 controls · <a href="https://instalanding.ai/products/bento-dashboard">Use it live</a> · <a href="products/bento-dashboard/index.html">Code</a></sub></p>
 
 <!-- PRODUCTS:END -->
 
