@@ -35,7 +35,19 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Nov 29, 2026 · 98 pages · 36 design systems · 18 motion studies · 12 videos · 4 icon sets · 15 products.** Everything new lands here first: pages, design systems, motion studies, videos, icons and products. Each one is also listed in its own section below.
+**Updated Nov 29, 2026 · 98 pages · 36 design systems · 18 motion studies · 12 videos · 4 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, videos, icons and products. Each one is also listed in its own section below.
+
+<p><a href="products/weather-dashboard"><img src="products/weather-dashboard/preview.jpg" width="400" alt="Frosted Weather Dashboard"></a></p>
+<p><b><a href="products/weather-dashboard">Frosted Weather Dashboard</a></b> · <sub>PRODUCT · Nov 29, 2026</sub><br>A warm, frosted-glass weather dashboard for four saved cities: a dark hero card with a glossy 3D weather icon that tilts with your pointer, today's highlights from feels-like to visibility, a six-day forecast, an hourly temperature curve and a sun arc with air quality, all switching city with a letter-by-letter reveal and between °C and °F<br><sub>HTML + CSS + SVG · no libraries · 5 controls · <a href="https://instalanding.ai/products/weather-dashboard">Use it live</a> · <a href="products/weather-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/sentinel-dashboard"><img src="products/sentinel-dashboard/preview.jpg" width="400" alt="Sentinel AI Agent Console"></a></p>
+<p><b><a href="products/sentinel-dashboard">Sentinel AI Agent Console</a></b> · <sub>PRODUCT · Nov 29, 2026</sub><br>A dark console for a fleet of six AI agents watched over by Sentinel, a living vector eye that follows your pointer: each agent is its own animated orb with latency and a sparkline, and pointing at one dilates the eye, names the agent and isolates its share of the GPU ring, beside an inference-throughput chart against capacity<br><sub>HTML + CSS + Canvas + SVG · vector scene engine · no libraries · 4 controls · <a href="https://instalanding.ai/products/sentinel-dashboard">Use it live</a> · <a href="products/sentinel-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/energy-dashboard"><img src="products/energy-dashboard/preview.jpg" width="400" alt="Glass Energy Usage Dashboard"></a></p>
+<p><b><a href="products/energy-dashboard">Glass Energy Usage Dashboard</a></b> · <sub>PRODUCT · Nov 29, 2026</sub><br>A frosted-glass home energy dashboard in sky blue: cost, usage, peak demand and solar offset tiles, a glowing consumption curve you scrub with a lit ball and a live readout, a day, week and month switch that morphs the curve, usage by room and a monthly budget ring, all re-counted month by month<br><sub>HTML + CSS + SVG · no libraries · 3 controls · <a href="https://instalanding.ai/products/energy-dashboard">Use it live</a> · <a href="products/energy-dashboard/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="products/bento-dashboard"><img src="products/bento-dashboard/preview.jpg" width="400" alt="Bento Motion Studio Dashboard"></a></p>
 <p><b><a href="products/bento-dashboard">Bento Motion Studio Dashboard</a></b> · <sub>PRODUCT · Nov 29, 2026</sub><br>A dark bento-grid dashboard for a motion studio where every tile is a live vector scene: an AI render engine orb, a rotating top-skills ticker, a growth chart with a tracking dot, a live deliveries map, a GPU gauge that keeps moving, a speed switch, a fingerprint scanner that grants access and an Activate button, with a light theme the whole board animates into<br><sub>HTML + CSS + Canvas · vector scene engine · no libraries · 5 controls · <a href="https://instalanding.ai/products/bento-dashboard">Use it live</a> · <a href="products/bento-dashboard/index.html">Code</a></sub></p>
@@ -1082,6 +1094,18 @@ Each product is a device or app concept in one HTML file, and every control in i
 
 <p><a href="products/bento-dashboard"><img src="products/bento-dashboard/preview.jpg" width="400" alt="Bento Motion Studio Dashboard"></a></p>
 <p><b><a href="products/bento-dashboard">Bento Motion Studio Dashboard</a></b> · <sub>web app ui</sub><br>A dark bento-grid dashboard for a motion studio where every tile is a live vector scene: an AI render engine orb, a rotating top-skills ticker, a growth chart with a tracking dot, a live deliveries map, a GPU gauge that keeps moving, a speed switch, a fingerprint scanner that grants access and an Activate button, with a light theme the whole board animates into<br><sub>HTML + CSS + Canvas · vector scene engine · no libraries · 5 controls · <a href="https://instalanding.ai/products/bento-dashboard">Use it live</a> · <a href="products/bento-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/energy-dashboard"><img src="products/energy-dashboard/preview.jpg" width="400" alt="Glass Energy Usage Dashboard"></a></p>
+<p><b><a href="products/energy-dashboard">Glass Energy Usage Dashboard</a></b> · <sub>web app ui</sub><br>A frosted-glass home energy dashboard in sky blue: cost, usage, peak demand and solar offset tiles, a glowing consumption curve you scrub with a lit ball and a live readout, a day, week and month switch that morphs the curve, usage by room and a monthly budget ring, all re-counted month by month<br><sub>HTML + CSS + SVG · no libraries · 3 controls · <a href="https://instalanding.ai/products/energy-dashboard">Use it live</a> · <a href="products/energy-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/sentinel-dashboard"><img src="products/sentinel-dashboard/preview.jpg" width="400" alt="Sentinel AI Agent Console"></a></p>
+<p><b><a href="products/sentinel-dashboard">Sentinel AI Agent Console</a></b> · <sub>web app ui</sub><br>A dark console for a fleet of six AI agents watched over by Sentinel, a living vector eye that follows your pointer: each agent is its own animated orb with latency and a sparkline, and pointing at one dilates the eye, names the agent and isolates its share of the GPU ring, beside an inference-throughput chart against capacity<br><sub>HTML + CSS + Canvas + SVG · vector scene engine · no libraries · 4 controls · <a href="https://instalanding.ai/products/sentinel-dashboard">Use it live</a> · <a href="products/sentinel-dashboard/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="products/weather-dashboard"><img src="products/weather-dashboard/preview.jpg" width="400" alt="Frosted Weather Dashboard"></a></p>
+<p><b><a href="products/weather-dashboard">Frosted Weather Dashboard</a></b> · <sub>web app ui</sub><br>A warm, frosted-glass weather dashboard for four saved cities: a dark hero card with a glossy 3D weather icon that tilts with your pointer, today's highlights from feels-like to visibility, a six-day forecast, an hourly temperature curve and a sun arc with air quality, all switching city with a letter-by-letter reveal and between °C and °F<br><sub>HTML + CSS + SVG · no libraries · 5 controls · <a href="https://instalanding.ai/products/weather-dashboard">Use it live</a> · <a href="products/weather-dashboard/index.html">Code</a></sub></p>
 
 <!-- PRODUCTS:END -->
 
