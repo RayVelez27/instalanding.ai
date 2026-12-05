@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<!--
+  Cloud sync · InstaLanding.ai · ICONS · SaaS Icons
+  Flat badge icons drawn as SVG by a small script: each loops on its own (every
+  2 s, eased) and a press anywhere on it spins its face. No libraries, no images.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloud sync · SaaS Icons</title>
+<style>
+  html, body { margin: 0; height: 100%; background: transparent; }
+  svg { display: block; width: 100vw; height: 100vh; touch-action: none; }
+  .hit { cursor: pointer; }
+</style>
+</head>
+<body>
+<svg id="stage" data-il-hover data-il-pointer viewBox="-78 -78 164 164" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+(function () {
+  'use strict';
+
+  // ---- Design tokens (taken from the compasses file) ----
+  const C = {
+    blue: '#6195cf', blueDark: '#4876a6', navy: '#3e4b5d', ink: '#2a2760',
+    gray: '#97a2a3', grayDark: '#7c8687', light: '#ecefef', mist: '#d2dada',
+    white: '#ffffff', yellow: '#e3c135', orange: '#dc9a31', red: '#c74d3f',
+  };
+  const BADGE_R = 58.43;            // 116.86 badge
+  const SHADOW = 9.56;              // offset of the flat drop shadow
+  const IDLE_SECONDS = 2;           // idle loop: one eased cycle every 2 s
+  const SPIN_SECONDS = 1;           // click: one eased 360° turn in 1 s
+
+  // cubic-bezier(.42, 0, .58, 1): the easing used by every animation
+  const ease = (() => {
+    const x1 = 0.42, y1 = 0, x2 = 0.58, y2 = 1;
+    const bez = (t, a, b) => ((1 - 3 * b + 3 * a) * t + (3 * b - 6 * a)) * t * t + 3 * a * t;
+    const d = (t, a, b) => 3 * (1 - 3 * b + 3 * a) * t * t + 2 * (3 * b - 6 * a) * t + 3 * a;
+    return (x) => {
+      if (x <= 0) return 0; if (x >= 1) return 1;
+      let t = x;
+      for (let i = 0; i < 8; i++) { const s = d(t, x1, x2); if (!s) break; t -= (bez(t, x1, x2) - x) / s; }
+      return bez(t, y1, y2);
+    };
+  })();
+
+  // ---- SVG helpers ----
+  const P = (n) => +n.toFixed(3);
+  const circle = (x, y, r, fill, extra = '') => `<circle cx="${P(x)}" cy="${P(y)}" r="${P(r)}" fill="${fill}" ${extra}/>`;
+  const ring = (r, stroke, w, extra = '') => `<circle r="${P(r)}" fill="none" stroke="${stroke}" stroke-width="${w}" ${extra}/>`;
+  const polar = (r, deg) => [r * Math.cos(deg * Math.PI / 180), r * Math.sin(deg * Math.PI / 180)];
+  const around = (n, offset, fn) => Array.from({ length: n }, (_, i) => fn(offset + i * 360 / n)).join('');
+  // small triangle at radius r pointing toward (inward=true) or away from the center
+  const tri = (r, deg, size, fill, inward = true) => {
+    const s = inward ? -1 : 1;
+    const [tx, ty] = polar(r + s * size * 0.9, deg);
+    const [ax, ay] = polar(r, deg - size * 0.75 * 57.3 / r);
+    const [bx, by] = polar(r, deg + size * 0.75 * 57.3 / r);
+    return `<path d="M${P(tx)} ${P(ty)}L${P(ax)} ${P(ay)}L${P(bx)} ${P(by)}Z" fill="${fill}"/>`;
+  };
+  // arrowhead at the clockwise end of an arc
+  const head = (r, deg, size, fill) => {
+    const [ax, ay] = polar(r - size, deg), [bx, by] = polar(r + size, deg);
+    const [tx, ty] = polar(r, deg + size * 1.5 * 57.3 / r);
+    return `<path d="M${P(ax)} ${P(ay)}L${P(bx)} ${P(by)}L${P(tx)} ${P(ty)}Z" fill="${fill}"/>`;
+  };
+  // short rounded bar pointing at the center
+  const tick = (r, deg, len, w, fill) =>
+    `<rect x="${P(r - len / 2)}" y="${P(-w / 2)}" width="${len}" height="${w}" rx="${w / 2}" fill="${fill}" transform="rotate(${deg})"/>`;
+  const arc = (r, a0, a1) => {
+    const [x0, y0] = polar(r, a0), [x1, y1] = polar(r, a1);
+    return `M${P(x0)} ${P(y0)}A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${P(x1)} ${P(y1)}`;
+  };
+  const gear = (teeth, rOut, rIn, topFrac = 0.42, rootFrac = 0.62) => {
+    const step = 360 / teeth; let d = '';
+    for (let i = 0; i < teeth; i++) {
+      const a = i * step - 90, wo = step / 2 * topFrac, wi = step / 2 * rootFrac;
+      const pts = [polar(rIn, a - wi), polar(rOut, a - wo), polar(rOut, a + wo), polar(rIn, a + wi)];
+      d += (i ? 'L' : 'M') + pts.map((p) => `${P(p[0])} ${P(p[1])}`).join('L');
+      const [nx, ny] = polar(rIn, a + step - wi);
+      d += `A${rIn} ${rIn} 0 0 1 ${P(nx)} ${P(ny)}`;
+    }
+    return d + 'Z';
+  };
+  const badge = (fill, dx = 0) =>
+    circle(SHADOW + dx, SHADOW, BADGE_R, C.light) + circle(dx, 0, BADGE_R, fill);
+
+  // ---- The six icons. Each: base (static), spin (turns on click), glyph (idle loop). ----
+  const icons = [
+    { // Cloud sync: blue badge, navy face, white/ink rings
+      name: 'Cloud sync', x: 79.9, y: 171.7,
+      base: badge(C.blue),
+      spin: ring(47.6, C.ink, 1.3, 'stroke-dasharray="2.6 2.6"') + ring(43.4, C.white, 1.8) +
+            around(8, -90, (a) => tri(43.4, a, 4.6, C.white)),
+      under: circle(0, 0, 38.73, C.navy),
+      glyph: `<g data-role="sync">
+                <path d="${arc(29, -160, -48)}" fill="none" stroke="${C.yellow}" stroke-width="4" stroke-linecap="round"/>
+                ${head(29, -48, 6, C.yellow)}
+                <path d="${arc(29, 20, 132)}" fill="none" stroke="${C.yellow}" stroke-width="4" stroke-linecap="round"/>
+                ${head(29, 132, 6, C.yellow)}
+              </g>
+              <g>
+                ${circle(-9, 3, 9, C.white)}${circle(3, -4, 12, C.white)}${circle(13, 4, 8, C.white)}
+                <rect x="-18" y="3" width="39" height="10" rx="5" fill="${C.white}"/>
+                <path d="M2 -6 L9 2 H5 V10 H-1 V2 H-5 Z" fill="${C.navy}"/>
+              </g>`,
+      idle(p, g) { g.sync.setAttribute('transform', `rotate(${P(360 * p)})`); },
+    },
+    { // Analytics: gray badge, navy ring with dots, light face, bar chart
+      name: 'Analytics', x: 245.2, y: 171.7,
+      base: badge(C.gray, -0.35) + circle(2.81, 2.81, 40.39, C.grayDark) + circle(0, 0, 40.39, C.navy),
+      spin: around(4, -90, (a) => tick(49.4, a, 7, 2.6, C.white)) + around(4, -45, (a) => {
+              const [x, y] = polar(49.4, a); return circle(x, y, 1.6, C.white); }) +
+            around(8, -90, (a) => { const [x, y] = polar(35.55, a); return circle(x, y, 1.65, C.blue); }),
+      under: circle(0, 0, 31.45, C.light),
+      glyph: `<rect x="-19" y="15" width="38" height="2.2" rx="1.1" fill="${C.mist}"/>
+              <rect data-role="b0" x="-15.5" width="8" rx="1.6" fill="${C.blue}"/>
+              <rect data-role="b1" x="-4" width="8" rx="1.6" fill="${C.navy}"/>
+              <rect data-role="b2" x="7.5" width="8" rx="1.6" fill="${C.red}"/>`,
+      idle(p, g) {
+        [[13, 0], [21, 2.1], [16, 4.2]].forEach(([h, ph], i) => {
+          const v = h + 6 * Math.sin(2 * Math.PI * p + ph);
+          g['b' + i].setAttribute('y', P(15 - v)); g['b' + i].setAttribute('height', P(v));
+        });
+      },
+    },
+    { // Settings: gray badge, light face, faceted blue gear
+      name: 'Settings', x: 410.5, y: 171.7,
+      base: badge(C.gray) + circle(2.02, 2.01, 40.39, C.grayDark),
+      spin: around(4, -90, (a) => tick(49.4, a, 7, 2.6, C.white)) + around(4, -45, (a) => {
+              const [x, y] = polar(49.4, a); return circle(x, y, 1.6, C.white); }),
+      under: circle(0, 0, 40.39, C.light),
+      glyph: `<g data-role="gear">
+                <path d="${gear(8, 29, 22)}" fill="${C.blue}"/>
+                <path d="${gear(8, 29, 22)}" fill="${C.blueDark}" clip-path="url(#half)"/>
+                ${circle(0, 0, 11, C.light)}${circle(0, 0, 5, C.navy)}
+              </g>`,
+      idle(p, g) { g.gear.setAttribute('transform', `rotate(${P(90 * p)})`); },
+    },
+    { // Security: gray badge, light ring, yellow face, navy lock
+      name: 'Security', x: 79.9, y: 318.7,
+      base: badge(C.gray, -0.35) + circle(0, 0, 43.53, C.light),
+      spin: '',
+      under: circle(0, 0, 40.39, C.yellow) + `<g data-role="ticks">${around(8, -90, (a) => tick(35, a, 7, 2.6, C.white))}</g>`,
+      glyph: `${circle(0, 2, 17.6, C.orange, 'data-role="halo"')}
+              <path d="M-8.5 -3 V-9 A8.5 8.5 0 0 1 8.5 -9 V-3" fill="none" stroke="${C.navy}" stroke-width="4.6"/>
+              <rect x="-14" y="-4" width="28" height="22" rx="4" fill="${C.navy}"/>
+              ${circle(0, 5, 3.4, C.yellow)}<rect x="-1.4" y="6" width="2.8" height="6.5" rx="1.2" fill="${C.yellow}"/>`,
+      idle(p, g) {
+        const s = Math.sin(Math.PI * p);
+        g.halo.setAttribute('r', P(17.6 + 4 * s));
+        g.halo.setAttribute('opacity', P(1 - 0.35 * s));
+      },
+    },
+    { // Notifications: navy badge, white ring, yellow markers, white bell
+      name: 'Notifications', x: 245.2, y: 318.7,
+      base: badge(C.navy),
+      spin: ring(37.2, C.white, 2.6) + around(4, -90, (a) => tri(37.2, a, 6.5, C.yellow)) +
+            around(4, -90, (a) => tick(49.4, a, 7, 2.6, C.white)) + around(4, -45, (a) => {
+              const [x, y] = polar(49.4, a); return circle(x, y, 1.6, C.white); }),
+      under: '',
+      glyph: `<g data-role="bell">
+                ${circle(0, -20, 3, C.white)}
+                <path d="M0 -18 C-9 -18 -13.5 -11 -13.5 -3 V5 L-18.5 11 H18.5 L13.5 5 V-3 C13.5 -11 9 -18 0 -18 Z" fill="${C.white}"/>
+                ${circle(0, 13, 4.2, C.white)}
+              </g>
+              ${circle(11, -12, 6.2, C.red, `stroke="${C.navy}" stroke-width="2.6"`)}`,
+      idle(p, g) { g.bell.setAttribute('transform', `rotate(${P(14 * Math.sin(2 * Math.PI * p))} 0 -20)`); },
+    },
+    { // Messages: blue badge, yellow arcs, dashed ring, white face, red bubble
+      name: 'Messages', x: 410.5, y: 318.7,
+      base: badge(C.blue),
+      spin: around(4, -90, (a) => `<path d="${arc(46, a + 14, a + 76)}" fill="none" stroke="${C.yellow}" stroke-width="3.2" stroke-linecap="round"/>`) +
+            around(4, -90, (a) => { const [x, y] = polar(46, a); return circle(x, y, 2.2, C.white); }) +
+            ring(39.5, C.white, 2, 'stroke-dasharray="2.4 3"') + around(4, -90, (a) => tri(33, a, 4.4, C.navy, false)),
+      under: circle(0, 0, 33, C.navy) + circle(0, 0, 30.11, C.white),
+      glyph: `<path d="M-11 -15 H11 A9 9 0 0 1 20 -6 V2 A9 9 0 0 1 11 11 H-4 L-14 19 L-12 11 A9 9 0 0 1 -20 2 V-6 A9 9 0 0 1 -11 -15 Z" fill="${C.red}"/>
+              ${circle(-8, -2, 2.8, C.white, 'data-role="d0"')}${circle(0, -2, 2.8, C.white, 'data-role="d1"')}${circle(8, -2, 2.8, C.white, 'data-role="d2"')}`,
+      idle(p, g) {
+        for (let i = 0; i < 3; i++) {
+          const v = Math.max(0, Math.sin(2 * Math.PI * p - i * 0.9));
+          g['d' + i].setAttribute('cy', P(-2 - 3.2 * v));
+        }
+      },
+    },
+  ];
+
+  // ---- This file holds one icon ----
+  icons.splice(0, icons.length, ...icons.filter((ic) => ic.name === 'Cloud sync'));
+  icons[0].x = 0; icons[0].y = 0;
+
+  // ---- Build the scene ----
+  const stage = document.getElementById('stage');
+  let markup = `<defs><clipPath id="half"><path d="M-40 -40 L40 40 L-40 40 Z"/></clipPath></defs>
+                `;
+  icons.forEach((ic, i) => {
+    markup += `<g transform="translate(${ic.x} ${ic.y})" role="img" aria-label="${ic.name}">
+      <title>${ic.name}</title>
+      ${ic.base}
+      <g data-spin="${i}">${ic.under}${ic.spin}</g>
+      ${ic.glyph}
+      <circle class="hit" data-hit="${i}" cx="4" cy="4" r="63" fill="transparent"/>
+    </g>`;
+  });
+  stage.innerHTML = markup;
+  icons.forEach((ic, i) => {
+    ic.spinEl = stage.querySelector(`[data-spin="${i}"]`);
+    ic.parts = {};
+    stage.querySelectorAll(`[aria-label="${ic.name}"] [data-role]`).forEach((el) => (ic.parts[el.dataset.role] = el));
+    ic.spinStart = null;
+  });
+
+  // ---- Interaction: click spins the face once (ignored while spinning) ----
+  stage.addEventListener('pointerdown', (e) => {
+    const ic = icons[0];
+    if (ic.spinStart === null) ic.spinStart = performance.now();
+  });
+
+  // ---- Loop ----
+  const t0 = performance.now();
+  function frame(now) {
+    const p = ease(((now - t0) / 1000 / IDLE_SECONDS) % 1);
+    for (const ic of icons) {
+      ic.idle(p, ic.parts);
+      let a = 0;
+      if (ic.spinStart !== null) {
+        const k = (now - ic.spinStart) / 1000 / SPIN_SECONDS;
+        if (k >= 1) ic.spinStart = null; else a = 360 * ease(k);
+      }
+      ic.spinEl.setAttribute('transform', a ? `rotate(${P(a)})` : '');
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

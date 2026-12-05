@@ -1,0 +1,96 @@
+/* InstaLanding design system · Hyperlink · hyperlink@1.0.0
+   Extracted from a retro-desktop forum kit (no library template)
+   Fonts (Google Fonts): Press Start 2P, Silkscreen 700, Pixelify Sans 700
+   Icons: Phosphor (MIT), inlined as the #hk-defs SVG sprite */
+:root {
+  /* Color · core */
+  --hk-paper: #F9F9F9;
+  --hk-ink: #435E99;
+  --hk-blue: #87A8D4;
+  --hk-blue-deep: #648AE3;
+  --hk-pink: #FFE0EF;
+  --hk-pink-deep: #F77779;
+  --hk-mint: #BCE0D0;
+  --hk-mint-deep: #63A88A;
+  --hk-page: #DDDDDD;
+
+  /* Color · overlays */
+  --hk-sheen: rgba(240, 240, 240, .25);
+  --hk-sheen-hi: rgba(240, 240, 240, .35);
+  --hk-grid-line: rgba(240, 240, 240, .1);
+
+  /* Type · families */
+  --hk-font-pixel: "Press Start 2P", ui-monospace, monospace;
+  --hk-font-title: "Silkscreen", "Press Start 2P", monospace;
+  --hk-font-sub: "Pixelify Sans", "Silkscreen", sans-serif;
+
+  /* Type · scale */
+  --hk-display: 68px;
+  --hk-display-sm: 51px;
+  --hk-shout: 34px;
+  --hk-section: 30px;
+  --hk-stat: 24px;
+  --hk-title-sm: 22px;
+  --hk-menu: 16px;
+  --hk-sub: 15px;
+  --hk-ui: 8px;
+
+  /* Shape · radii */
+  --hk-r-window: 35px;
+  --hk-r-tile: 20px;
+  --hk-r-row: 16px;
+  --hk-r-btn: 14px;
+  --hk-r-bubble: 14px;
+  --hk-r-field: 12px;
+  --hk-r-chip: 10px;
+  --hk-r-swatch: 9px;
+  --hk-r-tail: 2px;
+
+  /* Shape · borders */
+  --hk-border: 2px;
+
+  /* Depth · hard drops */
+  --hk-shadow-window: 7px 7px 0 -4px var(--hk-blue-deep), 7px 7px 0 -2px var(--hk-ink);
+  --hk-shadow-tile: 4px 4px 0 -2px var(--hk-blue-deep), 4px 4px 0 var(--hk-ink);
+  --hk-shadow-btn: 3px 3px 0 var(--hk-ink);
+  --hk-shadow-btn-hover: 4px 4px 0 var(--hk-ink);
+  --hk-shadow-note: 4px 4px 0 var(--hk-ink);
+  --hk-shadow-bar: 0 4px 0 -2px var(--hk-blue);
+
+  /* Pattern · wallpaper */
+  --hk-wallpaper: linear-gradient(to top, transparent, var(--hk-sheen)), linear-gradient(to right, transparent 19px, var(--hk-grid-line) 19px), linear-gradient(to bottom, transparent 19px, var(--hk-grid-line) 19px), var(--hk-blue);
+  --hk-wallpaper-size: 100% 100%, 20px 20px, 20px 20px;
+
+  /* Art · render */
+  --hk-render: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 30' shape-rendering='crispEdges'%3E%3Cpath fill='%23435E99' d='M2 1h2v1h-2zM16 1h2v1h-2zM2 2h1v1h-1zM4 2h1v1h-1zM15 2h1v1h-1zM17 2h1v1h-1zM2 3h1v1h-1zM5 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM1 4h1v1h-1zM5 4h10v1h-10zM18 4h1v1h-1zM1 5h1v1h-1zM18 5h1v1h-1zM0 6h1v1h-1zM19 6h1v1h-1zM0 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM3 8h2v1h-2zM15 8h2v1h-2zM19 8h1v1h-1zM0 9h1v1h-1zM3 9h2v1h-2zM15 9h2v1h-2zM19 9h1v1h-1zM0 10h1v1h-1zM19 10h1v1h-1zM0 11h1v1h-1zM19 11h1v1h-1zM0 12h1v1h-1zM8 12h1v1h-1zM11 12h1v1h-1zM19 12h1v1h-1zM1 13h1v1h-1zM9 13h2v1h-2zM18 13h1v1h-1zM2 14h2v1h-2zM16 14h2v1h-2zM4 15h12v1h-12zM4 16h1v1h-1zM15 16h1v1h-1zM3 17h1v1h-1zM16 17h1v1h-1zM2 18h1v1h-1zM17 18h1v1h-1zM2 19h1v1h-1zM5 19h1v1h-1zM14 19h1v1h-1zM17 19h1v1h-1zM2 20h1v1h-1zM5 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM2 21h1v1h-1zM5 21h1v1h-1zM14 21h1v1h-1zM17 21h1v1h-1zM2 22h1v1h-1zM5 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM2 23h1v1h-1zM5 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM2 24h4v1h-4zM14 24h4v1h-4zM3 25h1v1h-1zM16 25h1v1h-1zM3 26h1v1h-1zM16 26h1v1h-1zM3 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM16 27h1v1h-1zM3 28h6v1h-6zM11 28h6v1h-6z'/%3E%3Cpath fill='%23F9F9F9' d='M2 4h1v1h-1zM17 4h1v1h-1zM2 5h16v1h-16zM1 6h18v1h-18zM1 7h18v1h-18zM1 8h2v1h-2zM5 8h10v1h-10zM17 8h2v1h-2zM1 9h2v1h-2zM5 9h10v1h-10zM17 9h2v1h-2zM1 10h18v1h-18zM1 11h1v1h-1zM4 11h5v1h-5zM11 11h5v1h-5zM18 11h1v1h-1zM1 12h7v1h-7zM9 12h2v1h-2zM12 12h7v1h-7zM2 13h7v1h-7zM11 13h7v1h-7zM4 14h12v1h-12zM3 23h2v1h-2zM15 23h2v1h-2zM4 27h4v1h-4zM12 27h4v1h-4z'/%3E%3Cpath fill='%23F77779' d='M3 2h1v1h-1zM16 2h1v1h-1zM3 3h2v1h-2zM15 3h2v1h-2zM3 4h2v1h-2zM15 4h2v1h-2zM9 11h2v1h-2zM7 20h2v1h-2zM11 20h2v1h-2zM7 21h6v1h-6zM8 22h4v1h-4zM9 23h2v1h-2z'/%3E%3Cpath fill='%23F7A3B5' d='M2 11h2v1h-2zM16 11h2v1h-2z'/%3E%3Cpath fill='%23648AE3' d='M5 16h10v1h-10zM4 17h12v1h-12zM3 18h14v1h-14zM3 19h2v1h-2zM6 19h8v1h-8zM15 19h2v1h-2zM3 20h2v1h-2zM6 20h1v1h-1zM9 20h2v1h-2zM13 20h1v1h-1zM15 20h2v1h-2zM3 21h2v1h-2zM6 21h1v1h-1zM13 21h1v1h-1zM15 21h2v1h-2zM3 22h2v1h-2zM6 22h2v1h-2zM12 22h2v1h-2zM15 22h2v1h-2zM6 23h3v1h-3zM11 23h3v1h-3zM6 24h8v1h-8zM4 25h12v1h-12zM4 26h12v1h-12zM9 27h2v1h-2z'/%3E%3C/svg%3E");
+
+  /* Motion · easing */
+  --hk-step: steps(2);
+  --hk-sway: ease-in-out;
+
+  /* Motion · durations */
+  --hk-dur-press: .12s;
+  --hk-dur-hover: .15s;
+  --hk-dur-toggle: .2s;
+  --hk-dur-pop: .25s;
+  --hk-dur-out: .3s;
+  --hk-dur-flash: .35s;
+  --hk-dur-wiggle: .45s;
+  --hk-dur-eq: .7s;
+  --hk-dur-beat: .8s;
+  --hk-dur-typing: .9s;
+  --hk-dur-caret: 1s;
+  --hk-dur-bob: 1s;
+  --hk-dur-alert: 1.2s;
+  --hk-dur-badge: 5s;
+  --hk-dur-marquee: 9s;
+  --hk-dur-ticker: 30s;
+
+  /* Space · layout */
+  --hk-ad-w: 480px;
+  --hk-ad-h: 580px;
+  --hk-pad-ad: 45px;
+  --hk-pad-window: 20px;
+  --hk-grid-gap-y: 35px;
+  --hk-grid-gap-x: 30px;
+}

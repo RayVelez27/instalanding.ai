@@ -59,6 +59,12 @@ Live, with slow motion and live knobs: https://instalanding.ai/motion
 images and sound inlined and no video file. Read its README.md for what it is and its credits; open
 `index.html` to watch it. Live: https://instalanding.ai/videos
 
+## Games
+
+`games/<slug>/` holds small browser games: one HTML file each, with art, sound and every control
+inlined. Its README.md lists the controls and what each does; keep any **Built on** notes. Open
+`index.html` to play. Live: https://instalanding.ai/games
+
 ## Icons
 
 `icons/<slug>/` holds animated icon sets: `index.html` shows every icon, and each icon also has its

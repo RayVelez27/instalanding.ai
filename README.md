@@ -25,17 +25,70 @@ that drive it, and the one-shot prompt that builds it. See [Motion](#motion).
 <!-- MOTION-INTRO -->
 
 Plus **videos** — short pieces that render live in the browser, sound and all, with no video file —
+**games**: small browser games you can play right here, art, sound and every control in one file —
 **icons**: animated icon sets where every icon is its own file to copy — and **products**: device
 and app concepts you can actually operate, every control wired. See [Videos](#videos),
-[Icons](#icons) and [Products](#products).
+[Games](#games), [Icons](#icons) and [Products](#products).
 <!-- VIDEOS-PRODUCTS-INTRO -->
 
-Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, **[instalanding.ai/systems](https://instalanding.ai/systems)**, **[instalanding.ai/motion](https://instalanding.ai/motion)**, **[instalanding.ai/videos](https://instalanding.ai/videos)**, **[instalanding.ai/icons](https://instalanding.ai/icons)** and **[instalanding.ai/products](https://instalanding.ai/products)**.
+Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, **[instalanding.ai/systems](https://instalanding.ai/systems)**, **[instalanding.ai/motion](https://instalanding.ai/motion)**, **[instalanding.ai/videos](https://instalanding.ai/videos)**, **[instalanding.ai/games](https://instalanding.ai/games)**, **[instalanding.ai/icons](https://instalanding.ai/icons)** and **[instalanding.ai/products](https://instalanding.ai/products)**.
 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Nov 29, 2026 · 98 pages · 36 design systems · 18 motion studies · 12 videos · 4 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, videos, icons and products. Each one is also listed in its own section below.
+**Updated Dec 5, 2026 · 98 pages · 37 design systems · 18 motion studies · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, videos, games, icons and products. Each one is also listed in its own section below.
+
+<p><a href="games/the-keeper-below"><img src="games/the-keeper-below/preview.jpg" width="400" alt="The Keeper Below"></a></p>
+<p><b><a href="games/the-keeper-below">The Keeper Below</a></b> · <sub>GAME · Dec 5, 2026</sub><br>A quiet pixel-art descent in a raycast 3D dungeon: walk a caped wanderer with a swinging lantern down through torchlit stone halls, gather the embers glowing in the dark, and reach the old skull that keeps the bottom, whose words change with how many embers you carried, with a minimap of where you've been and your time kept<br><sub>Canvas 2D raycaster with per-pixel lantern and torch light · pixel-art sprites · procedural Web Audio · no libraries · 7 controls · <a href="https://instalanding.ai/games/the-keeper-below">Play it live</a> · <a href="games/the-keeper-below/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/skull-and-mouse"><img src="games/skull-and-mouse/preview.jpg" width="400" alt="Skull &amp; Mouse"></a></p>
+<p><b><a href="games/skull-and-mouse">Skull &amp; Mouse</a></b> · <sub>GAME · Dec 5, 2026</sub><br>A moody hand-drawn arcade catch on a dark grainy field: steer a little mouse along the ground under an old horned skull whose eye reacts when a red leaf is close, catch the pale leaves and dodge the red ones as they sway down, faster and redder every fifteen seconds, with a script-lettered title menu and your best score kept<br><sub>Decoded Rive artwork and title menu · Canvas 2D · film grain · no libraries · 5 controls · <a href="https://instalanding.ai/games/skull-and-mouse">Play it live</a> · <a href="games/skull-and-mouse/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/thaw-the-cube"><img src="games/thaw-the-cube/preview.jpg" width="400" alt="Thaw the Cube"></a></p>
+<p><b><a href="games/thaw-the-cube">Thaw the Cube</a></b> · <sub>GAME · Dec 5, 2026</sub><br>A ray-traced puzzle against the clock: Pipit, a round tangerine bird, is frozen in a block of glassy ice, and you turn the cube so the sun rays melt every face three times, keeping fully melted faces away from the sun and blocking the frost, across levels that get faster, with three lives and your best score kept<br><sub>WebGL2 ray-traced ice (refraction, Fresnel, glints) · embedded GLB model in a BVH · Web Audio · no libraries · 6 controls · <a href="https://instalanding.ai/games/thaw-the-cube">Play it live</a> · <a href="games/thaw-the-cube/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="icons/saas-icons"><img src="icons/saas-icons/preview.jpg" width="400" alt="SaaS Icons"></a></p>
+<p><b><a href="icons/saas-icons">SaaS Icons</a></b> · <sub>ICONS · Dec 5, 2026</sub><br>Six flat badge icons for SaaS dashboards and settings screens (cloud sync, analytics, settings, security, notifications and messages), each a round dial in blue, slate, gray and mustard with a soft offset shadow, its glyph looping on its own and its face spinning a full turn when clicked<br><sub>6 icons · Inline SVG built by a small script · requestAnimationFrame · no libraries, no images · <a href="https://instalanding.ai/icons/saas-icons">Copy one live</a> · <a href="icons/saas-icons/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/fetch-run"><img src="games/fetch-run/preview.jpg" width="400" alt="Fetch Run"></a></p>
+<p><b><a href="games/fetch-run">Fetch Run</a></b> · <sub>GAME · Dec 4, 2026</sub><br>A cheerful top-down arcade drive down a painted forest road: steer a purple car with a dog hanging out of the window, scoop up the tennis balls it spots, chase golden ones and streak multipliers, and dodge the oncoming traffic across rounds that get faster, with three paw-print lives and your best score kept<br><sub>Decoded Rive scene and cars · Canvas 2D · inline MP3 and Web Audio · no libraries · 5 controls · <a href="https://instalanding.ai/games/fetch-run">Play it live</a> · <a href="games/fetch-run/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/night-house"><img src="games/night-house/preview.jpg" width="400" alt="Night House: Orb Hunt"></a></p>
+<p><b><a href="games/night-house">Night House: Orb Hunt</a></b> · <sub>GAME · Dec 3, 2026</sub><br>A cosy night-time explore in a cutaway CSS 3D house: walk a rigged cartoon hero through the living room, kitchen, bedroom and garden, with a follow camera that tilts toward your pointer, fireflies, a glowing pool and lamps, and eight floating orbs to find<br><sub>HTML + CSS 3D transforms · decoded Rive character on WebGL · procedural walk cycle · no libraries · 5 controls · <a href="https://instalanding.ai/games/night-house">Play it live</a> · <a href="games/night-house/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/corgi-pilot"><img src="games/corgi-pilot/preview.jpg" width="400" alt="Corgi Pilot"></a></p>
+<p><b><a href="games/corgi-pilot">Corgi Pilot</a></b> · <sub>GAME · Dec 3, 2026</sub><br>A cosy 3D flight down a low-poly cherry-blossom road: pick one of four corgi pilots, take the stick of their toy biplane and fly through all 24 glowing petals against the clock, with swaying trees, falling blossom, smoke puffs, a tilt-shift diorama look and your best run remembered<br><sub>HTML + CSS + three.js 0.170 (WebGL) · bloom + tilt-shift · Web Audio · everything generated in code · 9 controls · <a href="https://instalanding.ai/games/corgi-pilot">Play it live</a> · <a href="games/corgi-pilot/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/lighthouse"><img src="games/lighthouse/preview.jpg" width="400" alt="Lighthouse: Pack the Island"></a></p>
+<p><b><a href="games/lighthouse">Lighthouse: Pack the Island</a></b> · <sub>GAME · Dec 2, 2026</sub><br>A cosy stacking puzzle on a tiny island at sunset: drop houses, sheds, towers, glasshouses, windmills and gardens into a 14 by 16 grid before the two-and-a-half-minute day runs out, fill whole rows to string up festoon lights, and stack house, shed, house, shed into a lone column to raise a lighthouse whose beam sweeps the sea, while the sky turns gold, rose and starry and every window lights up<br><sub>HTML + CSS + Canvas 2D · procedural buildings · water reflections · Web Audio · no libraries · 7 controls · <a href="https://instalanding.ai/games/lighthouse">Play it live</a> · <a href="games/lighthouse/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="icons/ecommerce-illustrations"><img src="icons/ecommerce-illustrations/preview.jpg" width="400" alt="Animated E-commerce Illustrations"></a></p>
+<p><b><a href="icons/ecommerce-illustrations">Animated E-commerce Illustrations</a></b> · <sub>ICONS · Dec 2, 2026</sub><br>Eight flat, hand-drawn shopping and money scenes on soft pastel blobs (a shopping basket, a piggy bank, a wallet, credit cards, a bank, a paper shopping bag, a barcode scanner and a shopping cart), each looping its own little story for checkout pages, empty states and fintech onboarding<br><sub>8 icons · Decoded Rive · Canvas 2D · bones and trim paths · no libraries · <a href="https://instalanding.ai/icons/ecommerce-illustrations">Copy one live</a> · <a href="icons/ecommerce-illustrations/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="icons/faux-3d-game-icons"><img src="icons/faux-3d-game-icons/preview.jpg" width="400" alt="Faux 3D Game Icons"></a></p>
+<p><b><a href="icons/faux-3d-game-icons">Faux 3D Game Icons</a></b> · <sub>ICONS · Dec 2, 2026</sub><br>Six chunky game-reward icons drawn flat but moving as if in 3D (a gold skull coin, a jewelled crown, a faceted diamond, a red heart, a bone-white skull and a gold star), each turning, rocking or spinning in its own loop and bobbing above a soft coloured glow on a dark field<br><sub>6 icons · Decoded Rive · Canvas 2D · no libraries · <a href="https://instalanding.ai/icons/faux-3d-game-icons">Copy one live</a> · <a href="icons/faux-3d-game-icons/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="systems/hyperlink"><img src="systems/hyperlink/preview.jpg" width="400" alt="Hyperlink design system"></a></p>
+<p><b><a href="systems/hyperlink">Hyperlink</a></b> · <sub>DESIGN SYSTEM · Dec 2, 2026</sub><br>A pastel desktop OS for communities: periwinkle wallpaper, paper windows with hard two-step drops, 8px pixel caps and outlined pixel titles<br><sub>23 components · 67 tokens · from a standalone file</sub></p>
+<br>
+
+<p><a href="games/sky-dreams"><img src="games/sky-dreams/preview.jpg" width="400" alt="Sky Dreams"></a></p>
+<p><b><a href="games/sky-dreams">Sky Dreams</a></b> · <sub>GAME · Dec 1, 2026</sub><br>An endless neon leap across a red city of black monoliths: steer from platform to platform as the speed builds, land dead centre to grow a streak and a score multiplier up to ×10, grab floating orbs in mid-air and drift through seven dream zones, from Back to the Red to Blood Moon, every 350 m, all glowing with bloom and its own synth sound<br><sub>HTML + CSS + Canvas 2D · bloom post-processing · Web Audio · no libraries · 5 controls · <a href="https://instalanding.ai/games/sky-dreams">Play it live</a> · <a href="games/sky-dreams/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/vespa-city"><img src="games/vespa-city/preview.jpg" width="400" alt="Vespa Ride: City"></a></p>
+<p><b><a href="games/vespa-city">Vespa Ride: City</a></b> · <sub>GAME · Nov 30, 2026</sub><br>A side-scrolling scooter game in flat yellow and ink: book a rider from the animated intro, weave through three lanes of traffic, cones and potholes, pick riders up on the sidewalk and drop them off before your 75-second shift runs out, with every drop-off paying a fare, a fast-ride bonus and 14 more seconds, sound included and your best shift remembered<br><sub>HTML + CSS + Canvas · vector scene engine · Web Audio · no libraries · 6 controls · <a href="https://instalanding.ai/games/vespa-city">Play it live</a> · <a href="games/vespa-city/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="products/weather-dashboard"><img src="products/weather-dashboard/preview.jpg" width="400" alt="Frosted Weather Dashboard"></a></p>
 <p><b><a href="products/weather-dashboard">Frosted Weather Dashboard</a></b> · <sub>PRODUCT · Nov 29, 2026</sub><br>A warm, frosted-glass weather dashboard for four saved cities: a dark hero card with a glossy 3D weather icon that tilts with your pointer, today's highlights from feels-like to visibility, a six-day forecast, an hourly temperature curve and a sun arc with air quality, all switching city with a letter-by-letter reveal and between °C and °F<br><sub>HTML + CSS + SVG · no libraries · 5 controls · <a href="https://instalanding.ai/products/weather-dashboard">Use it live</a> · <a href="products/weather-dashboard/index.html">Code</a></sub></p>
@@ -728,6 +781,10 @@ Each system is extracted from one of the pages above. Open `specimen.html` to se
 link the system's CSS to use it, or explore it live with a token playground at
 [instalanding.ai/systems](https://instalanding.ai/systems).
 
+<p><a href="systems/hyperlink"><img src="systems/hyperlink/preview.jpg" width="400" alt="Hyperlink design system"></a></p>
+<p><b><a href="systems/hyperlink">Hyperlink</a></b> · <sub><code>hyperlink@1.0.0</code></sub><br>A pastel desktop OS for communities: periwinkle wallpaper, paper windows with hard two-step drops, 8px pixel caps and outlined pixel titles<br><sub>23 components · 67 tokens · from a standalone file</sub></p>
+<br>
+
 <p><a href="systems/kind-swarm"><img src="systems/kind-swarm/preview.jpg" width="400" alt="Kind Swarm design system"></a></p>
 <p><b><a href="systems/kind-swarm">Kind Swarm</a></b> · <sub><code>kind-swarm@1.0.0</code></sub><br>Loud neo-brutalism: stencil type, op-art rings, hard shadows and animoji<br><sub>14 components · 89 tokens · from <a href="pages/social-work-agent-swarm-landing-page">Social Work Agent Swarm Landing Page</a></sub></p>
 <br>
@@ -1007,11 +1064,66 @@ inlined: no video file, no install. Open `index.html` and press play, or watch t
 <p><b><a href="videos/brand-identity">Brand Identity</a></b> · <sub>0:15</sub><br>A 15-second wordless brand reel: lime cards for type, palette, a cube, a face and a grid pop, flip and shatter under a moving camera, then gather into one identity board with its pieces in orbit<br><sub>Decoded Rive · Canvas 2D · soundtrack · <a href="https://instalanding.ai/videos/brand-identity">Watch</a> · <a href="videos/brand-identity/index.html">Code</a></sub></p>
 <!-- VIDEOS:END -->
 
+## Games
+
+<!-- GAMES:START -->
+Each game is one HTML file with its art, sound and every control inlined: no install, no build
+step. Open `index.html` and play, or play them at [instalanding.ai/games](https://instalanding.ai/games).
+
+<p><a href="games/the-keeper-below"><img src="games/the-keeper-below/preview.jpg" width="400" alt="The Keeper Below"></a></p>
+<p><b><a href="games/the-keeper-below">The Keeper Below</a></b> · <sub>exploration game</sub><br>A quiet pixel-art descent in a raycast 3D dungeon: walk a caped wanderer with a swinging lantern down through torchlit stone halls, gather the embers glowing in the dark, and reach the old skull that keeps the bottom, whose words change with how many embers you carried, with a minimap of where you've been and your time kept<br><sub>Canvas 2D raycaster with per-pixel lantern and torch light · pixel-art sprites · procedural Web Audio · no libraries · 7 controls · <a href="https://instalanding.ai/games/the-keeper-below">Play it live</a> · <a href="games/the-keeper-below/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/skull-and-mouse"><img src="games/skull-and-mouse/preview.jpg" width="400" alt="Skull &amp; Mouse"></a></p>
+<p><b><a href="games/skull-and-mouse">Skull &amp; Mouse</a></b> · <sub>arcade catch game</sub><br>A moody hand-drawn arcade catch on a dark grainy field: steer a little mouse along the ground under an old horned skull whose eye reacts when a red leaf is close, catch the pale leaves and dodge the red ones as they sway down, faster and redder every fifteen seconds, with a script-lettered title menu and your best score kept<br><sub>Decoded Rive artwork and title menu · Canvas 2D · film grain · no libraries · 5 controls · <a href="https://instalanding.ai/games/skull-and-mouse">Play it live</a> · <a href="games/skull-and-mouse/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/thaw-the-cube"><img src="games/thaw-the-cube/preview.jpg" width="400" alt="Thaw the Cube"></a></p>
+<p><b><a href="games/thaw-the-cube">Thaw the Cube</a></b> · <sub>3d puzzle game</sub><br>A ray-traced puzzle against the clock: Pipit, a round tangerine bird, is frozen in a block of glassy ice, and you turn the cube so the sun rays melt every face three times, keeping fully melted faces away from the sun and blocking the frost, across levels that get faster, with three lives and your best score kept<br><sub>WebGL2 ray-traced ice (refraction, Fresnel, glints) · embedded GLB model in a BVH · Web Audio · no libraries · 6 controls · <a href="https://instalanding.ai/games/thaw-the-cube">Play it live</a> · <a href="games/thaw-the-cube/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/fetch-run"><img src="games/fetch-run/preview.jpg" width="400" alt="Fetch Run"></a></p>
+<p><b><a href="games/fetch-run">Fetch Run</a></b> · <sub>arcade driving game</sub><br>A cheerful top-down arcade drive down a painted forest road: steer a purple car with a dog hanging out of the window, scoop up the tennis balls it spots, chase golden ones and streak multipliers, and dodge the oncoming traffic across rounds that get faster, with three paw-print lives and your best score kept<br><sub>Decoded Rive scene and cars · Canvas 2D · inline MP3 and Web Audio · no libraries · 5 controls · <a href="https://instalanding.ai/games/fetch-run">Play it live</a> · <a href="games/fetch-run/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/night-house"><img src="games/night-house/preview.jpg" width="400" alt="Night House: Orb Hunt"></a></p>
+<p><b><a href="games/night-house">Night House: Orb Hunt</a></b> · <sub>exploration game</sub><br>A cosy night-time explore in a cutaway CSS 3D house: walk a rigged cartoon hero through the living room, kitchen, bedroom and garden, with a follow camera that tilts toward your pointer, fireflies, a glowing pool and lamps, and eight floating orbs to find<br><sub>HTML + CSS 3D transforms · decoded Rive character on WebGL · procedural walk cycle · no libraries · 5 controls · <a href="https://instalanding.ai/games/night-house">Play it live</a> · <a href="games/night-house/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/corgi-pilot"><img src="games/corgi-pilot/preview.jpg" width="400" alt="Corgi Pilot"></a></p>
+<p><b><a href="games/corgi-pilot">Corgi Pilot</a></b> · <sub>3d flying game</sub><br>A cosy 3D flight down a low-poly cherry-blossom road: pick one of four corgi pilots, take the stick of their toy biplane and fly through all 24 glowing petals against the clock, with swaying trees, falling blossom, smoke puffs, a tilt-shift diorama look and your best run remembered<br><sub>HTML + CSS + three.js 0.170 (WebGL) · bloom + tilt-shift · Web Audio · everything generated in code · 9 controls · <a href="https://instalanding.ai/games/corgi-pilot">Play it live</a> · <a href="games/corgi-pilot/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/lighthouse"><img src="games/lighthouse/preview.jpg" width="400" alt="Lighthouse: Pack the Island"></a></p>
+<p><b><a href="games/lighthouse">Lighthouse: Pack the Island</a></b> · <sub>puzzle game</sub><br>A cosy stacking puzzle on a tiny island at sunset: drop houses, sheds, towers, glasshouses, windmills and gardens into a 14 by 16 grid before the two-and-a-half-minute day runs out, fill whole rows to string up festoon lights, and stack house, shed, house, shed into a lone column to raise a lighthouse whose beam sweeps the sea, while the sky turns gold, rose and starry and every window lights up<br><sub>HTML + CSS + Canvas 2D · procedural buildings · water reflections · Web Audio · no libraries · 7 controls · <a href="https://instalanding.ai/games/lighthouse">Play it live</a> · <a href="games/lighthouse/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/sky-dreams"><img src="games/sky-dreams/preview.jpg" width="400" alt="Sky Dreams"></a></p>
+<p><b><a href="games/sky-dreams">Sky Dreams</a></b> · <sub>arcade game</sub><br>An endless neon leap across a red city of black monoliths: steer from platform to platform as the speed builds, land dead centre to grow a streak and a score multiplier up to ×10, grab floating orbs in mid-air and drift through seven dream zones, from Back to the Red to Blood Moon, every 350 m, all glowing with bloom and its own synth sound<br><sub>HTML + CSS + Canvas 2D · bloom post-processing · Web Audio · no libraries · 5 controls · <a href="https://instalanding.ai/games/sky-dreams">Play it live</a> · <a href="games/sky-dreams/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="games/vespa-city"><img src="games/vespa-city/preview.jpg" width="400" alt="Vespa Ride: City"></a></p>
+<p><b><a href="games/vespa-city">Vespa Ride: City</a></b> · <sub>arcade game</sub><br>A side-scrolling scooter game in flat yellow and ink: book a rider from the animated intro, weave through three lanes of traffic, cones and potholes, pick riders up on the sidewalk and drop them off before your 75-second shift runs out, with every drop-off paying a fare, a fast-ride bonus and 14 more seconds, sound included and your best shift remembered<br><sub>HTML + CSS + Canvas · vector scene engine · Web Audio · no libraries · 6 controls · <a href="https://instalanding.ai/games/vespa-city">Play it live</a> · <a href="games/vespa-city/index.html">Code</a></sub></p>
+<br>
+<!-- GAMES:END -->
+
 ## Icons
 
 <!-- ICONS:START -->
 Each icon set is one HTML file with every icon, plus one standalone file per icon, so you can take a single
 icon or the set. Open any file from disk, or copy them at [instalanding.ai/icons](https://instalanding.ai/icons).
+
+<p><a href="icons/saas-icons"><img src="icons/saas-icons/preview.jpg" width="400" alt="SaaS Icons"></a></p>
+<p><b><a href="icons/saas-icons">SaaS Icons</a></b> · <sub>icon set</sub><br>Six flat badge icons for SaaS dashboards and settings screens (cloud sync, analytics, settings, security, notifications and messages), each a round dial in blue, slate, gray and mustard with a soft offset shadow, its glyph looping on its own and its face spinning a full turn when clicked<br><sub>6 icons · Inline SVG built by a small script · requestAnimationFrame · no libraries, no images · <a href="https://instalanding.ai/icons/saas-icons">Copy one live</a> · <a href="icons/saas-icons/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="icons/ecommerce-illustrations"><img src="icons/ecommerce-illustrations/preview.jpg" width="400" alt="Animated E-commerce Illustrations"></a></p>
+<p><b><a href="icons/ecommerce-illustrations">Animated E-commerce Illustrations</a></b> · <sub>icon set</sub><br>Eight flat, hand-drawn shopping and money scenes on soft pastel blobs (a shopping basket, a piggy bank, a wallet, credit cards, a bank, a paper shopping bag, a barcode scanner and a shopping cart), each looping its own little story for checkout pages, empty states and fintech onboarding<br><sub>8 icons · Decoded Rive · Canvas 2D · bones and trim paths · no libraries · <a href="https://instalanding.ai/icons/ecommerce-illustrations">Copy one live</a> · <a href="icons/ecommerce-illustrations/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="icons/faux-3d-game-icons"><img src="icons/faux-3d-game-icons/preview.jpg" width="400" alt="Faux 3D Game Icons"></a></p>
+<p><b><a href="icons/faux-3d-game-icons">Faux 3D Game Icons</a></b> · <sub>icon set</sub><br>Six chunky game-reward icons drawn flat but moving as if in 3D (a gold skull coin, a jewelled crown, a faceted diamond, a red heart, a bone-white skull and a gold star), each turning, rocking or spinning in its own loop and bobbing above a soft coloured glow on a dark field<br><sub>6 icons · Decoded Rive · Canvas 2D · no libraries · <a href="https://instalanding.ai/icons/faux-3d-game-icons">Copy one live</a> · <a href="icons/faux-3d-game-icons/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="icons/textured-mask-icons"><img src="icons/textured-mask-icons/preview.jpg" width="400" alt="Textured Mask Icons"></a></p>
 <p><b><a href="icons/textured-mask-icons">Textured Mask Icons</a></b> · <sub>icon set</sub><br>Nine glossy icons cut from inline SVG masks over pure-CSS materials (a blue whirl cloud, a wooden apple, a brushed-metal robot, a velvet heart, a gold bell, a paper envelope, a lunar moon, a steel lock and a metal battery) that tilt toward the pointer, reveal a hidden detail on hover and loop it while you hold them down<br><sub>9 icons · HTML + CSS masks · inline SVG · a few lines of JavaScript for the tilt · <a href="https://instalanding.ai/icons/textured-mask-icons">Copy one live</a> · <a href="icons/textured-mask-icons/index.html">Code</a></sub></p>
@@ -1132,6 +1244,10 @@ motion/<slug>/
 videos/<slug>/
   index.html    the video: renders live, models, images and sound inlined
   README.md     what it is, its runtime and credits
+  preview.jpg   1200x600 still
+games/<slug>/
+  index.html    the game: art, sound and controls inlined, opens from disk
+  README.md     what it is, its controls and credits
   preview.jpg   1200x600 still
 icons/<slug>/
   index.html    the whole set, every icon live
