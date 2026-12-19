@@ -1,0 +1,94 @@
+/* InstaLanding design system · Bryo · bryo@1.0.0
+   Extracted from https://instalanding.ai/demos/bryo-ai-moss-cultivation.html
+   Fonts (Google Fonts): Inter Tight 400-600 (everything), JetBrains Mono 400-500 (labels, readouts, buttons) */
+:root {
+  /* Color · core */
+  --bo-ink: #10291A;
+  --bo-ink2: #2C4434;
+  --bo-mist: #E7EBE8;
+  --bo-paper: #F6F7F4;
+  --bo-white: #FFFFFF;
+
+  /* Color · lime */
+  --bo-lime: #C6F35C;
+  --bo-lime2: #A9DD3A;
+  --bo-lime-hi: #D4FA73;
+  --bo-moss: #4F8A12;
+
+  /* Color · text and lines */
+  --bo-body: #4A5A4F;
+  --bo-muted: #6A7A6F;
+  --bo-line: #E0E5E0;
+  --bo-line2: #D6DDD7;
+
+  /* Color · forest */
+  --bo-stage-bg: #DFE3E0;
+  --bo-forest: #1B3122;
+  --bo-stone: #555A52;
+  --bo-night: #0B1D12;
+
+  /* Type · families */
+  --bo-font-sans: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --bo-font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  /* Type · scale */
+  --bo-display: clamp(44px, 6vw, 96px);
+  --bo-vision: clamp(34px, 4.6vw, 70px);
+  --bo-h2: clamp(34px, 3.9vw, 58px);
+  --bo-price: 52px;
+  --bo-figure: 46px;
+  --bo-stat: 44px;
+  --bo-account: clamp(20px, 1.9vw, 29px);
+  --bo-claim: clamp(22px, 2vw, 30px);
+  --bo-card: 25px;
+  --bo-step: 22px;
+  --bo-question: 19px;
+  --bo-lead: 15px;
+  --bo-small: 14px;
+  --bo-mono-nav: 11.5px;
+  --bo-mono: 11px;
+  --bo-label: 10.5px;
+
+  /* Shape · radii */
+  --bo-r-tag: 3px;
+  --bo-r-chip: 4px;
+  --bo-r-btn: 6px;
+  --bo-r-screen: 8px;
+  --bo-r-glass: 10px;
+  --bo-r-card: 12px;
+  --bo-r-panel: 14px;
+  --bo-r-sheet: 22px;
+  --bo-round: 50%;
+
+  /* Shape · borders */
+  --bo-hairline: 1px;
+  --bo-rule: 2px;
+  --bo-stroke: 1.6;
+
+  /* Depth · glass and shadow */
+  --bo-glass-deep: blur(16px) saturate(1.2);
+  --bo-glass: blur(14px);
+  --bo-glass-chip: blur(8px);
+  --bo-shadow-pod: 0 40px 80px rgba(16, 41, 26, 0.22);
+  --bo-shadow-sheet: 0 -30px 60px rgba(16, 41, 26, 0.12);
+
+  /* Motion · easing */
+  --bo-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Motion · durations */
+  --bo-dur-tilt: 0.2s;
+  --bo-dur-quick: 0.25s;
+  --bo-dur: 0.3s;
+  --bo-dur-fade: 0.4s;
+  --bo-dur-open: 0.45s;
+  --bo-dur-reveal: 0.6s;
+  --bo-dur-rise: 1.1s;
+  --bo-dur-zoom: 1.2s;
+
+  /* Space · layout */
+  --bo-pad: 34px;
+  --bo-sec: 110px;
+  --bo-gap: 14px;
+  --bo-head-gap: 54px;
+  --bo-stage: clamp(560px, 56vw, 900px);
+}

@@ -1,0 +1,110 @@
+/* InstaLanding design system · Plinth · plinth@1.0.0
+   Extracted from https://instalanding.ai/demos/plinth-merchant-agents.html
+   Fonts (Google Fonts): Source Serif 4 300-600 + italic (display, figures, quotes), Hubot Sans wdth 75-125, 300-800 (text, wide caps) */
+:root {
+  /* Color · gallery */
+  --pl-bg: #F4F4F1;
+  --pl-ink: #22252E;
+  --pl-accent: #7F5F27;
+  --pl-cool: #E6E2D8;
+  --pl-paper: #E2E5E3;
+  --pl-field: #E8E6DC;
+  --pl-on-accent: #FFFFFF;
+
+  /* Color · mixed from ink */
+  --pl-page: var(--pl-bg);
+  --pl-muted: color-mix(in oklab, var(--pl-ink) 56%, var(--pl-bg));
+  --pl-soft: color-mix(in oklab, var(--pl-ink) 80%, var(--pl-bg));
+  --pl-line: color-mix(in oklab, var(--pl-ink) 15%, transparent);
+  --pl-line-strong: color-mix(in oklab, var(--pl-ink) 40%, transparent);
+
+  /* Color · brass */
+  --pl-brass: #C9A462;
+  --pl-brass-deep: #9A7536;
+  --pl-brass-pale: #E6CF9E;
+  --pl-brass-wash: #F3E6CB;
+  --pl-brass-edge: #EADBB8;
+
+  /* Color · console */
+  --pl-console-ink: #1E2026;
+  --pl-console-muted: #8C8E94;
+  --pl-console-rule: #EEEAE2;
+  --pl-console-side: #F7F5F0;
+  --pl-console-bar: #FBFAF7;
+  --pl-console-well: #F1EEE7;
+  --pl-onyx: #141518;
+  --pl-live: #2F9E6A;
+  --pl-live-ink: #2F8F62;
+  --pl-live-wash: #E6F3EC;
+  --pl-rose: #B8506A;
+  --pl-rose-wash: #F8E4E9;
+
+  /* Type · families */
+  --pl-font-serif: 'Source Serif 4', Georgia, serif;
+  --pl-font-sans: 'Hubot Sans', system-ui, sans-serif;
+  --pl-font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Type · scale */
+  --pl-hero: clamp(44px, 5vw, 100px);
+  --pl-h-xl: clamp(38px, 4.9vw, 84px);
+  --pl-h-l: clamp(34px, 4.1vw, 64px);
+  --pl-h-m: clamp(30px, 3.3vw, 52px);
+  --pl-h-s: clamp(21px, 1.8vw, 27px);
+  --pl-figure: clamp(56px, 6.4vw, 104px);
+  --pl-lead: clamp(15px, 1.25vw, 17px);
+  --pl-body: 15px;
+  --pl-cap: 10.5px;
+
+  /* Type · wide caps */
+  --pl-cap-stretch: 112%;
+  --pl-cap-track: .07em;
+  --pl-brand-stretch: 125%;
+
+  /* Shape · radii */
+  --pl-r: 0px;
+  --pl-r-pill: 999px;
+  --pl-r-console: 1.6em;
+  --pl-r-float: 1.5em;
+  --pl-r-card: 1em;
+
+  /* Shape · borders */
+  --pl-hair: 1px;
+  --pl-console-hair: .1em;
+
+  /* Depth · console on the plinth */
+  --pl-shadow-console: inset 0 .12em 0 #fff, 0 .3em .6em rgba(50, 36, 14, .06), 0 5em 9em -1em rgba(50, 36, 14, .32);
+  --pl-shadow-glass: inset 0 .1em 0 #fff, 0 .5em 1.2em rgba(50, 36, 14, .08), 0 6em 10em -1em rgba(50, 36, 14, .36);
+  --pl-shadow-dark: inset 0 .1em 0 rgba(255, 255, 255, .1), 0 .5em 1.2em rgba(20, 14, 6, .22), 0 6em 10em -1em rgba(20, 14, 6, .5);
+  --pl-shadow-card: 0 .1em .3em rgba(50, 36, 14, .05);
+
+  /* Depth · 3D */
+  --pl-tilt-x: 3deg;
+  --pl-tilt-y: 17deg;
+  --pl-stack-rx: 56deg;
+  --pl-stack-rz: -40deg;
+
+  /* Motion · easing */
+  --pl-ease: cubic-bezier(.7, 0, .2, 1);
+  --pl-ease-rise: cubic-bezier(.16, .84, .3, 1);
+
+  /* Motion · durations */
+  --pl-dur-color: .45s;
+  --pl-dur-wipe: .55s;
+  --pl-dur-tone: .7s;
+  --pl-dur-fill: .9s;
+  --pl-dur-tilt: 1.4s;
+  --pl-dur-rise: 1.7s;
+  --pl-dur-signal: 3.1s;
+  --pl-dur-ping: 3s;
+  --pl-dur-float: 7s;
+
+  /* Space · layout */
+  --pl-pad: 20px;
+  --pl-top: 56px;
+  --pl-rail: clamp(300px, 30vw, 400px);
+  --pl-sec: clamp(88px, 11vw, 160px);
+  --pl-gap: 16px;
+
+  /* Texture · grain */
+  --pl-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect opacity='.035' width='100%' height='100%' filter='url(%23n)'/></svg>");
+}

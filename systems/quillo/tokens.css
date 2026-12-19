@@ -1,0 +1,105 @@
+/* InstaLanding design system · Quillo · quillo@1.0.0
+   Extracted from https://instalanding.ai/demos/quillo-ai-tutor.html
+   Fonts (Google Fonts): Archivo 900 at 118% width (display caps), Inter Tight 400-600 (text),
+   DM Mono 500 (uppercase labels), Just Me Again Down Here (handwriting) */
+:root {
+  /* Color · core */
+  --ql-ink: #111212;
+  --ql-paper: #FFFFFF;
+  --ql-grid: #ECECEC;
+  --ql-muted: #767777;
+  --ql-line: #C6C6C7;
+
+  /* Color · accents */
+  --ql-cyan: #36C5F0;
+  --ql-yellow: #ECB22E;
+  --ql-green: #2FBC81;
+  --ql-pink: #E01E5A;
+  --ql-brown: #522E29;
+
+  /* Color · tints */
+  --ql-cyan-l: #A4E5F8;
+  --ql-green-l: #A1DFC5;
+  --ql-pink-l: #FABED1;
+  --ql-yellow-l: #F5DDA1;
+
+  /* Color · ruler and chrome */
+  --ql-chip: #E8E8E8;
+  --ql-tick: #888888;
+  --ql-tick-fine: #BBBBBB;
+  --ql-rule: #E2E2E2;
+
+  /* Type · families */
+  --ql-font-display: "Archivo", system-ui, sans-serif;
+  --ql-font-body: "Inter Tight", system-ui, sans-serif;
+  --ql-font-mono: "DM Mono", ui-monospace, monospace;
+  --ql-font-hand: "Just Me Again Down Here", cursive;
+
+  /* Type · scale */
+  --ql-name: clamp(72px, 14vw, 190px);
+  --ql-display-xl: clamp(56px, 10vw, 120px);
+  --ql-display-cta: clamp(56px, 9vw, 120px);
+  --ql-statement: clamp(32px, 5.4vw, 68px);
+  --ql-h3: clamp(34px, 5vw, 68px);
+  --ql-lede: clamp(28px, 3.4vw, 40px);
+  --ql-bubble: clamp(28px, 4vw, 40px);
+  --ql-skill: clamp(22px, 3vw, 40px);
+  --ql-scribble: 40px;
+  --ql-scribble-sm: 32px;
+  --ql-caption-hand: 24px;
+  --ql-text: 16px;
+  --ql-label: 15px;
+  --ql-small: 14px;
+  --ql-micro: 13px;
+  --ql-tiny: 12px;
+
+  /* Shape · radii */
+  --ql-r-bubble: 18px;
+  --ql-r-tag: 24px;
+  --ql-r-avatar: 56px;
+  --ql-r-panel: 32px;
+  --ql-r-comment: 16px;
+  --ql-r-eye: 40px;
+  --ql-r-react: 4px;
+
+  /* Shape · borders */
+  --ql-hairline: 1px;
+  --ql-stroke: 2px;
+  --ql-select: 3px;
+  --ql-handle: 16px;
+  --ql-handle-sm: 12px;
+
+  /* Depth · paper, glass and shadow */
+  --ql-glass: blur(12px);
+  --ql-shadow-sticker: 0 10px 24px -12px rgba(0,0,0,.35);
+  --ql-shadow-note: 0 12px 24px -14px rgba(0,0,0,.4);
+  --ql-shadow-photo: 0 1px 2px rgba(0,0,0,.12), 0 3px 8px -2px rgba(0,0,0,.12), 0 12px 30px -4px rgba(0,0,0,.16);
+  --ql-shadow-lift: 0 30px 60px -12px rgba(0,0,0,.35);
+  --ql-shadow-comment: 0 -10px 40px rgba(0,0,0,.1);
+
+  /* Motion · easing */
+  --ql-ease-spring: cubic-bezier(.34,1.56,.64,1);
+  --ql-ease-swap: cubic-bezier(.76,0,.24,1);
+  --ql-ease-out: cubic-bezier(.2,.7,.2,1);
+
+  /* Motion · durations */
+  --ql-dur-eye: .12s;
+  --ql-dur-press: .2s;
+  --ql-dur-fast: .25s;
+  --ql-dur: .3s;
+  --ql-dur-snap: .35s;
+  --ql-dur-pop: .4s;
+  --ql-dur-slide: .45s;
+  --ql-dur-spring: .5s;
+  --ql-dur-in: .7s;
+  --ql-dur-zoom: 1.2s;
+  --ql-loop-ruler: 8s;
+  --ql-loop-float: 6s;
+  --ql-loop-spin: 30s;
+
+  /* Space · layout */
+  --ql-pad: clamp(16px, 6vw, 100px);
+  --ql-maxw: 1800px;
+  --ql-nav-h: 64px;
+  --ql-grid-size: 100px;
+}

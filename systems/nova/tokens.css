@@ -1,0 +1,104 @@
+/* InstaLanding design system · Nova · nova@1.0.0
+   Extracted from https://instalanding.ai/demos/nova-agentic-finance.html
+   Fonts (Google Fonts): Inter Tight 600-900 (display), Inter 400-600 (copy), JetBrains Mono 400-700 (UI, labels, figures) */
+:root {
+  /* Color · core */
+  --nv-bg: #050508;
+  --nv-bg-2: #0B0A14;
+  --nv-text: #ECE9FF;
+  --nv-lilac: #C4B5FD;
+  --nv-violet: #8B5CF6;
+  --nv-warm: #E3857A;
+  --nv-cream: #F1DBA7;
+
+  /* Color · glow */
+  --nv-iris: #A78BFA;
+  --nv-indigo: #5B6CFF;
+  --nv-violet-deep: #6D28D9;
+
+  /* Color · signals */
+  --nv-live: #4ADE80;
+  --nv-ok: #86EFAC;
+  --nv-flag: #FBBF24;
+
+  /* Color · derived */
+  --nv-muted: color-mix(in srgb, var(--nv-text) 55%, transparent);
+  --nv-line: color-mix(in srgb, var(--nv-lilac) 12%, transparent);
+
+  /* Color · card stock */
+  --nv-stock-violet: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 55%, #7c3aed 100%);
+  --nv-stock-cyan: linear-gradient(135deg, #020617 0%, #0e7490 60%, #22d3ee 100%);
+  --nv-stock-onyx: linear-gradient(135deg, #0c0a09 0%, #27272a 50%, #52525b 100%);
+  --nv-stock-ember: linear-gradient(135deg, #431407 0%, #c2410c 55%, #e3857a 100%);
+  --nv-stock-stone: linear-gradient(135deg, #1c1917 0%, #57534e 50%, #bcb8ad 100%);
+  --nv-stock-graphite: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 3px), linear-gradient(135deg, #26262d 0%, #4d4d58 34%, #1b1b21 68%, #3a3a45 100%);
+  --nv-stock-copper: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px), linear-gradient(135deg, #5a1f0e 0%, #a84a24 40%, #d98a5f 64%, #8a3a1c 100%);
+  --nv-chip: linear-gradient(45deg, #ffd700, #ffed4e);
+
+  /* Type · families */
+  --nv-font-display: "Inter Tight", "Inter", system-ui, sans-serif;
+  --nv-font-text: "Inter", system-ui, sans-serif;
+  --nv-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --nv-font-code: "Courier New", monospace;
+
+  /* Type · scale */
+  --nv-wordmark: 29vw;
+  --nv-display: clamp(2.8rem, 5.9vw, 6.8rem);
+  --nv-cta: clamp(2.5rem, 5vw, 5.2rem);
+  --nv-h2: clamp(2.4rem, 5.2vw, 5rem);
+  --nv-figure: clamp(3.2rem, 5vw, 4.6rem);
+  --nv-h3: clamp(1.7rem, 2.9vw, 2.9rem);
+  --nv-stat: clamp(1.6rem, 2.4vw, 2.4rem);
+  --nv-tile-title: clamp(1.2rem, 1.6vw, 1.45rem);
+  --nv-question: clamp(1.05rem, 1.45vw, 1.32rem);
+  --nv-lead: clamp(15px, 1.15vw, 18px);
+  --nv-body: 15px;
+  --nv-small: 14px;
+  --nv-ui: 12.5px;
+  --nv-label: 12px;
+  --nv-micro: 11px;
+
+  /* Shape · radii */
+  --nv-r-pill: 999px;
+  --nv-r-stage: 28px;
+  --nv-r-cta: 24px;
+  --nv-r-tile: 20px;
+  --nv-r-card: 15px;
+  --nv-r-glass: 14px;
+  --nv-r-metric: 12px;
+  --nv-r-btn: 10px;
+
+  /* Shape · borders */
+  --nv-hair: 1px;
+  --nv-edge: linear-gradient(150deg, rgba(196, 181, 253, 0.5), rgba(196, 181, 253, 0.06) 35%, rgba(196, 181, 253, 0.04) 65%, rgba(241, 219, 167, 0.34));
+
+  /* Depth · glass, glow and shadow */
+  --nv-glass: linear-gradient(160deg, rgba(46, 30, 96, 0.32), rgba(10, 8, 22, 0.55));
+  --nv-tile: linear-gradient(180deg, rgba(22, 18, 40, 0.72), rgba(10, 9, 18, 0.85));
+  --nv-shadow-tile: 0 30px 80px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --nv-shadow-card: 0 40px 80px rgba(0, 0, 0, 0.65), 0 0 70px rgba(139, 92, 246, 0.28);
+  --nv-shadow-stage: 0 60px 160px rgba(0, 0, 0, 0.7);
+  --nv-glow-line: 0 0 12px rgba(196, 181, 253, 0.9), 0 0 32px rgba(139, 92, 246, 0.6);
+
+  /* Motion · easing */
+  --nv-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --nv-ease-spin: cubic-bezier(0.56, 0.15, 0.28, 0.86);
+  --nv-ease-sweep: cubic-bezier(0.5, 0, 0.3, 1);
+  --nv-ease-beam: cubic-bezier(0.6, 0, 0.4, 1);
+
+  /* Motion · durations */
+  --nv-dur-quick: 0.25s;
+  --nv-dur: 0.3s;
+  --nv-dur-glow: 0.4s;
+  --nv-dur-rule: 0.5s;
+  --nv-dur-fill: 0.6s;
+  --nv-dur-bars: 1.4s;
+  --nv-scan-split: 3.6s;
+  --nv-ring-run: 7s;
+  --nv-mark-split: 7s;
+
+  /* Space · layout */
+  --nv-pad: 6vw;
+  --nv-sec: clamp(96px, 14vh, 160px);
+  --nv-gap: 18px;
+}

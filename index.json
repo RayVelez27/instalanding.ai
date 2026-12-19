@@ -2,8 +2,173 @@
   "name": "InstaLanding.ai",
   "url": "https://instalanding.ai",
   "license": "MIT",
-  "count": 98,
+  "count": 101,
   "pages": [
+    {
+      "slug": "biscuit-ai-answer-fetcher-page",
+      "title": "Biscuit AI Answer Fetcher Page",
+      "description": "A grass-green and indigo page for an AI that searches a team's docs, chats and tickets, where a purple car with a dog drives a painted road scooping up each source as a tennis ball before the answer lands",
+      "category": "web",
+      "theme": "dark",
+      "added": "Dec 18, 2026",
+      "bestFor": [
+        "AI enterprise search and knowledge assistants",
+        "RAG products with cited answers",
+        "internal tools for teams",
+        "playful B2B SaaS launches"
+      ],
+      "style": [
+        "illustrated",
+        "playful",
+        "canvas-sprites",
+        "indigo",
+        "lime",
+        "game-art"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "sources",
+        "permissions",
+        "empty-handed",
+        "pricing",
+        "faq",
+        "cta",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "Fetch Run — InstaLanding GAMES",
+          "href": "https://instalanding.ai/games/fetch-run",
+          "note": "The hero's forest road, the purple car with the dog and the blue car are art from InstaLanding's own Fetch Run game"
+        }
+      ],
+      "files": {
+        "html": "pages/biscuit-ai-answer-fetcher-page/index.html",
+        "prompt": "pages/biscuit-ai-answer-fetcher-page/PROMPT.md",
+        "preview": "pages/biscuit-ai-answer-fetcher-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/biscuit-ai-answer-fetcher.html",
+      "page": "https://instalanding.ai/prompt/biscuit-ai-answer-fetcher-page"
+    },
+    {
+      "slug": "gnatwork-ai-swarm-email-detection-page",
+      "title": "Gnatwork AI Swarm Email Detection Page",
+      "description": "A charcoal-and-orange page for an AI that reads mail as a crowd, opened by five labelled agent cursors that type the headline and box the hero, with a live pipeline graphic, a savings calculator and canvas-drawn swarms",
+      "category": "web",
+      "theme": "dark",
+      "added": "Dec 18, 2026",
+      "bestFor": [
+        "email security and anti-abuse tools",
+        "AI for IT and security teams",
+        "B2B SaaS with an ROI calculator",
+        "AI agent products with a live pipeline demo"
+      ],
+      "style": [
+        "dark",
+        "orange",
+        "technical",
+        "canvas-art",
+        "intro-animation"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "ticker",
+        "problem",
+        "examples",
+        "how-it-works",
+        "integrations",
+        "detection",
+        "why",
+        "audience",
+        "pricing",
+        "faq",
+        "notes",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/gnatwork-ai-swarm-email-detection-page/index.html",
+        "prompt": "pages/gnatwork-ai-swarm-email-detection-page/PROMPT.md",
+        "preview": "pages/gnatwork-ai-swarm-email-detection-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/gnatwork-ai-swarm-email-detection.html",
+      "page": "https://instalanding.ai/prompt/gnatwork-ai-swarm-email-detection-page"
+    },
+    {
+      "slug": "latent-ai-merch-drop-page",
+      "title": "Latent AI Merch Drop Page",
+      "description": "A one-screen blackletter merch drop for a fictional AI streetwear label: ten canvas-painted garments hang side-on from a chrome rail, turn to face you on hover and fly into a detail carousel, over a red ticker band",
+      "category": "web",
+      "theme": "dark",
+      "added": "Dec 18, 2026",
+      "bestFor": [
+        "AI merch and apparel drops",
+        "streetwear and limited-run product launches",
+        "single-product-line storefront teasers",
+        "brand pages for AI labs and communities"
+      ],
+      "style": [
+        "dark",
+        "blackletter",
+        "canvas-art",
+        "single-screen",
+        "carousel",
+        "editorial"
+      ],
+      "sections": [
+        "brand",
+        "rack",
+        "ticker"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/latent-ai-merch-drop-page/index.html",
+        "prompt": "pages/latent-ai-merch-drop-page/PROMPT.md",
+        "preview": "pages/latent-ai-merch-drop-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/latent-ai-merch-drop.html",
+      "page": "https://instalanding.ai/prompt/latent-ai-merch-drop-page"
+    },
     {
       "slug": "paste-up-travel-journal-page",
       "title": "Paste-Up Travel Journal Page",

@@ -36,7 +36,39 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Dec 5, 2026 · 98 pages · 37 design systems · 18 motion studies · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Dec 19, 2026 · 101 pages · 42 design systems · 18 motion studies · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, videos, games, icons and products. Each one is also listed in its own section below.
+
+<p><a href="systems/nova"><img src="systems/nova/preview.jpg" width="400" alt="Nova design system"></a></p>
+<p><b><a href="systems/nova">Nova</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>Violet-black fintech: credit cards drawn in CSS, a scan line that turns them into live code, and heavy capitals lit by an oklch glow<br><sub>11 components · 74 tokens · from <a href="pages/card-scanner-finance-page">Card Scanner Finance Page</a></sub></p>
+<br>
+
+<p><a href="systems/quillo"><img src="systems/quillo/preview.jpg" width="400" alt="Quillo design system"></a></p>
+<p><b><a href="systems/quillo">Quillo</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>A hand-made study canvas: graph paper, wide caps held in a design tool's selection box, cursor tags, draggable polaroids and a googly-eyed blob<br><sub>13 components · 76 tokens · from <a href="pages/quillo-ai-tutor-page">Quillo AI Tutor Page</a></sub></p>
+<br>
+
+<p><a href="systems/bryo"><img src="systems/bryo/preview.jpg" width="400" alt="Bryo design system"></a></p>
+<p><b><a href="systems/bryo">Bryo</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>Misty sage nature painted in code: a floating moss island, soft glass field cards, mono readouts and lime detection boxes tracking a living moss simulation<br><sub>14 components · 66 tokens · from <a href="pages/bryo-ai-moss-cultivation-page">Bryo AI Moss Cultivation Page</a></sub></p>
+<br>
+
+<p><a href="systems/refract"><img src="systems/refract/preview.jpg" width="400" alt="Refract design system"></a></p>
+<p><b><a href="systems/refract">Refract</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>Swiss monochrome for AI platforms: cool grey and one ink, edge-to-edge capitals bent by a turning glass knot, and colour only where light splits<br><sub>13 components · 88 tokens · from <a href="pages/craft-studio-webgl-landing-page">CRAFT Studio WebGL Landing Page</a></sub></p>
+<br>
+
+<p><a href="systems/plinth"><img src="systems/plinth/preview.jpg" width="400" alt="Plinth design system"></a></p>
+<p><b><a href="systems/plinth">Plinth</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>A light gallery for product UI: limestone walls, light Source Serif and wide Hubot caps on hairlines, the console raised on a marble and brass plinth in CSS 3D, and steps strung on a lit wire<br><sub>17 components · 76 tokens · from <a href="pages/plinth-ai-merchant-agents-page">Plinth AI Merchant Agents Page</a></sub></p>
+<br>
+
+<p><a href="pages/biscuit-ai-answer-fetcher-page"><img src="pages/biscuit-ai-answer-fetcher-page/preview.jpg" width="400" alt="Biscuit AI Answer Fetcher Page"></a></p>
+<p><b><a href="pages/biscuit-ai-answer-fetcher-page">Biscuit AI Answer Fetcher Page</a></b> · <sub>PAGE · Dec 18, 2026</sub><br>A grass-green and indigo page for an AI that searches a team's docs, chats and tickets, where a purple car with a dog drives a painted road scooping up each source as a tennis ball before the answer lands<br><sub><a href="pages/biscuit-ai-answer-fetcher-page/index.html">Code</a> · <a href="pages/biscuit-ai-answer-fetcher-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/biscuit-ai-answer-fetcher.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/gnatwork-ai-swarm-email-detection-page"><img src="pages/gnatwork-ai-swarm-email-detection-page/preview.jpg" width="400" alt="Gnatwork AI Swarm Email Detection Page"></a></p>
+<p><b><a href="pages/gnatwork-ai-swarm-email-detection-page">Gnatwork AI Swarm Email Detection Page</a></b> · <sub>PAGE · Dec 18, 2026</sub><br>A charcoal-and-orange page for an AI that reads mail as a crowd, opened by five labelled agent cursors that type the headline and box the hero, with a live pipeline graphic, a savings calculator and canvas-drawn swarms<br><sub><a href="pages/gnatwork-ai-swarm-email-detection-page/index.html">Code</a> · <a href="pages/gnatwork-ai-swarm-email-detection-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/gnatwork-ai-swarm-email-detection.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/latent-ai-merch-drop-page"><img src="pages/latent-ai-merch-drop-page/preview.jpg" width="400" alt="Latent AI Merch Drop Page"></a></p>
+<p><b><a href="pages/latent-ai-merch-drop-page">Latent AI Merch Drop Page</a></b> · <sub>PAGE · Dec 18, 2026</sub><br>A one-screen blackletter merch drop for a fictional AI streetwear label: ten canvas-painted garments hang side-on from a chrome rail, turn to face you on hover and fly into a detail carousel, over a red ticker band<br><sub><a href="pages/latent-ai-merch-drop-page/index.html">Code</a> · <a href="pages/latent-ai-merch-drop-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/latent-ai-merch-drop.html">Live demo</a></sub></p>
+<br>
 
 <p><a href="games/the-keeper-below"><img src="games/the-keeper-below/preview.jpg" width="400" alt="The Keeper Below"></a></p>
 <p><b><a href="games/the-keeper-below">The Keeper Below</a></b> · <sub>GAME · Dec 5, 2026</sub><br>A quiet pixel-art descent in a raycast 3D dungeon: walk a caped wanderer with a swinging lantern down through torchlit stone halls, gather the embers glowing in the dark, and reach the old skull that keeps the bottom, whose words change with how many embers you carried, with a minimap of where you've been and your time kept<br><sub>Canvas 2D raycaster with per-pixel lantern and torch light · pixel-art sprites · procedural Web Audio · no libraries · 7 controls · <a href="https://instalanding.ai/games/the-keeper-below">Play it live</a> · <a href="games/the-keeper-below/index.html">Code</a></sub></p>
@@ -382,6 +414,18 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/biscuit-ai-answer-fetcher-page"><img src="pages/biscuit-ai-answer-fetcher-page/preview.jpg" width="400" alt="Biscuit AI Answer Fetcher Page"></a></p>
+<p><b><a href="pages/biscuit-ai-answer-fetcher-page">Biscuit AI Answer Fetcher Page</a></b><br>A grass-green and indigo page for an AI that searches a team's docs, chats and tickets, where a purple car with a dog drives a painted road scooping up each source as a tennis ball before the answer lands<br><sub>illustrated · playful · canvas-sprites · indigo</sub></p>
+<br>
+
+<p><a href="pages/gnatwork-ai-swarm-email-detection-page"><img src="pages/gnatwork-ai-swarm-email-detection-page/preview.jpg" width="400" alt="Gnatwork AI Swarm Email Detection Page"></a></p>
+<p><b><a href="pages/gnatwork-ai-swarm-email-detection-page">Gnatwork AI Swarm Email Detection Page</a></b><br>A charcoal-and-orange page for an AI that reads mail as a crowd, opened by five labelled agent cursors that type the headline and box the hero, with a live pipeline graphic, a savings calculator and canvas-drawn swarms<br><sub>dark · orange · technical · canvas-art</sub></p>
+<br>
+
+<p><a href="pages/latent-ai-merch-drop-page"><img src="pages/latent-ai-merch-drop-page/preview.jpg" width="400" alt="Latent AI Merch Drop Page"></a></p>
+<p><b><a href="pages/latent-ai-merch-drop-page">Latent AI Merch Drop Page</a></b><br>A one-screen blackletter merch drop for a fictional AI streetwear label: ten canvas-painted garments hang side-on from a chrome rail, turn to face you on hover and fly into a detail carousel, over a red ticker band<br><sub>dark · blackletter · canvas-art · single-screen</sub></p>
+<br>
+
 <p><a href="pages/paste-up-travel-journal-page"><img src="pages/paste-up-travel-journal-page/preview.jpg" width="400" alt="Paste-Up Travel Journal Page"></a></p>
 <p><b><a href="pages/paste-up-travel-journal-page">Paste-Up Travel Journal Page</a></b><br>A cobalt scrapbook page for a travel journal app that pastes itself: three taped photo prints and a postage stamp that fly onto loose paper sheets and drift with the pointer, ransom-note titles cut letter by letter from six typefaces, and a tilted tape marquee<br><sub>scrapbook · collage · ransom-note-type · cobalt</sub></p>
 <br>
@@ -780,6 +824,26 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 Each system is extracted from one of the pages above. Open `specimen.html` to see every component,
 link the system's CSS to use it, or explore it live with a token playground at
 [instalanding.ai/systems](https://instalanding.ai/systems).
+
+<p><a href="systems/nova"><img src="systems/nova/preview.jpg" width="400" alt="Nova design system"></a></p>
+<p><b><a href="systems/nova">Nova</a></b> · <sub><code>nova@1.0.0</code></sub><br>Violet-black fintech: credit cards drawn in CSS, a scan line that turns them into live code, and heavy capitals lit by an oklch glow<br><sub>11 components · 74 tokens · from <a href="pages/card-scanner-finance-page">Card Scanner Finance Page</a></sub></p>
+<br>
+
+<p><a href="systems/quillo"><img src="systems/quillo/preview.jpg" width="400" alt="Quillo design system"></a></p>
+<p><b><a href="systems/quillo">Quillo</a></b> · <sub><code>quillo@1.0.0</code></sub><br>A hand-made study canvas: graph paper, wide caps held in a design tool's selection box, cursor tags, draggable polaroids and a googly-eyed blob<br><sub>13 components · 76 tokens · from <a href="pages/quillo-ai-tutor-page">Quillo AI Tutor Page</a></sub></p>
+<br>
+
+<p><a href="systems/bryo"><img src="systems/bryo/preview.jpg" width="400" alt="Bryo design system"></a></p>
+<p><b><a href="systems/bryo">Bryo</a></b> · <sub><code>bryo@1.0.0</code></sub><br>Misty sage nature painted in code: a floating moss island, soft glass field cards, mono readouts and lime detection boxes tracking a living moss simulation<br><sub>14 components · 66 tokens · from <a href="pages/bryo-ai-moss-cultivation-page">Bryo AI Moss Cultivation Page</a></sub></p>
+<br>
+
+<p><a href="systems/refract"><img src="systems/refract/preview.jpg" width="400" alt="Refract design system"></a></p>
+<p><b><a href="systems/refract">Refract</a></b> · <sub><code>refract@1.0.0</code></sub><br>Swiss monochrome for AI platforms: cool grey and one ink, edge-to-edge capitals bent by a turning glass knot, and colour only where light splits<br><sub>13 components · 88 tokens · from <a href="pages/craft-studio-webgl-landing-page">CRAFT Studio WebGL Landing Page</a></sub></p>
+<br>
+
+<p><a href="systems/plinth"><img src="systems/plinth/preview.jpg" width="400" alt="Plinth design system"></a></p>
+<p><b><a href="systems/plinth">Plinth</a></b> · <sub><code>plinth@1.0.0</code></sub><br>A light gallery for product UI: limestone walls, light Source Serif and wide Hubot caps on hairlines, the console raised on a marble and brass plinth in CSS 3D, and steps strung on a lit wire<br><sub>17 components · 76 tokens · from <a href="pages/plinth-ai-merchant-agents-page">Plinth AI Merchant Agents Page</a></sub></p>
+<br>
 
 <p><a href="systems/hyperlink"><img src="systems/hyperlink/preview.jpg" width="400" alt="Hyperlink design system"></a></p>
 <p><b><a href="systems/hyperlink">Hyperlink</a></b> · <sub><code>hyperlink@1.0.0</code></sub><br>A pastel desktop OS for communities: periwinkle wallpaper, paper windows with hard two-step drops, 8px pixel caps and outlined pixel titles<br><sub>23 components · 67 tokens · from a standalone file</sub></p>
