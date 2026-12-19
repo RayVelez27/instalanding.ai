@@ -31,12 +31,43 @@ and app concepts you can actually operate, every control wired. See [Videos](#vi
 [Games](#games), [Icons](#icons) and [Products](#products).
 <!-- VIDEOS-PRODUCTS-INTRO -->
 
-Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, **[instalanding.ai/systems](https://instalanding.ai/systems)**, **[instalanding.ai/motion](https://instalanding.ai/motion)**, **[instalanding.ai/videos](https://instalanding.ai/videos)**, **[instalanding.ai/games](https://instalanding.ai/games)**, **[instalanding.ai/icons](https://instalanding.ai/icons)** and **[instalanding.ai/products](https://instalanding.ai/products)**.
+**New: components.** Single UI components you can drop into any page (cards, a carousel, a menu, a
+wallet, an animated moodboard), each one HTML file with its art and motion inlined and a map of its
+settings at the top. See [Components](#components).
+<!-- COMPONENTS-INTRO -->
+
+Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, **[instalanding.ai/systems](https://instalanding.ai/systems)**, **[instalanding.ai/motion](https://instalanding.ai/motion)**, **[instalanding.ai/components](https://instalanding.ai/components)**, **[instalanding.ai/videos](https://instalanding.ai/videos)**, **[instalanding.ai/games](https://instalanding.ai/games)**, **[instalanding.ai/icons](https://instalanding.ai/icons)** and **[instalanding.ai/products](https://instalanding.ai/products)**.
 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Dec 19, 2026 · 101 pages · 42 design systems · 18 motion studies · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Dec 19, 2026 · 101 pages · 42 design systems · 18 motion studies · 6 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+
+**New category: COMPONENTS.** 6 single-file UI components to start it, below and in [Components](#components).
+
+<p><a href="components/leather-cardholder"><img src="components/leather-cardholder/preview.jpg" width="400" alt="Leather Cardholder"></a></p>
+<p><b><a href="components/leather-cardholder">Leather Cardholder</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A black leather cardholder with three payment cards tucked into a stitched pocket above the running total; press a card and it slides up out of the pocket, let go or move away and it drops back in with a few small bounces<br><sub>Canvas 2D on a 1080 artboard · keyframed timelines with custom easing per card · leather textures inlined · pointer and touch · no libraries · <a href="https://instalanding.ai/components/leather-cardholder">Try it live</a> · <a href="components/leather-cardholder/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/auto-wrapping-pill-menu"><img src="components/auto-wrapping-pill-menu/preview.jpg" width="400" alt="Auto-Wrapping Pill Menu"></a></p>
+<p><b><a href="components/auto-wrapping-pill-menu">Auto-Wrapping Pill Menu</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A dark card of coloured pill buttons that wrap into rows like flex-wrap: tap a pill and its plus turns to a cross with an elastic snap, its rounded corners swell, and themed child pills with icons slide up into the gaps while the rows reflow and bounce<br><sub>One SVG built in script · labels set as Inter glyph outlines with kerning · elastic easing and staggered slide-ins · pointer and keyboard · no libraries · <a href="https://instalanding.ai/components/auto-wrapping-pill-menu">Try it live</a> · <a href="components/auto-wrapping-pill-menu/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/ai-agent-cards"><img src="components/ai-agent-cards/preview.jpg" width="400" alt="AI Agent Cards"></a></p>
+<p><b><a href="components/ai-agent-cards">AI Agent Cards</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>Three black folder-tab feature cards for an AI agent product, each topped with its own 3D scene in blue, red or purple; hover, tap or focus one and the picture swells and dims while a coloured light sweeps across the card<br><sub>CSS folder shapes and hover light · 3D scenes drawn once by a tiny software renderer into canvases · no image files · no libraries · <a href="https://instalanding.ai/components/ai-agent-cards">Try it live</a> · <a href="components/ai-agent-cards/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/whirl-slideshow"><img src="components/whirl-slideshow/preview.jpg" width="400" alt="Whirl Slideshow"></a></p>
+<p><b><a href="components/whirl-slideshow">Whirl Slideshow</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A 3D card carousel on a dark stage: five shader-painted cards fan out on a curved ring, the far ones fading and blurring, with a springy autoplay you can take over by dragging, swiping, clicking a card, scrubbing the arc below or pressing the arrow keys<br><sub>CSS 3D ring driven by a spring · card art painted once by a WebGL2 shader · drag, swipe, scrub and keys · no libraries · <a href="https://instalanding.ai/components/whirl-slideshow">Try it live</a> · <a href="components/whirl-slideshow/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/moodboard-assembly"><img src="components/moodboard-assembly/preview.jpg" width="400" alt="Moodboard Assembly"></a></p>
+<p><b><a href="components/moodboard-assembly">Moodboard Assembly</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A brand moodboard that builds itself as three collaborators work live: colour-tagged cursors draw boxes, drop in gradient-mesh artwork, drag tiles into place with snapping guides and size labels, set the headline type, then hand the board over so every tile can be dragged<br><sub>Timeline-driven DOM and SVG · gradient meshes drawn in code (Delaunator inlined) · drag to rearrange · nothing to install · <a href="https://instalanding.ai/components/moodboard-assembly">Try it live</a> · <a href="components/moodboard-assembly/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/folder-cards"><img src="components/folder-cards/preview.jpg" width="400" alt="Folder Cards"></a></p>
+<p><b><a href="components/folder-cards">Folder Cards</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>Three feature cards shaped like file folders, each with a tabbed paper front over its own woven-gradient cloth; hover one and a spring slides the folder down, swells the cloth and lifts a ray-marched glass or chrome shape out of it<br><sub>Canvas 2D woven gradients · ray-marched glass and chrome in a Web Worker · spring hover · no libraries · <a href="https://instalanding.ai/components/folder-cards">Try it live</a> · <a href="components/folder-cards/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="systems/nova"><img src="systems/nova/preview.jpg" width="400" alt="Nova design system"></a></p>
 <p><b><a href="systems/nova">Nova</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>Violet-black fintech: credit cards drawn in CSS, a scan line that turns them into live code, and heavy capitals lit by an oklch glow<br><sub>11 components · 74 tokens · from <a href="pages/card-scanner-finance-page">Card Scanner Finance Page</a></sub></p>
@@ -1073,6 +1104,38 @@ choreography, or explore it live in the lab — slow motion, stepping and live k
 
 <!-- MOTION:END -->
 
+## Components
+
+<!-- COMPONENTS:START -->
+Each component is one HTML file with its art, motion and fonts inlined: no install, no build step.
+Open `index.html` to try it, copy it into your page, or try them at [instalanding.ai/components](https://instalanding.ai/components).
+The comment at the top of each file maps its settings, markup and scripts.
+
+<p><a href="components/leather-cardholder"><img src="components/leather-cardholder/preview.jpg" width="400" alt="Leather Cardholder"></a></p>
+<p><b><a href="components/leather-cardholder">Leather Cardholder</a></b> · <sub>wallet</sub><br>A black leather cardholder with three payment cards tucked into a stitched pocket above the running total; press a card and it slides up out of the pocket, let go or move away and it drops back in with a few small bounces<br><sub>Canvas 2D on a 1080 artboard · keyframed timelines with custom easing per card · leather textures inlined · pointer and touch · no libraries · <a href="https://instalanding.ai/components/leather-cardholder">Try it live</a> · <a href="components/leather-cardholder/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/auto-wrapping-pill-menu"><img src="components/auto-wrapping-pill-menu/preview.jpg" width="400" alt="Auto-Wrapping Pill Menu"></a></p>
+<p><b><a href="components/auto-wrapping-pill-menu">Auto-Wrapping Pill Menu</a></b> · <sub>menu</sub><br>A dark card of coloured pill buttons that wrap into rows like flex-wrap: tap a pill and its plus turns to a cross with an elastic snap, its rounded corners swell, and themed child pills with icons slide up into the gaps while the rows reflow and bounce<br><sub>One SVG built in script · labels set as Inter glyph outlines with kerning · elastic easing and staggered slide-ins · pointer and keyboard · no libraries · <a href="https://instalanding.ai/components/auto-wrapping-pill-menu">Try it live</a> · <a href="components/auto-wrapping-pill-menu/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/ai-agent-cards"><img src="components/ai-agent-cards/preview.jpg" width="400" alt="AI Agent Cards"></a></p>
+<p><b><a href="components/ai-agent-cards">AI Agent Cards</a></b> · <sub>card set</sub><br>Three black folder-tab feature cards for an AI agent product, each topped with its own 3D scene in blue, red or purple; hover, tap or focus one and the picture swells and dims while a coloured light sweeps across the card<br><sub>CSS folder shapes and hover light · 3D scenes drawn once by a tiny software renderer into canvases · no image files · no libraries · <a href="https://instalanding.ai/components/ai-agent-cards">Try it live</a> · <a href="components/ai-agent-cards/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/whirl-slideshow"><img src="components/whirl-slideshow/preview.jpg" width="400" alt="Whirl Slideshow"></a></p>
+<p><b><a href="components/whirl-slideshow">Whirl Slideshow</a></b> · <sub>carousel</sub><br>A 3D card carousel on a dark stage: five shader-painted cards fan out on a curved ring, the far ones fading and blurring, with a springy autoplay you can take over by dragging, swiping, clicking a card, scrubbing the arc below or pressing the arrow keys<br><sub>CSS 3D ring driven by a spring · card art painted once by a WebGL2 shader · drag, swipe, scrub and keys · no libraries · <a href="https://instalanding.ai/components/whirl-slideshow">Try it live</a> · <a href="components/whirl-slideshow/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/moodboard-assembly"><img src="components/moodboard-assembly/preview.jpg" width="400" alt="Moodboard Assembly"></a></p>
+<p><b><a href="components/moodboard-assembly">Moodboard Assembly</a></b> · <sub>animated board</sub><br>A brand moodboard that builds itself as three collaborators work live: colour-tagged cursors draw boxes, drop in gradient-mesh artwork, drag tiles into place with snapping guides and size labels, set the headline type, then hand the board over so every tile can be dragged<br><sub>Timeline-driven DOM and SVG · gradient meshes drawn in code (Delaunator inlined) · drag to rearrange · nothing to install · <a href="https://instalanding.ai/components/moodboard-assembly">Try it live</a> · <a href="components/moodboard-assembly/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/folder-cards"><img src="components/folder-cards/preview.jpg" width="400" alt="Folder Cards"></a></p>
+<p><b><a href="components/folder-cards">Folder Cards</a></b> · <sub>card set</sub><br>Three feature cards shaped like file folders, each with a tabbed paper front over its own woven-gradient cloth; hover one and a spring slides the folder down, swells the cloth and lifts a ray-marched glass or chrome shape out of it<br><sub>Canvas 2D woven gradients · ray-marched glass and chrome in a Web Worker · spring hover · no libraries · <a href="https://instalanding.ai/components/folder-cards">Try it live</a> · <a href="components/folder-cards/index.html">Code</a></sub></p>
+<br>
+<!-- COMPONENTS:END -->
+
 ## Videos
 
 <!-- VIDEOS:START -->
@@ -1305,6 +1368,10 @@ motion/<slug>/
   PROMPT.md     the one-shot prompt that builds it
   README.md     its choreography, inputs, how it works, pages it pairs with
   preview.jpg   1200x600 poster
+components/<slug>/
+  index.html    the component: one file, art and motion inlined, opens from disk
+  README.md     what it is, how it's built, how to use it, credits
+  preview.jpg   1200x600 still
 videos/<slug>/
   index.html    the video: renders live, models, images and sound inlined
   README.md     what it is, its runtime and credits

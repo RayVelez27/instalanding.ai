@@ -53,6 +53,13 @@ its README.md (the choreography: what moves, from when to when, on which ease, a
 build from `PROMPT.md` in the project's own stack, or lift the motion from `index.html`.
 Live, with slow motion and live knobs: https://instalanding.ai/motion
 
+## Components
+
+`components/<slug>/` holds single UI components (cards, a carousel, a menu and more): one HTML file
+each, with art, motion and fonts inlined. The comment at the top of `index.html` maps its settings,
+markup and scripts and says how to adapt it; keep its look and motion when you add it to a project,
+and keep any **Built on** notes in its README.md. Live: https://instalanding.ai/components
+
 ## Videos
 
 `videos/<slug>/` holds short videos that render live in the browser: one HTML file each, with models,
