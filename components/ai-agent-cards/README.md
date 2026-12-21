@@ -24,4 +24,4 @@ component, cards, features, ai, agents, 3d, canvas, hover.
 
 ## Built on
 
-- No libraries and no outside requests: everything is inlined in the file. Inter, where used, is under the SIL Open Font License.
+- No libraries and no outside requests: everything is inlined in the file. Any embedded fonts are under the SIL Open Font License.

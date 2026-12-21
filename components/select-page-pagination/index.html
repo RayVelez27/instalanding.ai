@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<!--
+  INSTALANDING.AI · Select Page Pagination
+  slug     select-page-pagination
+  page     https://instalanding.ai/components/select-page-pagination
+  license  MIT for this file. Arrows, chevron, the "Select page" label and the page digits are drawn as
+           vector paths in the file; nothing is loaded from outside.
+
+  MAP
+  settings  ART (chevron, arrows, label, edge fade); DIGITS (0-9 outlines, 2048 units per em) + KERN;
+            CHIPS (pages 01-12: strip x, nudge, label position); LIGHT_FX / DARK_FX (layered soft shadows)
+  timelines ANIMS: per-transition keyframes [frame, value, easing] at 60 fps (elastic and ease-in-out);
+            STATES: state -> [timeline, [[input, next state]]]
+  markup    one <canvas id="stage">; everything is drawn on a 1080 x 1080 artboard
+  scripts   advance() steps the state machine; render() draws the select button with its rolling digits
+            and the popup strip of page chips; target() hit-tests the button and the arrow plates
+
+  ADAPTING
+  - Tap the "05" select button to open or close the popup; the arrows move one page back or forward.
+  - Add transitions to ANIMS and wire them in STATES to cover more pages.
+  - The source file leaves 8to9 waiting on "open", so 08 -> next runs on to 10; change it to 'next' to stop at 09.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Select page pagination</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #e9ebed; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-label="Select page: pagination control"></canvas>
+<script>
+(() => {
+'use strict';
+
+/* ------------------------------------------------------------------ *
+ *  Vector artwork (all geometry is in the original 1080 x 1080 space)
+ * ------------------------------------------------------------------ */
+const SIZE = 1080;
+const ART = {
+  chevron: 'M0 -1.411L-6.114 4.704C-6.402 4.991 -6.768 5.135 -7.212 5.135C-7.656 5.135 -8.022 4.991 -8.309 4.704C-8.597 4.416 -8.74 4.05 -8.74 3.606C-8.74 3.162 -8.597 2.796 -8.309 2.509L-1.097 -4.703C-0.941 -4.86 -0.771 -4.971 -0.588 -5.037C-0.405 -5.103 -0.209 -5.135 0 -5.134C0.209 -5.133 0.405 -5.101 0.588 -5.037C0.771 -4.973 0.941 -4.862 1.097 -4.703L8.309 2.509C8.597 2.796 8.74 3.162 8.74 3.606C8.74 4.05 8.597 4.416 8.309 4.704C8.022 4.991 7.656 5.135 7.212 5.135C6.767 5.135 6.402 4.991 6.114 4.704L0 -1.411Z',
+  label: 'M-76.447 9.022C-80.973 9.022 -84.079 7.066 -84.984 4.349C-85.097 3.994 -85.178 3.605 -85.177 3.217C-85.178 2.166 -84.53 1.487 -83.544 1.487C-82.719 1.487 -82.187 1.859 -81.831 2.732C-81.103 4.915 -78.984 5.934 -76.284 5.934C-73.325 5.934 -71.208 4.414 -71.207 2.328C-71.208 0.517 -72.437 -0.615 -75.556 -1.294L-78.112 -1.827C-82.768 -2.814 -84.887 -4.98 -84.886 -8.344C-84.887 -12.337 -81.377 -15.086 -76.413 -15.086C-72.388 -15.086 -69.218 -13.194 -68.314 -10.074C-68.232 -9.847 -68.184 -9.573 -68.183 -9.233C-68.184 -8.295 -68.846 -7.681 -69.784 -7.681C-70.657 -7.681 -71.192 -8.085 -71.564 -8.926C-72.355 -11.076 -74.135 -11.998 -76.463 -11.998C-79.195 -11.998 -81.217 -10.672 -81.216 -8.538C-81.217 -6.84 -80.004 -5.708 -76.98 -5.061L-74.442 -4.528C-69.543 -3.493 -67.538 -1.536 -67.537 1.859C-67.538 6.257 -70.998 9.022 -76.447 9.022L-76.447 9.022ZM-57.666 8.958C-62.79 8.958 -65.799 5.707 -65.799 0.21C-65.799 -5.191 -62.726 -8.683 -57.907 -8.683C-53.38 -8.683 -50.26 -5.417 -50.26 -0.776C-50.26 0.355 -50.907 1.002 -51.989 1.002L-62.273 1.002L-62.273 1.083C-62.274 4.188 -60.527 6.128 -57.746 6.128C-55.838 6.128 -54.642 5.465 -53.349 3.703C-52.977 3.266 -52.62 3.088 -52.12 3.088C-51.279 3.088 -50.665 3.638 -50.664 4.511C-50.665 4.786 -50.761 5.109 -50.907 5.449C-52.022 7.68 -54.497 8.958 -57.666 8.958L-57.666 8.958ZM-62.258 -1.439L-53.752 -1.439C-53.834 -4.107 -55.498 -5.87 -57.925 -5.87C-60.333 -5.87 -62.08 -4.091 -62.258 -1.439ZM-45.998 8.941C-47.017 8.941 -47.746 8.246 -47.745 7.098L-47.745 -13.162C-47.746 -14.31 -47.017 -15.005 -45.998 -15.005C-44.98 -15.005 -44.253 -14.31 -44.252 -13.162L-44.252 7.098C-44.253 8.246 -44.98 8.941 -45.998 8.941ZM-33.62 8.958C-38.746 8.958 -41.755 5.707 -41.755 0.21C-41.755 -5.191 -38.681 -8.683 -33.864 -8.683C-29.337 -8.683 -26.216 -5.417 -26.215 -0.776C-26.216 0.355 -26.863 1.002 -27.945 1.002L-38.23 1.002L-38.23 1.083C-38.23 4.188 -36.482 6.128 -33.702 6.128C-31.794 6.128 -30.597 5.465 -29.303 3.703C-28.932 3.266 -28.576 3.088 -28.075 3.088C-27.235 3.088 -26.62 3.638 -26.619 4.511C-26.62 4.786 -26.716 5.109 -26.863 5.449C-27.977 7.68 -30.451 8.958 -33.62 8.958L-33.62 8.958ZM-38.212 -1.439L-29.707 -1.439C-29.789 -4.107 -31.454 -5.87 -33.88 -5.87C-36.288 -5.87 -38.035 -4.091 -38.212 -1.439ZM-16.553 8.958C-21.42 8.958 -24.591 5.578 -24.59 0.161C-24.591 -5.223 -21.437 -8.683 -16.587 -8.683C-13.304 -8.683 -10.491 -6.937 -9.746 -4.56C-9.649 -4.285 -9.585 -3.994 -9.585 -3.752C-9.585 -2.862 -10.216 -2.312 -11.072 -2.312C-11.816 -2.312 -12.236 -2.604 -12.658 -3.38C-13.53 -4.997 -14.726 -5.773 -16.521 -5.773C-19.254 -5.773 -21.033 -3.493 -21.032 0.129C-21.033 3.832 -19.221 6.031 -16.521 6.031C-14.63 6.031 -13.482 5.19 -12.658 3.719C-12.172 2.878 -11.8 2.587 -11.04 2.587C-10.184 2.587 -9.553 3.169 -9.553 4.042C-9.553 4.317 -9.617 4.608 -9.746 4.948C-10.635 7.292 -13.4 8.958 -16.553 8.958L-16.553 8.958ZM-6.035 4.559L-6.035 -5.611L-7.264 -5.611C-8.169 -5.611 -8.72 -6.128 -8.72 -6.985C-8.72 -7.859 -8.169 -8.376 -7.264 -8.376L-6.035 -8.376L-6.035 -10.898C-6.036 -12.014 -5.34 -12.758 -4.272 -12.758C-3.221 -12.758 -2.527 -12.014 -2.526 -10.898L-2.526 -8.376L-0.537 -8.376C0.368 -8.376 0.917 -7.842 0.917 -6.985C0.917 -6.128 0.368 -5.611 -0.537 -5.611L-2.526 -5.611L-2.526 3.783C-2.527 5.142 -2.058 5.756 -0.796 5.853L-0.521 5.869C0.48 5.966 0.982 6.37 0.983 7.195C0.982 8.246 0.173 8.78 -1.54 8.78L-1.718 8.78C-4.58 8.78 -6.036 7.373 -6.035 4.559ZM11.396 14.665C10.361 14.665 9.649 13.954 9.649 12.806L9.649 -6.888C9.649 -8.004 10.345 -8.683 11.332 -8.683C12.318 -8.683 13.028 -8.004 13.028 -6.888L13.028 -5.449L13.094 -5.449C14.097 -7.406 16.053 -8.651 18.511 -8.651C22.828 -8.651 25.673 -5.255 25.674 0.129C25.673 5.513 22.843 8.925 18.575 8.925C16.134 8.925 14.194 7.729 13.223 5.837L13.143 5.837L13.143 12.806C13.142 13.954 12.415 14.665 11.396 14.665L11.396 14.665ZM17.588 5.966C20.354 5.966 22.083 3.703 22.084 0.129C22.083 -3.428 20.354 -5.708 17.588 -5.708C14.921 -5.708 13.125 -3.38 13.126 0.129C13.125 3.67 14.905 5.966 17.588 5.966ZM33.023 8.925C29.692 8.925 27.347 6.856 27.348 3.8C27.347 0.824 29.643 -1.003 33.669 -1.229L38.343 -1.504L38.343 -2.814C38.342 -4.706 37.065 -5.837 34.931 -5.837C33.249 -5.837 32.133 -5.239 31.163 -3.687C30.807 -3.169 30.355 -2.943 29.741 -2.943C28.868 -2.943 28.236 -3.525 28.236 -4.398C28.236 -4.754 28.334 -5.142 28.544 -5.53C29.433 -7.454 32.004 -8.683 35.059 -8.683C39.184 -8.683 41.818 -6.5 41.819 -3.089L41.819 7.179C41.818 8.278 41.123 8.941 40.138 8.941C39.167 8.941 38.503 8.311 38.471 7.276L38.471 5.837L38.391 5.837C37.405 7.729 35.237 8.925 33.023 8.925L33.023 8.925ZM33.977 6.16C36.419 6.16 38.342 4.479 38.343 2.263L38.343 0.921L34.139 1.18C32.053 1.326 30.872 2.247 30.872 3.703C30.872 5.19 32.118 6.16 33.977 6.16L33.977 6.16ZM52.014 15.037C48.925 15.005 46.483 13.808 45.319 11.965C45.094 11.577 44.996 11.221 44.996 10.817C44.996 10.009 45.595 9.426 46.483 9.426C47.017 9.426 47.356 9.604 47.825 10.073C49.216 11.528 50.412 12.159 52.078 12.191C54.924 12.224 56.654 10.607 56.654 8.23L56.654 5.53L56.574 5.53C55.62 7.373 53.614 8.586 51.19 8.586C46.905 8.586 44.123 5.239 44.123 -0.016C44.123 -5.336 46.872 -8.651 51.27 -8.651C53.68 -8.651 55.555 -7.438 56.59 -5.514L56.654 -5.514L56.654 -6.888C56.654 -8.02 57.415 -8.683 58.416 -8.683C59.419 -8.683 60.163 -8.02 60.163 -6.888L60.163 8.165C60.163 12.369 57.075 15.086 52.014 15.037L52.014 15.037ZM52.127 5.74C54.859 5.74 56.67 3.508 56.67 0.016C56.67 -3.477 54.859 -5.773 52.127 -5.773C49.443 -5.773 47.696 -3.541 47.697 0C47.696 3.557 49.443 5.74 52.127 5.74L52.127 5.74ZM70.65 8.958C65.524 8.958 62.516 5.707 62.517 0.21C62.516 -5.191 65.589 -8.683 70.406 -8.683C74.934 -8.683 78.054 -5.417 78.055 -0.776C78.054 0.355 77.407 1.002 76.325 1.002L66.04 1.002L66.04 1.083C66.04 4.188 67.788 6.128 70.569 6.128C72.477 6.128 73.673 5.465 74.966 3.703C75.338 3.266 75.695 3.088 76.195 3.088C77.036 3.088 77.65 3.638 77.65 4.511C77.65 4.786 77.554 5.109 77.407 5.449C76.293 7.68 73.819 8.958 70.65 8.958L70.65 8.958ZM66.058 -1.439L74.562 -1.439C74.481 -4.107 72.816 -5.87 70.391 -5.87C67.982 -5.87 66.235 -4.091 66.058 -1.439L66.058 -1.439ZM83.059 -2.975C81.88 -2.975 80.941 -3.897 80.942 -5.094C80.941 -6.274 81.88 -7.212 83.059 -7.212C84.24 -7.212 85.177 -6.274 85.177 -5.094C85.177 -3.897 84.24 -2.975 83.059 -2.975ZM83.059 8.812C81.88 8.812 80.941 7.874 80.942 6.694C80.941 5.513 81.88 4.576 83.059 4.576C84.24 4.576 85.177 5.513 85.177 6.694C85.177 7.874 84.24 8.812 83.059 8.812Z',
+  next: 'M1.41 0L-4.704 -6.114C-4.991 -6.402 -5.135 -6.767 -5.135 -7.212C-5.135 -7.656 -4.991 -8.022 -4.704 -8.309C-4.417 -8.597 -4.051 -8.74 -3.607 -8.74C-3.162 -8.74 -2.797 -8.597 -2.509 -8.309L4.703 -1.097C4.859 -0.941 4.971 -0.771 5.037 -0.588C5.102 -0.405 5.135 -0.209 5.134 0C5.133 0.209 5.1 0.405 5.037 0.588C4.973 0.771 4.861 0.941 4.703 1.097L-2.509 8.309C-2.797 8.597 -3.162 8.74 -3.607 8.74C-4.051 8.74 -4.417 8.597 -4.704 8.309C-4.991 8.022 -5.135 7.656 -5.135 7.212C-5.135 6.768 -4.991 6.402 -4.704 6.114L1.41 0Z',
+  prev: 'M-1.41 0L4.704 -6.114C4.991 -6.402 5.135 -6.767 5.135 -7.212C5.135 -7.656 4.991 -8.022 4.704 -8.309C4.416 -8.597 4.051 -8.74 3.606 -8.74C3.162 -8.74 2.796 -8.597 2.509 -8.309L-4.703 -1.097C-4.86 -0.941 -4.971 -0.771 -5.037 -0.588C-5.103 -0.405 -5.135 -0.209 -5.134 0C-5.133 0.209 -5.1 0.405 -5.037 0.588C-4.973 0.771 -4.862 0.941 -4.703 1.097L2.509 8.309C2.796 8.597 3.162 8.74 3.606 8.74C4.051 8.74 4.416 8.597 4.704 8.309C4.991 8.022 5.135 7.656 5.135 7.212C5.135 6.768 4.991 6.402 4.704 6.114L-1.41 0Z',
+  fade: 'M-189.972 -44.706L189.972 -44.706L189.972 44.706L-189.972 44.706L-189.972 -44.706Z'
+};
+for (const k in ART) ART[k] = new Path2D(ART[k]);
+
+// Digits 0-9 as outlines: [advance, path], 2048 units per em.
+const DIGITS = {
+  0: [1322, 'M660.7 20Q487.4 20 365 -70.2Q242.6 -160.4 177.6 -330.9Q112.6 -501.4 112.6 -744.1Q112.6 -985.8 178 -1156.9Q243.4 -1327.9 365.8 -1419Q488.1 -1510 660.7 -1510Q833.3 -1510 956.2 -1418.9Q1079.1 -1327.8 1144 -1156.8Q1208.9 -985.8 1208.9 -744Q1208.9 -502.1 1144.4 -331.2Q1079.9 -160.4 957.5 -70.2Q835.1 20 660.7 20ZM660.8 -175.2Q764 -175.2 835.9 -242.4Q907.7 -309.6 945.5 -436.6Q983.2 -563.6 983.2 -744Q983.2 -925.4 945.5 -1053.3Q907.7 -1181.2 835.8 -1248.6Q763.9 -1316 660.8 -1316Q557.7 -1316 485.7 -1248.2Q413.8 -1180.4 376 -1052.9Q338.3 -925.4 338.3 -744Q338.3 -563.6 376 -436.6Q413.6 -309.6 485.6 -242.4Q557.6 -175.2 660.8 -175.2Z'],
+  1: [850, 'M684.9 -1490L684.9 -0L458.8 -0L458.8 -1283L448.8 -1283L94.9 -1024.5L94.9 -1253.7L420.7 -1490L684.9 -1490Z'],
+  2: [1262, 'M143.9 -0L143.9 -164.5L649.9 -687.7Q727.9 -769.8 780.2 -832.8Q832.5 -895.9 859.3 -954Q886.1 -1012.2 886.1 -1078.3Q886.1 -1152.5 851.4 -1206.6Q816.6 -1260.6 757.3 -1289.6Q698 -1318.5 622.3 -1318.5Q542.5 -1318.5 483.6 -1286.2Q424.7 -1253.9 392.6 -1194.9Q360.5 -1135.9 360.5 -1055.7L142.2 -1055.7Q142.2 -1192.2 204.9 -1294.5Q267.6 -1396.8 376.9 -1453.4Q486.2 -1510 626.4 -1510Q767.7 -1510 875.3 -1454.2Q983 -1398.5 1043.8 -1302.8Q1104.6 -1207 1104.6 -1086.1Q1104.6 -1004.2 1074.5 -926.2Q1044.3 -848.3 967.9 -750.2Q891.5 -652.1 752.4 -512L459.9 -206.5L459.9 -194.9L1128 -194.9L1128 -0L143.9 -0Z'],
+  3: [1284, 'M643.1 20Q491.7 20 374.5 -31.9Q257.2 -83.8 188.8 -176Q120.3 -268.3 116.2 -390L346.7 -390Q351.6 -324.1 391.1 -275.8Q430.7 -227.6 495.9 -201.6Q561.2 -175.6 641.4 -175.6Q728.5 -175.6 795.6 -205.9Q862.7 -236.1 901.4 -290.8Q940.1 -345.5 940.1 -416.9Q940.1 -491.6 901.9 -548.2Q863.7 -604.9 791.7 -637.1Q719.6 -669.3 616.7 -669.3L490.2 -669.3L490.2 -855L616.7 -855Q698.9 -855 761.7 -884.4Q824.5 -913.9 859.5 -966.8Q894.5 -1019.8 894.5 -1091Q894.5 -1159.6 863.9 -1210.6Q833.3 -1261.7 777.2 -1290.1Q721.1 -1318.5 645.5 -1318.5Q573.1 -1318.5 510.7 -1292.5Q448.3 -1266.4 409.1 -1218.4Q369.8 -1170.4 367.4 -1102.2L147.5 -1102.2Q150.7 -1222.8 218.3 -1314.7Q285.8 -1406.6 398.4 -1458.3Q510.9 -1510 648.7 -1510Q792.4 -1510 897.7 -1454Q1003 -1398 1060.1 -1305.7Q1117.3 -1213.5 1117.3 -1103.9Q1117.3 -978.2 1047.2 -891.6Q977.1 -804.9 859.6 -774.4L859.6 -762.7Q959.1 -748.1 1028.9 -699.7Q1098.6 -651.3 1134.9 -577Q1171.3 -502.6 1171.3 -409.1Q1171.3 -285.5 1102.9 -188.5Q1034.6 -91.5 915.2 -35.8Q795.8 20 643.1 20Z'],
+  4: [1344, 'M113.5 -290.2L113.5 -473.8L756.2 -1490L901.6 -1490L901.6 -1219.2L809.3 -1219.2L351.6 -495.7L351.6 -483.7L1234.3 -483.7L1234.3 -290.2L113.5 -290.2ZM818.7 -0L818.7 -345.2L821.3 -429.9L821.3 -1490L1037.7 -1490L1037.7 -0L818.7 -0Z'],
+  5: [1235, 'M606.8 20Q468.4 20 359.2 -33.1Q250 -86.2 185.5 -178.9Q120.9 -271.5 116.5 -390L338.3 -390Q343.2 -326.7 380 -277.3Q416.9 -227.8 476.2 -199.9Q535.6 -172 606.8 -172Q691.8 -172 757.9 -211.2Q824.1 -250.4 861.7 -319.8Q899.3 -389.1 899.3 -477.9Q899.3 -568.5 860.1 -639.5Q820.8 -710.6 753 -751Q685.2 -791.4 597 -791.4Q528.7 -791.4 460.8 -767.8Q393 -744.2 352.2 -706.6L142.2 -737.2L224.8 -1490L1048 -1490L1048 -1294.7L415.7 -1294.7L368.9 -879L376.9 -879Q420.9 -922.4 493.8 -950.4Q566.7 -978.4 650.1 -978.4Q751.6 -978.4 837.7 -941.8Q923.9 -905.1 987.6 -838.2Q1051.3 -771.2 1086.7 -680.7Q1122 -590.1 1122 -482.5Q1122 -337.1 1055.8 -223.7Q989.6 -110.3 873.5 -45.1Q757.5 20 606.8 20Z'],
+  6: [1290, 'M658.6 20Q558.9 20 461.6 -15.3Q364.3 -50.5 285.5 -132.1Q206.6 -213.8 159.6 -351.7Q112.6 -489.7 112.6 -695.2Q112.6 -889.3 151.7 -1040.4Q190.7 -1191.4 264.7 -1296.3Q338.7 -1401.2 443.1 -1455.6Q547.4 -1510 677.8 -1510Q810 -1510 913.7 -1457.6Q1017.4 -1405.1 1082.4 -1313.2Q1147.5 -1221.2 1164.4 -1102.2L940.3 -1102.2Q917.4 -1193.3 851 -1251.8Q784.5 -1310.3 677.8 -1310.3Q569 -1310.3 491.6 -1246.4Q414.1 -1182.4 373.4 -1062.5Q332.6 -942.6 332.6 -774.2L343.9 -774.2Q381.9 -837.3 438.1 -882.6Q494.3 -927.9 564.6 -951.8Q635 -975.8 713.2 -975.8Q842.7 -975.8 947.8 -913.2Q1053 -850.5 1115.3 -739.9Q1177.5 -629.3 1177.5 -486.6Q1177.5 -343.8 1113 -229.1Q1048.5 -114.5 931.7 -47.2Q814.9 20 658.6 20ZM657.9 -172Q742.7 -172 810.1 -213.9Q877.5 -255.7 916.8 -326.3Q956.1 -396.8 956.1 -484.1Q956.1 -569.7 918 -639.4Q879.9 -709.1 813.3 -750.2Q746.8 -791.2 662 -791.2Q598.3 -791.2 543.6 -766.6Q488.9 -742 447.7 -698.7Q406.6 -655.4 383.7 -599.7Q360.9 -544 360.9 -482.4Q360.9 -399.3 399.3 -328.7Q437.8 -258.2 505.3 -215.1Q572.8 -172 657.9 -172Z'],
+  7: [1170, 'M192.4 -0L840.4 -1283.5L840.4 -1294.7L90.4 -1294.7L90.4 -1490L1079.2 -1490L1079.2 -1286.5L431.3 -0L192.4 -0Z'],
+  8: [1289, 'M644 20Q487.8 20 367.7 -33.9Q247.6 -87.9 180.1 -182.3Q112.6 -276.6 112.6 -397.4Q112.6 -491.1 152.1 -570.9Q191.5 -650.6 259.8 -704.1Q328 -757.6 413.5 -772.6L413.5 -780.9Q301.3 -808 234 -900.8Q166.6 -993.5 166.6 -1112.6Q166.6 -1227.1 228.3 -1316.9Q290 -1406.6 397.7 -1458.3Q505.4 -1510 644 -1510Q781.1 -1510 888.9 -1458.3Q996.6 -1406.6 1058.7 -1316.8Q1120.9 -1226.9 1120.9 -1112.6Q1120.9 -993.3 1052.9 -900.7Q985 -808 875.6 -780.9L875.6 -772.6Q959.3 -757.6 1027.5 -704.1Q1095.8 -650.6 1136.1 -570.9Q1176.5 -491.1 1176.5 -397.4Q1176.5 -276.6 1108.2 -182.3Q1039.9 -87.9 919.7 -33.9Q799.6 20 644 20ZM644 -165.3Q735.6 -165.3 802.7 -196.2Q869.7 -227.1 906.7 -282.5Q943.7 -338 943.7 -412.1Q943.7 -489.4 904.6 -548.5Q865.6 -607.7 797.7 -641.8Q729.9 -675.9 644 -675.9Q556.8 -675.9 488.9 -641.9Q421.1 -607.9 382 -548.7Q343 -489.5 343 -412.1Q343 -338 379.6 -282.6Q416.2 -227.3 484 -196.3Q551.9 -165.3 644 -165.3ZM644 -856.6Q717.9 -856.6 775.1 -886.2Q832.2 -915.9 865.5 -969.3Q898.7 -1022.7 898.7 -1092.4Q898.7 -1162.4 866.7 -1214Q834.7 -1265.6 777.1 -1294.3Q719.6 -1323 644 -1323Q567.7 -1323 510.2 -1294.3Q452.7 -1265.6 420.7 -1214Q388.8 -1162.4 388.8 -1092.4Q388.8 -1022.7 421.1 -969.3Q453.5 -916 511.4 -886.3Q569.4 -856.6 644 -856.6Z'],
+  9: [1290, 'M614 20.7Q480.3 20.7 376.6 -31.9Q272.8 -84.5 207.8 -177.6Q142.8 -270.6 125.7 -391.1L351.5 -391.1Q372.9 -298.4 439.3 -238.7Q505.7 -179 614 -179Q722.8 -179 799.8 -243.1Q876.9 -307.2 918 -427.7Q959.2 -548.2 959.2 -717.4L947.9 -717.4Q910.1 -655.2 853.8 -609.9Q797.5 -564.6 727.7 -539.8Q657.8 -515 578.6 -515Q449.3 -515 343.2 -578.1Q237.1 -641.1 174.9 -751.8Q112.6 -862.5 112.6 -1004.2Q112.6 -1147.2 178 -1262.8Q243.3 -1378.4 360.6 -1445.8Q477.9 -1513.2 634.8 -1510.7Q733.9 -1509.9 830.3 -1474.1Q926.7 -1438.4 1005.1 -1357.5Q1083.5 -1276.6 1130.5 -1139.3Q1177.5 -1001.9 1177.5 -796.4Q1177.5 -601.5 1138.5 -449.9Q1099.5 -298.4 1025.8 -193.3Q952.2 -88.3 847.9 -33.8Q743.6 20.7 614 20.7ZM628.2 -700.5Q692 -700.5 747.2 -725.5Q802.3 -750.5 843.3 -793.8Q884.4 -837 907.7 -892.7Q930.9 -948.5 930.9 -1010.9Q930.9 -1092.4 892.1 -1162.1Q853.3 -1231.8 786.3 -1274.9Q719.3 -1318 633.1 -1318Q548.7 -1318 481.5 -1276.5Q414.3 -1235.1 375 -1164.6Q335.7 -1094 335.7 -1007.6Q335.7 -922 373.8 -852.2Q411.9 -782.5 477.7 -741.5Q543.6 -700.5 628.2 -700.5Z']
+};
+for (const k in DIGITS) DIGITS[k][1] = new Path2D(DIGITS[k][1]);
+const EM = 33.1148 / 2048, ASCENT = 1984 * EM, LINE = (1984 + 494) * EM;
+const KERN = { '07': -40 };
+
+const pill = (w, h, r) => { const p = new Path2D(); p.roundRect(-w / 2, -h / 2, w, h, r); return p; };
+const CHIP = pill(69.541, 56.8131, 28.4066);          // light chip
+const CHIP_ON = pill(69.541, 57.8689, 28.9344);       // dark, selected chip
+const SELECT = pill(103.371, 56.8131, 28.4066);       // "05 v" button
+const PANEL = pill(524.88202, 92.7213, 46.3607);      // popup body
+const PANEL_IN = pill(523.22601, 91.0656, 45.5328);   // popup border / inner clip
+
+// Pages 01-12: [x in strip, pill nudge, label x, label baseline]
+const CHIPS = [
+  [-422.301, 0, -13.919, 12.254], [-337.301, 0, -13.919, 12.254], [-252.301, 0, -13.919, 12.254],
+  [-167.301, -1.673, -18.919, 12.254], [-83.652, -0.835, -20.093, 12.254], [0.004, 0.027, -18.253, 12.046],
+  [83.652, 0, -18.5, 12], [167.301, 0, -19.093, 12.254], [252.301, 0, -19.093, 12.254],
+  [337.301, 0, -17.093, 12.254], [422.301, 0, -17.093, 12.254], [507.301, 0, -17.093, 12.254]
+];
+
+// Layered soft shadows: [blur, offsetY, black/white level, alpha, inner]
+const LIGHT_FX = [
+  [2, 0, 0, 0x0f], [1, 1, 0, 0x0a], [5, 5, 0, 0x05], [7, 7, 0, 0x05], [28, 28, 0, 0x05], [28, 56, 0, 0x05]
+];
+const DARK_FX = [
+  [14, 14, 0, 0x0f], [9, 9, 0, 0x1c],
+  [2, 2, 255, 0x40, 1], [7, 7, 255, 0x26, 1], [13, 13, 255, 0x0d, 1], [13, 13, 255, 0x40, 1]
+];
+
+/* ------------------------------------------------------------------ *
+ *  Easing
+ * ------------------------------------------------------------------ */
+const HOLD = () => 0, LIN = t => t;
+const elastic = period => t =>
+  2 ** (-10 * t) * Math.sin((t - period / 4) * 2 * Math.PI / period) + 1;
+const E5 = elastic(0.5), E7 = elastic(0.7), E8 = elastic(0.8);
+const EIO = x => {                                    // cubic-bezier(.42, 0, .58, 1)
+  if (x <= 0 || x >= 1) return x <= 0 ? 0 : 1;
+  let lo = 0, hi = 1, t = x;
+  for (let i = 0; i < 24; i++) {
+    const u = 1 - t, v = 3 * u * u * t * 0.42 + 3 * u * t * t * 0.58 + t * t * t;
+    if (v < x) lo = t; else hi = t;
+    t = (lo + hi) / 2;
+  }
+  return 3 * (1 - t) * t * t + t * t * t;
+};
+
+/* ------------------------------------------------------------------ *
+ *  Timelines (60 fps frames). Keys: [frame, value, easing to next key]
+ * ------------------------------------------------------------------ */
+const ANIMS = {
+  'idle': {
+    frames: 60,
+    set: {
+      'chevron.rotation': 0, 'panel.opacity': 0, 'panel.y': 106.83605
+    },
+    tween: {
+
+    }
+  },
+  '10to9': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 0, 'inDigit.shift': -37, 'inWord.opacity': 1, 'inWord.shift': 37, 'inWord.text': "10",
+      'outDigit.opacity': 0, 'outDigit.shift': 49, 'outWord.opacity': 1, 'outWord.shift': -49, 'outWord.text': "09",
+      'strip.y': 2.5, '05.dark': 0, '05.ink': 27, '05.light': 0.2, '06.dark': 0,
+      '06.ink': 27, '06.light': 0.2, '07.dark': 0, '07.ink': 27, '07.light': 0.2,
+      '08.dark': 0, '08.ink': 27, '08.light': 0.2
+    },
+    tween: {
+      'inWord.falloff': [[9, 1, LIN], [19, 0]],
+      'inWord.from': [[0, 1, LIN], [26, 0]],
+      'outWord.falloff': [[0, 0, LIN], [19, 1]],
+      'outWord.from': [[9, 0, LIN], [26, 1]],
+      'strip.x': [[0, -335.5, E7], [60, -256.5]],
+      '09.dark': [[0, 0, E7], [60, 1]],
+      '09.ink': [[0, 27, E7], [60, 255]],
+      '09.light': [[0, 0.2, E7], [60, 0]],
+      '10.dark': [[0, 1, E7], [60, 0]],
+      '10.ink': [[0, 255, E7], [60, 27]],
+      '10.light': [[0, 0, E7], [60, 0.2]]
+    }
+  },
+  '9to10': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 0, 'inDigit.shift': -37, 'inWord.opacity': 1, 'inWord.shift': -37, 'inWord.text': "09",
+      'outDigit.opacity': 0, 'outDigit.shift': 49, 'outDigit.text': "8", 'outWord.opacity': 1, 'outWord.shift': 49,
+      'outWord.text': "10", 'strip.y': 2.5, '05.dark': 0, '05.ink': 27, '05.light': 0.2,
+      '06.dark': 0, '06.ink': 27, '06.light': 0.2, '07.dark': 0, '07.ink': 27,
+      '07.light': 0.2, '08.dark': 0, '08.ink': 27, '08.light': 0.2
+    },
+    tween: {
+      'inWord.falloff': [[9, 1, EIO], [19, 0]],
+      'inWord.from': [[0, 1, EIO], [26, 0]],
+      'outWord.falloff': [[0, 0, EIO], [19, 1]],
+      'outWord.from': [[9, 0, EIO], [26, 1]],
+      'strip.x': [[0, -256.5, E7], [60, -335.5]],
+      '09.dark': [[0, 1, E7], [60, 0]],
+      '09.ink': [[0, 255, E7], [60, 27]],
+      '09.light': [[0, 0, E7], [60, 0.2]],
+      '10.dark': [[0, 0, E7], [60, 1]],
+      '10.ink': [[0, 27, E7], [60, 255]],
+      '10.light': [[0, 0.2, E7], [60, 0]]
+    }
+  },
+  '9to8': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 1, 'inDigit.shift': 37, 'inDigit.text': "9", 'inWord.opacity': 0, 'outDigit.opacity': 1,
+      'outDigit.shift': -49, 'outDigit.text': "8", 'outWord.opacity': 0, 'strip.y': 2.5, '05.dark': 0,
+      '05.ink': 27, '05.light': 0.2, '06.dark': 0, '06.ink': 27, '06.light': 0.2,
+      '07.dark': 0, '07.ink': 27, '07.light': 0.2
+    },
+    tween: {
+      'inDigit.falloff': [[9, 1, EIO], [25, 0]],
+      'inDigit.from': [[0, 1, EIO], [18, 0]],
+      'outDigit.falloff': [[0, 0, EIO], [18, 1]],
+      'outDigit.from': [[9, 0, EIO], [25, 1]],
+      'strip.x': [[0, -256.5, E8], [60, -170]],
+      '08.dark': [[0, 0, E8], [60, 1]],
+      '08.ink': [[0, 27, E8], [60, 255]],
+      '08.light': [[0, 0.2, E8], [60, 0]],
+      '09.dark': [[0, 1, E8], [60, 0]],
+      '09.ink': [[0, 255, E8], [60, 27]],
+      '09.light': [[0, 0, E8], [60, 0.2]]
+    }
+  },
+  '8to9': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 1, 'inDigit.shift': -37, 'inDigit.text': "8", 'inWord.opacity': 0, 'outDigit.opacity': 1,
+      'outDigit.shift': 49, 'outDigit.text': "9", 'outWord.opacity': 0, 'strip.y': 2.5, '05.dark': 0,
+      '05.ink': 27, '05.light': 0.2, '06.dark': 0, '06.ink': 27, '06.light': 0.2,
+      '07.dark': 0, '07.ink': 27, '07.light': 0.2
+    },
+    tween: {
+      'inDigit.falloff': [[9, 1, EIO], [26, 0]],
+      'inDigit.from': [[0, 1, EIO], [19, 0]],
+      'outDigit.falloff': [[0, 0, EIO], [19, 1]],
+      'outDigit.from': [[9, 0, EIO], [26, 1]],
+      'strip.x': [[0, -170, E7], [60, -256.5]],
+      '08.dark': [[0, 1, E7], [60, 0]],
+      '08.ink': [[0, 255, E7], [60, 27]],
+      '08.light': [[0, 0, E7], [60, 0.2]],
+      '09.dark': [[0, 0, E7], [60, 1]],
+      '09.ink': [[0, 27, E7], [60, 255]],
+      '09.light': [[0, 0.2, E7], [60, 0]]
+    }
+  },
+  '8to7': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 1, 'inDigit.shift': 37, 'inDigit.text': "8", 'inWord.opacity': 0, 'outDigit.opacity': 1,
+      'outDigit.shift': -49, 'outDigit.text': "7", 'outWord.opacity': 0, 'strip.y': 2.5, '05.dark': 0,
+      '05.ink': 27, '05.light': 0.2, '06.dark': 0, '06.ink': 27, '06.light': 0.2
+    },
+    tween: {
+      'inDigit.falloff': [[9, 1, EIO], [25, 0]],
+      'inDigit.from': [[0, 1, EIO], [18, 0]],
+      'outDigit.falloff': [[0, 0, EIO], [18, 1]],
+      'outDigit.from': [[9, 0, EIO], [25, 1]],
+      'strip.x': [[0, -170, E7], [60, -86.5]],
+      '07.dark': [[0, 0, E7], [60, 1]],
+      '07.ink': [[0, 27, E7], [60, 255]],
+      '07.light': [[0, 0.2, E7], [60, 0]],
+      '08.dark': [[0, 1, E7], [60, 0]],
+      '08.ink': [[0, 255, E7], [60, 27]],
+      '08.light': [[0, 0, E7], [60, 0.2]]
+    }
+  },
+  '7to8': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 1, 'inDigit.shift': -37, 'inDigit.text': "7", 'inWord.opacity': 0, 'outDigit.opacity': 1,
+      'outDigit.shift': 49, 'outDigit.text': "8", 'outWord.opacity': 0, 'strip.y': 2.5, '05.dark': 0,
+      '05.ink': 27, '05.light': 0.2, '06.dark': 0, '06.ink': 27, '06.light': 0.2
+    },
+    tween: {
+      'inDigit.falloff': [[9, 1, EIO], [25, 0]],
+      'inDigit.from': [[0, 1, EIO], [18, 0]],
+      'outDigit.falloff': [[0, 0, EIO], [18, 1]],
+      'outDigit.from': [[9, 0, EIO], [25, 1]],
+      'strip.x': [[0, -86.5, E7], [60, -170]],
+      '07.dark': [[0, 1, E7], [60, 0]],
+      '07.ink': [[0, 255, E7], [60, 27]],
+      '07.light': [[0, 0, E7], [60, 0.2]],
+      '08.dark': [[0, 0, E7], [60, 1]],
+      '08.ink': [[0, 27, E7], [60, 255]],
+      '08.light': [[0, 0.2, E7], [60, 0]]
+    }
+  },
+  '7to6': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 1, 'inDigit.shift': 37, 'inDigit.text': "7", 'inWord.opacity': 0, 'outDigit.opacity': 1,
+      'outDigit.shift': -49, 'outDigit.text': "6", 'outWord.opacity': 0, 'strip.y': 2.5, '05.dark': 0,
+      '05.ink': 27, '05.light': 0.2
+    },
+    tween: {
+      'inDigit.falloff': [[8, 1, EIO], [25, 0]],
+      'inDigit.from': [[0, 1, EIO], [19, 0]],
+      'outDigit.falloff': [[0, 0, EIO], [19, 1]],
+      'outDigit.from': [[8, 0, EIO], [25, 1]],
+      'strip.x': [[0, -86.5, E7], [60, -0.00246]],
+      '06.dark': [[0, 0, E7], [60, 1]],
+      '06.ink': [[0, 27, E7], [60, 255]],
+      '06.light': [[0, 0.2, E7], [60, 0]],
+      '07.dark': [[0, 1, E7], [60, 0]],
+      '07.ink': [[0, 255, E7], [60, 27]],
+      '07.light': [[0, 0, E7], [60, 0.2]]
+    }
+  },
+  '6to7': {
+    frames: 40,
+    set: {
+      'inDigit.opacity': 1, 'inDigit.shift': -37, 'inDigit.text': "6", 'inWord.opacity': 0, 'outDigit.opacity': 1,
+      'outDigit.shift': 49, 'outDigit.text': "7", 'outWord.opacity': 0, 'strip.y': 2.5, '05.dark': 0,
+      '05.ink': 27, '05.light': 0.2
+    },
+    tween: {
+      'inDigit.falloff': [[9, 1, EIO], [26, 0]],
+      'inDigit.from': [[0, 1, EIO], [19, 0]],
+      'outDigit.falloff': [[0, 0, EIO], [19, 1]],
+      'outDigit.from': [[9, 0, EIO], [26, 1]],
+      'strip.x': [[0, -0.00246, E7], [60, -86.5]],
+      '06.dark': [[0, 1, E7], [60, 0]],
+      '06.ink': [[0, 255, E7], [60, 27]],
+      '06.light': [[0, 0, E7], [60, 0.2]],
+      '07.dark': [[0, 0, E7], [60, 1]],
+      '07.ink': [[0, 27, E7], [60, 255]],
+      '07.light': [[0, 0.2, E7], [60, 0]]
+    }
+  },
+  'close': {
+    frames: 27, reverse: true,
+    set: {
+      
+    },
+    tween: {
+      'chevron.rotation': [[0, 0, LIN], [12, 3.14159]],
+      'cover.opacity': [[4, 1, LIN], [12, 0]],
+      'panel.opacity': [[0, 0, E5], [80, 1]],
+      'panel.y': [[0, 106.83605, E5], [80, 46.83605]]
+    }
+  },
+  'open': {
+    frames: 60,
+    set: {
+      'cover.opacity': 0
+    },
+    tween: {
+      'chevron.rotation': [[0, 0, LIN], [12, 3.14159]],
+      'panel.opacity': [[0, 0, E5], [80, 1]],
+      'panel.y': [[0, 106.83605, E5], [80, 46.83605]]
+    }
+  }
+};
+
+/* ------------------------------------------------------------------ *
+ *  State machine:  state -> [timeline, [[condition, next state, min s]]]
+ * ------------------------------------------------------------------ */
+const STATES = {
+  idle:    ['idle',  [['open', 'open']]],
+  open:    ['open',  [['next', '6to7'], ['closed', 'close']]],
+  close:   ['close', [['open', 'open']]],
+  '6to7':  ['6to7',  [['next', '7to8'],  ['back', '7to6'],  ['closed', 'close']]],
+  '7to6':  ['7to6',  [['next', '6to7'],  ['closed', 'close']]],
+  '7to8':  ['7to8',  [['next', '8to9'],  ['back', '8to7'],  ['closed', 'close']]],
+  '8to7':  ['8to7',  [['next', '7to8'],  ['back', '7to6'],  ['closed', 'close']]],
+  // The source file leaves 8to9 on "popup is open" rather than on a tap, so
+  // 08 -> next runs straight on to 10. Change 'open' to 'next' to stop at 09.
+  '8to9':  ['8to9',  [['open', '9to10'], ['back', '9to8'],  ['closed', 'close']]],
+  '9to8':  ['9to8',  [['next', '8to9'],  ['back', '8to7'],  ['closed', 'close']]],
+  '9to10': ['9to10', [['back', '10to9'], ['closed', 'close']]],
+  '10to9': ['10to9', [['next', '9to10'], ['back', '9to8'],  ['closed', 'close', 0.1]]]
+};
+
+// Current value of every animated property, starting at the design-time pose.
+const v = {
+  'chevron.rotation': 0, 'cover.opacity': 0, 'panel.y': 46.83605, 'panel.opacity': 1,
+  'strip.x': -0.00246, 'strip.y': 2.37069,
+  'inDigit.opacity': 1, 'inDigit.text': '5', 'inDigit.shift': -37, 'inDigit.from': 1, 'inDigit.falloff': 1,
+  'outDigit.opacity': 1, 'outDigit.text': '8', 'outDigit.shift': 49, 'outDigit.from': 0, 'outDigit.falloff': 0,
+  'inWord.opacity': 0, 'inWord.text': '0', 'inWord.shift': -37, 'inWord.from': 1, 'inWord.falloff': 1,
+  'outWord.opacity': 0, 'outWord.text': '10', 'outWord.shift': 49, 'outWord.from': 0, 'outWord.falloff': 0
+};
+CHIPS.forEach((_, i) => {
+  const id = String(i + 1).padStart(2, '0');
+  v[id + '.light'] = i === 5 ? 0 : 0.2;
+  v[id + '.dark'] = i === 5 ? 1 : 0;
+  v[id + '.ink'] = i === 5 ? 255 : 27;
+});
+
+const input = { open: false, next: false, back: false };
+let state = null, frame = 0, elapsed = 0, playing = true;
+
+function apply() {
+  const a = ANIMS[STATES[state][0]];
+  Object.assign(v, a.set);
+  for (const key in a.tween) {
+    const ks = a.tween[key], last = ks.length - 1;
+    let i = 0;
+    while (i < last && frame >= ks[i + 1][0]) i++;
+    const [f0, v0, ease] = ks[i];
+    if (i === last || frame <= f0) { v[key] = v0; continue; }
+    const [f1, v1] = ks[i + 1];
+    v[key] = v0 + (v1 - v0) * ease((frame - f0) / (f1 - f0));
+  }
+}
+function enter(next) {
+  state = next; elapsed = 0;
+  const a = ANIMS[STATES[state][0]];
+  frame = a.reverse ? a.frames : 0;
+  playing = true;
+  apply();
+}
+function advance(dt) {
+  const a = ANIMS[STATES[state][0]];
+  frame = a.reverse ? Math.max(0, frame - dt * 60) : Math.min(a.frames, frame + dt * 60);
+  elapsed += dt;
+  apply();
+  playing = frame !== (a.reverse ? 0 : a.frames);
+  for (let hops = 0; hops < 10; hops++) {
+    const t = STATES[state][1].find(([cond, , wait = 0]) =>
+      (cond === 'closed' ? !input.open : input[cond]) && elapsed >= wait);
+    if (!t) break;
+    if (t[0] !== 'open' && t[0] !== 'closed') input[t[0]] = false;  // a tap is spent once
+    enter(t[1]);
+  }
+  input.next = input.back = false;
+}
+
+/* ------------------------------------------------------------------ *
+ *  Rendering
+ * ------------------------------------------------------------------ */
+const canvas = document.getElementById('stage');
+const ctx = canvas.getContext('2d');
+let scale = 1, offX = 0, offY = 0, glows = null;
+
+const byte = x => Math.round(255 * Math.max(0, Math.min(1, x)));
+const grey = x => { const g = Math.round(Math.max(0, Math.min(255, x))); return `rgb(${g},${g},${g})`; };
+const alpha = x => (ctx.globalAlpha = byte(x) / 255) > 0;
+
+// Pre-blurs one shadow layer into a sprite. The shape itself is parked off
+// the sprite so only its gaussian shadow lands on it.
+function glow(shape, w, h, [blur, dy, level, a, inner]) {
+  const k = scale * 1.2, pad = 1.5 * blur + 2;
+  const W = w + 2 * pad, H = h + 2 * pad + (inner ? 2 * dy : 0);
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(W * k); c.height = Math.ceil(H * k);
+  const g = c.getContext('2d', { willReadFrequently: true }), far = c.width + 4 * pad * k + 10;
+  g.shadowColor = grey(level); g.shadowBlur = blur * k; g.shadowOffsetX = far;
+  g.setTransform(k, 0, 0, k, W * k / 2 - far, H * k / 2);
+  const p = new Path2D();
+  if (inner) {
+    const e = 1.5 * blur;
+    p.rect(-w / 2 - e, -h / 2 - e, w + 2 * e, h + 2 * e);
+    p.addPath(shape, { e: 0, f: dy });
+  } else p.addPath(shape);
+  g.fill(p, 'evenodd');
+  // Falloff curve fitted to the original's feathering, which is a little
+  // tighter than a true gaussian around curves.
+  const img = g.getImageData(0, 0, c.width, c.height), px = img.data, e = inner ? 1.4 : 1.3;
+  for (let i = 3; i < px.length; i += 4) px[i] = Math.round(255 * (px[i] / 255) ** e);
+  g.putImageData(img, 0, 0);
+  return { c, x: -W / 2, y: -H / 2 + (inner ? 0 : dy), w: c.width / k, h: c.height / k, a: a / 255, inner };
+}
+function resize() {
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = Math.round(canvas.clientWidth * dpr) || 1;
+  canvas.height = Math.round(canvas.clientHeight * dpr) || 1;
+  scale = Math.min(canvas.width, canvas.height) / SIZE;
+  offX = (canvas.width - SIZE * scale) / 2;
+  offY = (canvas.height - SIZE * scale) / 2;
+  glows = {
+    light: LIGHT_FX.map(fx => glow(CHIP, 69.541, 56.8131, fx)),
+    dark: DARK_FX.map(fx => glow(CHIP_ON, 69.541, 57.8689, fx))
+  };
+}
+const blit = (s, o) => { if (alpha(s.a * o)) ctx.drawImage(s.c, s.x, s.y, s.w, s.h); };
+function at(x, y, draw) { ctx.save(); ctx.translate(x, y); draw(); ctx.restore(); }
+
+function digits(text, x, baseline, shift) {
+  for (let i = 0; i < text.length; i++) {
+    const [adv, path] = DIGITS[text[i]];
+    ctx.save();
+    ctx.translate(x, baseline + (shift ? shift(i) : 0)); ctx.scale(EM, EM); ctx.fill(path);
+    ctx.restore();
+    x += adv * EM;
+    if (i === 0 && !shift && KERN[text]) x += KERN[text] * EM;
+  }
+}
+const widthOf = text => ([...text].reduce((w, c) => w + DIGITS[c][0], 0)) * EM;
+
+function chip(n, o) {
+  const id = String(n).padStart(2, '0'), [, nudge, textX, textY] = CHIPS[n - 1];
+  const dark = v[id + '.dark'] * o, light = v[id + '.light'] * o;
+
+  ctx.save(); ctx.translate(nudge, 0);
+  if (dark > 0) {
+    if (alpha(dark)) { ctx.fillStyle = '#000'; ctx.fill(CHIP_ON); }
+    glows.dark.slice(0, 2).forEach(s => blit(s, dark));
+    ctx.save(); ctx.clip(CHIP_ON);
+    glows.dark.slice(2).forEach(s => blit(s, dark));
+    ctx.restore();
+    if (alpha(dark)) {
+      const g = ctx.createLinearGradient(0, -28.9344, 0, 28.9344);
+      g.addColorStop(0, 'rgba(152,152,152,0)'); g.addColorStop(1, 'rgb(48,48,48)');
+      ctx.fillStyle = g; ctx.fill(CHIP_ON);
+    }
+    if (alpha(dark * 0x60 / 255)) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.stroke(CHIP_ON); }
+  }
+  if (light > 0) {
+    glows.light.forEach(s => blit(s, light));
+    if (alpha(light)) {
+      const g = ctx.createLinearGradient(0, -28.4066, 0, 28.4066);
+      g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.2)');
+      ctx.fillStyle = g; ctx.fill(CHIP);
+      ctx.fillStyle = '#fff'; ctx.fill(CHIP);
+    }
+  }
+  ctx.restore();
+  if (alpha(o)) {
+    ctx.fillStyle = grey(v[id + '.ink']);
+    digits(id, textX, textY);
+  }
+}
+
+function panel() {
+  const o = v['panel.opacity'];
+  if (o <= 0) return;
+
+  ctx.save();                                         // scrolling strip of pages
+  if (alpha(o)) { ctx.fillStyle = '#fff'; ctx.fill(PANEL); }
+  ctx.clip(PANEL_IN);
+  for (let n = 1; n <= 12; n++) {
+    const x = CHIPS[n - 1][0] + v['strip.x'];
+    if (Math.abs(x) < 340) at(x, v['strip.y'], () => chip(n, o));
+  }
+  ctx.restore();
+
+  if (alpha(o)) { ctx.strokeStyle = '#e2e5e9'; ctx.lineWidth = 1.65574; ctx.stroke(PANEL_IN); }
+
+  ctx.save();                                         // edge fades + arrow plates
+  ctx.clip(PANEL_IN);
+  if (alpha(o)) {
+    at(0, 0.41394, () => {
+      ctx.scale(1.37711, 1.02777);
+      const g = ctx.createLinearGradient(-189.97198, 0, 189.97202, 0);
+      g.addColorStop(0.1377, 'rgba(217,217,217,1)'); g.addColorStop(0.34875, 'rgba(217,217,217,0)');
+      g.addColorStop(0.6666, 'rgba(217,217,217,0)'); g.addColorStop(0.85779, 'rgba(217,217,217,1)');
+      ctx.globalCompositeOperation = 'screen';
+      ctx.fillStyle = g; ctx.fill(ART.fade);
+    });
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(PREV.x - 28.3332, PREV.y - 46.0415 + 0.20833, 56.6664, 92.083);
+    ctx.fillRect(NEXT.x - 28.3332, NEXT.y - 46.0415 + 0.20833, 56.6664, 92.083);
+  }
+  ctx.restore();
+
+  if (alpha(o)) {
+    ctx.fillStyle = '#000';
+    at(-223.32592, 1.65425, () => ctx.fill(ART.prev));
+    at(223.32698, 1.65425, () => ctx.fill(ART.next));
+  }
+}
+
+// One rolling "05" layer of the select button.
+function rolling(name, perDigit) {
+  const o = v[name + '.opacity'];
+  if (!alpha(o)) return;
+  const text = perDigit ? '0' + v[name + '.text'] : v[name + '.text'];
+  const from = v[name + '.from'], fall = v[name + '.falloff'];
+  const cover = 0.5 < from ? 0 : 0.5 < fall ? (0.5 - from) / (fall - from) : 1;
+  const w = widthOf(text), dy = cover * v[name + '.shift'];
+  ctx.save();
+  ctx.translate(-12, -20.5);
+  ctx.beginPath(); ctx.rect(-w / 2, 0, w, LINE); ctx.clip();
+  ctx.fillStyle = '#1b1b1b';
+  digits(text, -w / 2, ASCENT, i => (perDigit && i === 0 ? 0 : dy));
+  ctx.restore();
+}
+
+// Arrow plates double as the hit areas (relative to the panel centre).
+const PREV = { x: -234.16664, y: -0.58604 }, NEXT = { x: 234.5, y: -0.5 };
+const ROOT = { x: 224.1239, y: 366, k: 1.2 };
+const PANEL_X = 263.23007, BUTTON = { x: 263.91599 + 96.24651, y: 145.1196 };
+
+function render() {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1;
+  ctx.fillStyle = '#e9ebed';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.setTransform(scale * ROOT.k, 0, 0, scale * ROOT.k, offX + ROOT.x * scale, offY + ROOT.y * scale);
+
+  at(PANEL_X, v['panel.y'], panel);
+
+  if (alpha(v['cover.opacity'])) {                    // hides the popup as it drops away
+    ctx.fillStyle = '#e9ebed';
+    ctx.fillRect(249.89674 - 310.8333, 74.20833 - 115.625, 621.6666, 231.25);
+  }
+
+  ctx.globalAlpha = 1;
+  ctx.fillStyle = '#1b1b1b';
+  at(BUTTON.x - 96.24651 - 62.75449, BUTTON.y + 3.36539, () => ctx.fill(ART.label));
+
+  at(BUTTON.x, BUTTON.y, () => {
+    ctx.globalAlpha = 0xc4 / 255;
+    ctx.fillStyle = '#fff';
+    ctx.fill(SELECT);
+    rolling('outWord', false);
+    rolling('inWord', false);
+    rolling('outDigit', true);
+    rolling('inDigit', true);
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = '#000';
+    at(26.5075, 0.46845, () => { ctx.rotate(v['chevron.rotation']); ctx.fill(ART.chevron); });
+  });
+}
+
+/* ------------------------------------------------------------------ *
+ *  Interaction
+ * ------------------------------------------------------------------ */
+const hitCanvas = document.createElement('canvas').getContext('2d');
+function target(x, y) {                               // x, y in artboard space
+  x = (x - ROOT.x) / ROOT.k; y = (y - ROOT.y) / ROOT.k;
+  if (hitCanvas.isPointInPath(SELECT, x - BUTTON.x, y - BUTTON.y)) return 'select';
+  const px = x - PANEL_X, py = y - v['panel.y'];
+  if (!hitCanvas.isPointInPath(PANEL_IN, px, py)) return null;
+  if (Math.abs(px - PREV.x) <= 28.3332) return 'back';
+  if (Math.abs(px - NEXT.x) <= 28.3332) return 'next';
+  return null;
+}
+let pressed = null;
+function press(x, y) { pressed = target(x, y); }
+function release(x, y) {
+  const t = target(x, y);
+  if (t && t === pressed) {
+    if (t === 'select') input.open = !input.open; else input[t] = true;
+    wake();
+  }
+  pressed = null;
+}
+const point = (e, fn) => {
+  const r = canvas.getBoundingClientRect(), k = canvas.width / r.width;
+  fn(((e.clientX - r.left) * k - offX) / scale, ((e.clientY - r.top) * k - offY) / scale);
+};
+canvas.addEventListener('pointerdown', e => point(e, press));
+canvas.addEventListener('pointerup', e => point(e, release));
+canvas.addEventListener('pointercancel', () => { pressed = null; });
+
+/* ------------------------------------------------------------------ *
+ *  Main loop (sleeps whenever nothing is moving)
+ * ------------------------------------------------------------------ */
+let raf = 0, then = 0;
+function tick(now) {
+  raf = 0;
+  advance(then ? Math.max(0, (now - then) / 1000) : 0);
+  then = now;
+  render();
+  if (playing) raf = requestAnimationFrame(tick);
+  else then = 0;
+}
+function wake() { if (!raf) raf = requestAnimationFrame(tick); }
+
+new ResizeObserver(() => { resize(); render(); }).observe(canvas);
+resize();
+enter('idle');
+wake();
+})();
+</script>
+</body>
+</html>

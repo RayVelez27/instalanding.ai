@@ -32,7 +32,7 @@ and app concepts you can actually operate, every control wired. See [Videos](#vi
 <!-- VIDEOS-PRODUCTS-INTRO -->
 
 **New: components.** Single UI components you can drop into any page (cards, a carousel, a menu, a
-wallet, an animated moodboard), each one HTML file with its art and motion inlined and a map of its
+wallet, galleries, pagination, an AI agent explainer), each one HTML file with its art and motion inlined and a map of its
 settings at the top. See [Components](#components).
 <!-- COMPONENTS-INTRO -->
 
@@ -41,9 +41,25 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Dec 19, 2026 · 101 pages · 42 design systems · 18 motion studies · 6 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Dec 20, 2026 · 101 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
 
-**New category: COMPONENTS.** 6 single-file UI components to start it, below and in [Components](#components).
+**New category: COMPONENTS.** 10 single-file UI components so far, newest first, below and in [Components](#components).
+
+<p><a href="components/agent-layer-stack"><img src="components/agent-layer-stack/preview.jpg" width="400" alt="Agent Layer Stack"></a></p>
+<p><b><a href="components/agent-layer-stack">Agent Layer Stack</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>An exploded 3D stack of five plates that explains what an AI agent does after the prompt (intent, planning, reasoning, memory, action): a tour lifts each plate in turn with light pulses running between them while its headline rolls in word by word; hover or click a layer to pin it, pause the tour, or switch between dark and light<br><sub>Canvas 2D isometric plates on a damped spring · word-by-word text reveal in CSS · auto tour with pause · dark and light themes · Archivo variable font inlined · no libraries · <a href="https://instalanding.ai/components/agent-layer-stack">Try it live</a> · <a href="components/agent-layer-stack/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/vertical-reel-gallery"><img src="components/vertical-reel-gallery/preview.jpg" width="400" alt="Vertical Reel Gallery"></a></p>
+<p><b><a href="components/vertical-reel-gallery">Vertical Reel Gallery</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A vertical reel of seven landscapes painted live by shaders beside a typeset index of their titles: scroll, drag or use the arrow keys and the reel springs to the next picture as it widens and the title turns bold, then click to open it full screen with its caption and prev / next<br><sub>WebGL2 shaders paint every picture (two of them move) into 2D canvases · spring-driven reel with wheel, drag and keys · full-screen viewer · Fragment Mono inlined · no image files, no libraries · <a href="https://instalanding.ai/components/vertical-reel-gallery">Try it live</a> · <a href="components/vertical-reel-gallery/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/painted-bento-gallery"><img src="components/painted-bento-gallery/preview.jpg" width="400" alt="Painted Bento Gallery"></a></p>
+<p><b><a href="components/painted-bento-gallery">Painted Bento Gallery</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A filterable portfolio gallery of fifteen architecture, interior, travel and product pictures, all painted in code: pill filters with a sliding indicator, search, sort and a bento, grid, masonry or list switch; cards tilt toward the cursor under a spotlight and open into a lightbox with arrows and swipe<br><sub>Plain HTML, CSS and JS · every picture painted on canvas in web workers · bento layout with dense grid flow · 3D tilt, spotlight and clip-path reveals · Inter inlined · no image files, no libraries · <a href="https://instalanding.ai/components/painted-bento-gallery">Try it live</a> · <a href="components/painted-bento-gallery/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/select-page-pagination"><img src="components/select-page-pagination/preview.jpg" width="400" alt="Select Page Pagination"></a></p>
+<p><b><a href="components/select-page-pagination">Select Page Pagination</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A soft grey &quot;Select page&quot; control: tap the number and a white strip of page chips springs up above it with an elastic bounce; the arrows slide the strip along while the dark selected chip passes to its neighbour and the digits in the button roll to the new page<br><sub>Canvas 2D on a 1080 artboard · keyframed timelines and a small state machine · elastic easing · pre-blurred layered shadows · digits as vector outlines · no libraries · <a href="https://instalanding.ai/components/select-page-pagination">Try it live</a> · <a href="components/select-page-pagination/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="components/leather-cardholder"><img src="components/leather-cardholder/preview.jpg" width="400" alt="Leather Cardholder"></a></p>
 <p><b><a href="components/leather-cardholder">Leather Cardholder</a></b> · <sub>COMPONENT · Dec 19, 2026</sub><br>A black leather cardholder with three payment cards tucked into a stitched pocket above the running total; press a card and it slides up out of the pocket, let go or move away and it drops back in with a few small bounces<br><sub>Canvas 2D on a 1080 artboard · keyframed timelines with custom easing per card · leather textures inlined · pointer and touch · no libraries · <a href="https://instalanding.ai/components/leather-cardholder">Try it live</a> · <a href="components/leather-cardholder/index.html">Code</a></sub></p>
@@ -1110,6 +1126,21 @@ choreography, or explore it live in the lab — slow motion, stepping and live k
 Each component is one HTML file with its art, motion and fonts inlined: no install, no build step.
 Open `index.html` to try it, copy it into your page, or try them at [instalanding.ai/components](https://instalanding.ai/components).
 The comment at the top of each file maps its settings, markup and scripts.
+<p><a href="components/agent-layer-stack"><img src="components/agent-layer-stack/preview.jpg" width="400" alt="Agent Layer Stack"></a></p>
+<p><b><a href="components/agent-layer-stack">Agent Layer Stack</a></b> · <sub>feature explainer</sub><br>An exploded 3D stack of five plates that explains what an AI agent does after the prompt (intent, planning, reasoning, memory, action): a tour lifts each plate in turn with light pulses running between them while its headline rolls in word by word; hover or click a layer to pin it, pause the tour, or switch between dark and light<br><sub>Canvas 2D isometric plates on a damped spring · word-by-word text reveal in CSS · auto tour with pause · dark and light themes · Archivo variable font inlined · no libraries · <a href="https://instalanding.ai/components/agent-layer-stack">Try it live</a> · <a href="components/agent-layer-stack/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/vertical-reel-gallery"><img src="components/vertical-reel-gallery/preview.jpg" width="400" alt="Vertical Reel Gallery"></a></p>
+<p><b><a href="components/vertical-reel-gallery">Vertical Reel Gallery</a></b> · <sub>gallery</sub><br>A vertical reel of seven landscapes painted live by shaders beside a typeset index of their titles: scroll, drag or use the arrow keys and the reel springs to the next picture as it widens and the title turns bold, then click to open it full screen with its caption and prev / next<br><sub>WebGL2 shaders paint every picture (two of them move) into 2D canvases · spring-driven reel with wheel, drag and keys · full-screen viewer · Fragment Mono inlined · no image files, no libraries · <a href="https://instalanding.ai/components/vertical-reel-gallery">Try it live</a> · <a href="components/vertical-reel-gallery/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/painted-bento-gallery"><img src="components/painted-bento-gallery/preview.jpg" width="400" alt="Painted Bento Gallery"></a></p>
+<p><b><a href="components/painted-bento-gallery">Painted Bento Gallery</a></b> · <sub>gallery</sub><br>A filterable portfolio gallery of fifteen architecture, interior, travel and product pictures, all painted in code: pill filters with a sliding indicator, search, sort and a bento, grid, masonry or list switch; cards tilt toward the cursor under a spotlight and open into a lightbox with arrows and swipe<br><sub>Plain HTML, CSS and JS · every picture painted on canvas in web workers · bento layout with dense grid flow · 3D tilt, spotlight and clip-path reveals · Inter inlined · no image files, no libraries · <a href="https://instalanding.ai/components/painted-bento-gallery">Try it live</a> · <a href="components/painted-bento-gallery/index.html">Code</a></sub></p>
+<br>
+
+<p><a href="components/select-page-pagination"><img src="components/select-page-pagination/preview.jpg" width="400" alt="Select Page Pagination"></a></p>
+<p><b><a href="components/select-page-pagination">Select Page Pagination</a></b> · <sub>pagination</sub><br>A soft grey &quot;Select page&quot; control: tap the number and a white strip of page chips springs up above it with an elastic bounce; the arrows slide the strip along while the dark selected chip passes to its neighbour and the digits in the button roll to the new page<br><sub>Canvas 2D on a 1080 artboard · keyframed timelines and a small state machine · elastic easing · pre-blurred layered shadows · digits as vector outlines · no libraries · <a href="https://instalanding.ai/components/select-page-pagination">Try it live</a> · <a href="components/select-page-pagination/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="components/leather-cardholder"><img src="components/leather-cardholder/preview.jpg" width="400" alt="Leather Cardholder"></a></p>
 <p><b><a href="components/leather-cardholder">Leather Cardholder</a></b> · <sub>wallet</sub><br>A black leather cardholder with three payment cards tucked into a stitched pocket above the running total; press a card and it slides up out of the pocket, let go or move away and it drops back in with a few small bounces<br><sub>Canvas 2D on a 1080 artboard · keyframed timelines with custom easing per card · leather textures inlined · pointer and touch · no libraries · <a href="https://instalanding.ai/components/leather-cardholder">Try it live</a> · <a href="components/leather-cardholder/index.html">Code</a></sub></p>
