@@ -2,8 +2,182 @@
   "name": "InstaLanding.ai",
   "url": "https://instalanding.ai",
   "license": "MIT",
-  "count": 101,
+  "count": 104,
   "pages": [
+    {
+      "slug": "verdaille-living-painting-page",
+      "title": "Verdaille Living Painting Page",
+      "description": "A dusk hilltop painted live in code, where an embroidered crimson banner streams from a staff, answers your pointer, turns to depth lines and bones as you scroll, and changes its weather when you ask in plain words",
+      "category": "web",
+      "theme": "dark",
+      "added": "Dec 27, 2026",
+      "bestFor": [
+        "generative art tools",
+        "creative AI products",
+        "illustrators and studios",
+        "galleries and exhibitions",
+        "game and book launches"
+      ],
+      "style": [
+        "dark",
+        "webgl",
+        "painterly",
+        "cloth-simulation",
+        "scroll-story",
+        "serif"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "how-it-works",
+        "direct",
+        "code",
+        "craft",
+        "use-cases",
+        "pricing",
+        "faq",
+        "cta",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "webgl",
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/verdaille-living-painting-page/index.html",
+        "prompt": "pages/verdaille-living-painting-page/PROMPT.md",
+        "preview": "pages/verdaille-living-painting-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/verdaille-living-painting.html",
+      "page": "https://instalanding.ai/prompt/verdaille-living-painting-page"
+    },
+    {
+      "slug": "iso-city-apartments-page",
+      "title": "Iso City Apartments Page",
+      "description": "An eight-floor apartment tower drawn in CSS that the page rides down one floor at a time, with a day and night switch that turns the sky, the windows and the headline, and a facade where you pick an open home",
+      "category": "web",
+      "theme": "light",
+      "added": "Dec 27, 2026",
+      "bestFor": [
+        "apartment buildings",
+        "property developers",
+        "real estate launches",
+        "co-living and student housing",
+        "hotels and serviced stays"
+      ],
+      "style": [
+        "light",
+        "isometric",
+        "css-3d",
+        "scroll-story",
+        "day-and-night",
+        "illustrated"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "floors",
+        "light",
+        "homes",
+        "visit",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "Iso City Day & Night — InstaLanding VIDEOS",
+          "href": "https://instalanding.ai/videos/iso-city-day-night",
+          "note": "The tower, sky, sun-and-moon switch and weather card come from InstaLanding's own video"
+        }
+      ],
+      "files": {
+        "html": "pages/iso-city-apartments-page/index.html",
+        "prompt": "pages/iso-city-apartments-page/PROMPT.md",
+        "preview": "pages/iso-city-apartments-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/iso-city-apartments.html",
+      "page": "https://instalanding.ai/prompt/iso-city-apartments-page"
+    },
+    {
+      "slug": "handover-ai-agent-team-page",
+      "title": "Handover AI Agent Team Page",
+      "description": "A cool grey desk of black tabbed folders for a team of AI agents that works overnight, with glossy 3D ribbons, blades and coils rendered in code and example runs that play out hour by hour",
+      "category": "web",
+      "theme": "light",
+      "added": "Dec 27, 2026",
+      "bestFor": [
+        "AI agent platforms",
+        "multi-agent orchestration products",
+        "workflow automation startups",
+        "AI productivity tools",
+        "early access and waitlist pages"
+      ],
+      "style": [
+        "light",
+        "3d",
+        "folder-tabs",
+        "oversized-type",
+        "canvas",
+        "minimal"
+      ],
+      "sections": [
+        "header",
+        "hero",
+        "nav",
+        "agents",
+        "example-runs",
+        "control",
+        "faq",
+        "cta",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "AI Agent Cards — InstaLanding COMPONENTS",
+          "href": "https://instalanding.ai/components/ai-agent-cards",
+          "note": "The folder shape, the three hover cards and the 3D renderer come from InstaLanding's own component"
+        }
+      ],
+      "files": {
+        "html": "pages/handover-ai-agent-team-page/index.html",
+        "prompt": "pages/handover-ai-agent-team-page/PROMPT.md",
+        "preview": "pages/handover-ai-agent-team-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/handover-ai-agent-team.html",
+      "page": "https://instalanding.ai/prompt/handover-ai-agent-team-page"
+    },
     {
       "slug": "biscuit-ai-answer-fetcher-page",
       "title": "Biscuit AI Answer Fetcher Page",

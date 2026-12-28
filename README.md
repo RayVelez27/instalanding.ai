@@ -41,7 +41,19 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Dec 20, 2026 · 101 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Dec 27, 2026 · 104 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+
+<p><a href="pages/verdaille-living-painting-page"><img src="pages/verdaille-living-painting-page/preview.jpg" width="400" alt="Verdaille Living Painting Page"></a></p>
+<p><b><a href="pages/verdaille-living-painting-page">Verdaille Living Painting Page</a></b> · <sub>PAGE · Dec 27, 2026</sub><br>A dusk hilltop painted live in code, where an embroidered crimson banner streams from a staff, answers your pointer, turns to depth lines and bones as you scroll, and changes its weather when you ask in plain words<br><sub><a href="pages/verdaille-living-painting-page/index.html">Code</a> · <a href="pages/verdaille-living-painting-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/verdaille-living-painting.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/iso-city-apartments-page"><img src="pages/iso-city-apartments-page/preview.jpg" width="400" alt="Iso City Apartments Page"></a></p>
+<p><b><a href="pages/iso-city-apartments-page">Iso City Apartments Page</a></b> · <sub>PAGE · Dec 27, 2026</sub><br>An eight-floor apartment tower drawn in CSS that the page rides down one floor at a time, with a day and night switch that turns the sky, the windows and the headline, and a facade where you pick an open home<br><sub><a href="pages/iso-city-apartments-page/index.html">Code</a> · <a href="pages/iso-city-apartments-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/iso-city-apartments.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/handover-ai-agent-team-page"><img src="pages/handover-ai-agent-team-page/preview.jpg" width="400" alt="Handover AI Agent Team Page"></a></p>
+<p><b><a href="pages/handover-ai-agent-team-page">Handover AI Agent Team Page</a></b> · <sub>PAGE · Dec 27, 2026</sub><br>A cool grey desk of black tabbed folders for a team of AI agents that works overnight, with glossy 3D ribbons, blades and coils rendered in code and example runs that play out hour by hour<br><sub><a href="pages/handover-ai-agent-team-page/index.html">Code</a> · <a href="pages/handover-ai-agent-team-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/handover-ai-agent-team.html">Live demo</a></sub></p>
+<br>
 
 **New category: COMPONENTS.** 10 single-file UI components so far, newest first, below and in [Components](#components).
 
@@ -461,6 +473,18 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/verdaille-living-painting-page"><img src="pages/verdaille-living-painting-page/preview.jpg" width="400" alt="Verdaille Living Painting Page"></a></p>
+<p><b><a href="pages/verdaille-living-painting-page">Verdaille Living Painting Page</a></b><br>A dusk hilltop painted live in code, where an embroidered crimson banner streams from a staff, answers your pointer, turns to depth lines and bones as you scroll, and changes its weather when you ask in plain words<br><sub>dark · webgl · painterly · cloth-simulation</sub></p>
+<br>
+
+<p><a href="pages/iso-city-apartments-page"><img src="pages/iso-city-apartments-page/preview.jpg" width="400" alt="Iso City Apartments Page"></a></p>
+<p><b><a href="pages/iso-city-apartments-page">Iso City Apartments Page</a></b><br>An eight-floor apartment tower drawn in CSS that the page rides down one floor at a time, with a day and night switch that turns the sky, the windows and the headline, and a facade where you pick an open home<br><sub>light · isometric · css-3d · scroll-story</sub></p>
+<br>
+
+<p><a href="pages/handover-ai-agent-team-page"><img src="pages/handover-ai-agent-team-page/preview.jpg" width="400" alt="Handover AI Agent Team Page"></a></p>
+<p><b><a href="pages/handover-ai-agent-team-page">Handover AI Agent Team Page</a></b><br>A cool grey desk of black tabbed folders for a team of AI agents that works overnight, with glossy 3D ribbons, blades and coils rendered in code and example runs that play out hour by hour<br><sub>light · 3d · folder-tabs · oversized-type</sub></p>
+<br>
+
 <p><a href="pages/biscuit-ai-answer-fetcher-page"><img src="pages/biscuit-ai-answer-fetcher-page/preview.jpg" width="400" alt="Biscuit AI Answer Fetcher Page"></a></p>
 <p><b><a href="pages/biscuit-ai-answer-fetcher-page">Biscuit AI Answer Fetcher Page</a></b><br>A grass-green and indigo page for an AI that searches a team's docs, chats and tickets, where a purple car with a dog drives a painted road scooping up each source as a tennis ball before the answer lands<br><sub>illustrated · playful · canvas-sprites · indigo</sub></p>
 <br>
