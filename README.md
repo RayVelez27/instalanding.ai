@@ -41,7 +41,15 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Dec 27, 2026 · 104 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Dec 31, 2026 · 104 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+
+<p><a href="systems/meridian-v2"><img src="systems/meridian-v2/preview.jpg" width="400" alt="Meridian V2 design system"></a></p>
+<p><b><a href="systems/meridian-v2">Meridian V2</a></b> · <sub>DESIGN SYSTEM · Dec 31, 2026</sub><br>Soft big-tech storefront: white panels on grey, oversized Inter, one coral accent and five fabric characters<br><sub>14 components · 59 tokens · from <a href="pages/led-metro-tech-storefront-v2">LED Metro Tech Storefront V2</a></sub></p>
+<br>
+
+<p><a href="pages/led-metro-tech-storefront-v2"><img src="pages/led-metro-tech-storefront-v2/preview.jpg" width="400" alt="LED Metro Tech Storefront V2"></a></p>
+<p><b><a href="pages/led-metro-tech-storefront-v2">LED Metro Tech Storefront V2</a></b> · <sub>PAGE · Dec 31, 2026</sub><br>A big-tech devices homepage hosted by five stitched fabric characters on a mossy branch, with a live assistant dashboard, a branch that grows as you scroll and one coral red accent<br><sub><a href="pages/led-metro-tech-storefront-v2/index.html">Code</a> · <a href="pages/led-metro-tech-storefront-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/led-metro-tech-storefront-v2.html">Live demo</a></sub></p>
+<br>
 
 <p><a href="pages/verdaille-living-painting-page"><img src="pages/verdaille-living-painting-page/preview.jpg" width="400" alt="Verdaille Living Painting Page"></a></p>
 <p><b><a href="pages/verdaille-living-painting-page">Verdaille Living Painting Page</a></b> · <sub>PAGE · Dec 27, 2026</sub><br>A dusk hilltop painted live in code, where an embroidered crimson banner streams from a staff, answers your pointer, turns to depth lines and bones as you scroll, and changes its weather when you ask in plain words<br><sub><a href="pages/verdaille-living-painting-page/index.html">Code</a> · <a href="pages/verdaille-living-painting-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/verdaille-living-painting.html">Live demo</a></sub></p>
@@ -473,6 +481,10 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/led-metro-tech-storefront-v2"><img src="pages/led-metro-tech-storefront-v2/preview.jpg" width="400" alt="LED Metro Tech Storefront V2"></a></p>
+<p><b><a href="pages/led-metro-tech-storefront-v2">LED Metro Tech Storefront V2</a></b><br>A big-tech devices homepage hosted by five stitched fabric characters on a mossy branch, with a live assistant dashboard, a branch that grows as you scroll and one coral red accent<br><sub>light · 3d · characters · canvas</sub></p>
+<br>
+
 <p><a href="pages/verdaille-living-painting-page"><img src="pages/verdaille-living-painting-page/preview.jpg" width="400" alt="Verdaille Living Painting Page"></a></p>
 <p><b><a href="pages/verdaille-living-painting-page">Verdaille Living Painting Page</a></b><br>A dusk hilltop painted live in code, where an embroidered crimson banner streams from a staff, answers your pointer, turns to depth lines and bones as you scroll, and changes its weather when you ask in plain words<br><sub>dark · webgl · painterly · cloth-simulation</sub></p>
 <br>
@@ -765,10 +777,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 <p><b><a href="pages/blackletter-biology-workbench">Blackletter Biology Workbench</a></b><br>A computational biology platform set like an illuminated manuscript, with blackletter headings lit by a WebGL shader and hand-drawn lab sketches in the margins<br><sub>light · editorial · blackletter · webgl</sub></p>
 <br>
 
-<p><a href="pages/led-metro-tech-storefront"><img src="pages/led-metro-tech-storefront/preview.jpg" width="400" alt="LED Metro Tech Storefront"></a></p>
-<p><b><a href="pages/led-metro-tech-storefront">LED Metro Tech Storefront</a></b><br>A big-tech devices homepage in warm clay and glass, with a live LED metro map for a hero, a Personal/Business switch that rewrites the page, and a dot-matrix ticker<br><sub>light · claymorphism · glassmorphism · led-dot-matrix</sub></p>
-<br>
-
 <p><a href="pages/hazard-terminal-security-page"><img src="pages/hazard-terminal-security-page/preview.jpg" width="400" alt="Hazard Terminal Security Page"></a></p>
 <p><b><a href="pages/hazard-terminal-security-page">Hazard Terminal Security Page</a></b><br>Antivirus as an amber hazard terminal, with a spinning seal HUD, a live scan where three cores vote and a searchable grid of 72 spirits guarding threats<br><sub>dark · hud · terminal · amber</sub></p>
 <br>
@@ -896,6 +904,10 @@ Each system is extracted from one of the pages above. Open `specimen.html` to se
 link the system's CSS to use it, or explore it live with a token playground at
 [instalanding.ai/systems](https://instalanding.ai/systems).
 
+<p><a href="systems/meridian-v2"><img src="systems/meridian-v2/preview.jpg" width="400" alt="Meridian V2 design system"></a></p>
+<p><b><a href="systems/meridian-v2">Meridian V2</a></b> · <sub><code>meridian-v2@2.0.0</code></sub><br>Soft big-tech storefront: white panels on grey, oversized Inter, one coral accent and five fabric characters<br><sub>14 components · 59 tokens · from <a href="pages/led-metro-tech-storefront-v2">LED Metro Tech Storefront V2</a></sub></p>
+<br>
+
 <p><a href="systems/nova"><img src="systems/nova/preview.jpg" width="400" alt="Nova design system"></a></p>
 <p><b><a href="systems/nova">Nova</a></b> · <sub><code>nova@1.0.0</code></sub><br>Violet-black fintech: credit cards drawn in CSS, a scan line that turns them into live code, and heavy capitals lit by an oklch glow<br><sub>11 components · 74 tokens · from <a href="pages/card-scanner-finance-page">Card Scanner Finance Page</a></sub></p>
 <br>
@@ -938,10 +950,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 
 <p><a href="systems/overclock"><img src="systems/overclock/preview.jpg" width="400" alt="Overclock design system"></a></p>
 <p><b><a href="systems/overclock">Overclock</a></b> · <sub><code>overclock@1.0.0</code></sub><br>A black-and-white manga issue: ink panels, screentone, shouted lettering and a sliced retro sun<br><sub>14 components · 69 tokens · from <a href="pages/manga-panel-dev-tool-page">Manga Panel Dev Tool Page</a></sub></p>
-<br>
-
-<p><a href="systems/meridian"><img src="systems/meridian/preview.jpg" width="400" alt="Meridian design system"></a></p>
-<p><b><a href="systems/meridian">Meridian</a></b> · <sub><code>meridian@1.0.0</code></sub><br>Light big-tech storefront: warm clay, frosted glass, an LED dot-matrix display and a Fraunces italic accent<br><sub>14 components · 84 tokens · from <a href="pages/led-metro-tech-storefront">LED Metro Tech Storefront</a></sub></p>
 <br>
 
 <p><a href="systems/thorn"><img src="systems/thorn/preview.jpg" width="400" alt="Thorn design system"></a></p>

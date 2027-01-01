@@ -1,0 +1,85 @@
+/* InstaLanding design system · Meridian V2 · meridian-v2@2.0.0
+   Extracted from https://instalanding.ai/demos/led-metro-tech-storefront-v2.html
+   Fonts (Google Fonts): Inter 400-800 with optical sizing, Archivo 300-900 at widths 100-125 */
+:root {
+  /* Color · core */
+  --md-bg: #E3E3E3;
+  --md-panel: #FBFBFB;
+  --md-well: #F1F1F1;
+  --md-ink: #1D1D1D;
+  --md-gray: #6D6D6D;
+  --md-coral: #FC413D;
+  --md-coral-deep: #D92622;
+
+  /* Color · accents */
+  --md-line: #E3E3E3;
+  --md-window: #EEEEEE;
+  --md-screen: #F5F5F5;
+  --md-coral-soft: #EC9B93;
+  --md-coral-tint: #FCE8E3;
+  --md-live: #5FAF50;
+  --md-amber: #FCC843;
+
+  /* Color · cast */
+  --md-lilac: #C697CC;
+  --md-sage: #929B7F;
+  --md-mustard: #F0A12C;
+  --md-indigo: #19305A;
+  --md-red: #B81B15;
+
+  /* Type · families */
+  --md-font-display: "Inter", system-ui, sans-serif;
+  --md-font-body: "Inter", system-ui, sans-serif;
+  --md-font-wide: "Archivo", "Inter", sans-serif;
+
+  /* Type · scale */
+  --md-display-xl: 120px;
+  --md-display-lg: 100px;
+  --md-display-md: 80px;
+  --md-title-lg: 32px;
+  --md-title: 24px;
+  --md-body-lg: 18px;
+  --md-body: 16px;
+  --md-body-sm: 14px;
+  --md-label: 12px;
+  --md-tracking-display: -0.05em;
+  --md-tracking-title: -0.03em;
+
+  /* Shape · radii */
+  --md-radius-pill: 999px;
+  --md-radius-panel: 48px;
+  --md-radius-card: 32px;
+  --md-radius-tile: 24px;
+  --md-radius-row: 16px;
+  --md-radius-sm: 12px;
+  --md-radius-chip: 8px;
+
+  /* Shape · borders */
+  --md-border: 1px;
+
+  /* Depth · soft and plush */
+  --md-shadow-tile: 0 4px 12px rgba(0,0,0,0.04);
+  --md-shadow-input: 0 5px 12px rgba(0,0,0,0.1);
+  --md-shadow-window: 0 8px 24px rgba(0,0,0,0.08);
+  --md-shadow-card: 0 8px 28px rgba(0,0,0,0.1);
+  --md-plush: inset 0 1px 2px rgba(255,255,255,0.25), inset 0 -3px 5px rgba(0,0,0,0.27), 0 7px 15px rgba(0,0,0,0.1);
+  --md-plush-light: radial-gradient(120% 130% at 32% 0, rgba(255,255,255,0.17), transparent 62%);
+
+  /* Motion · easing */
+  --md-ease-out: cubic-bezier(.16, 1, .3, 1);
+  --md-ease-spring: cubic-bezier(.2, 1.4, .4, 1);
+
+  /* Motion · durations */
+  --md-dur-fast: 0.2s;
+  --md-dur: 0.35s;
+  --md-dur-slow: 0.52s;
+  --md-dur-drop: 0.9s;
+  --md-dur-spin: 1.1s;
+
+  /* Space · layout */
+  --md-page-max: 1424px;
+  --md-gutter: 24px;
+  --md-section-y: 100px;
+  --md-gap: 8px;
+  --md-gap-card: 16px;
+}

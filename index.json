@@ -5,6 +5,49 @@
   "count": 104,
   "pages": [
     {
+      "slug": "led-metro-tech-storefront-v2",
+      "title": "LED Metro Tech Storefront V2",
+      "description": "A big-tech devices homepage hosted by five stitched fabric characters on a mossy branch, with a live assistant dashboard, a branch that grows as you scroll and one coral red accent",
+      "category": "web",
+      "theme": "light",
+      "added": "Dec 31, 2026",
+      "bestFor": [
+        "consumer electronics and hardware launches",
+        "big-tech style company homepages",
+        "AI assistant announcements",
+        "brands with a cast of characters"
+      ],
+      "style": [
+        "light",
+        "3d",
+        "characters",
+        "canvas",
+        "scroll-driven",
+        "oversized-type"
+      ],
+      "sections": [],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/led-metro-tech-storefront-v2/index.html",
+        "prompt": "pages/led-metro-tech-storefront-v2/PROMPT.md",
+        "preview": "pages/led-metro-tech-storefront-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/led-metro-tech-storefront-v2.html",
+      "page": "https://instalanding.ai/prompt/led-metro-tech-storefront-v2"
+    },
+    {
       "slug": "verdaille-living-painting-page",
       "title": "Verdaille Living Painting Page",
       "description": "A dusk hilltop painted live in code, where an embroidered crimson banner streams from a staff, answers your pointer, turns to depth lines and bones as you scroll, and changes its weather when you ask in plain words",
@@ -4504,75 +4547,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/mistfold-biology-workbench.html",
       "page": "https://instalanding.ai/prompt/blackletter-biology-workbench"
-    },
-    {
-      "slug": "led-metro-tech-storefront",
-      "title": "LED Metro Tech Storefront",
-      "description": "A big-tech devices homepage in warm clay and glass, with a live LED metro map for a hero, a Personal/Business switch that rewrites the page, and a dot-matrix ticker",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 15, 2026",
-      "bestFor": [
-        "consumer electronics and hardware launches",
-        "big-tech style company homepages",
-        "software suites with personal and business audiences",
-        "AI assistant announcements"
-      ],
-      "style": [
-        "light",
-        "claymorphism",
-        "glassmorphism",
-        "led-dot-matrix",
-        "editorial",
-        "gsap"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "quick-links",
-        "featured",
-        "travel",
-        "ai",
-        "faq",
-        "ballot",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [
-          {
-            "name": "gsap",
-            "version": "3.12.2",
-            "cdn": "cdnjs"
-          }
-        ],
-        "fonts": [
-          "Bricolage Grotesque",
-          "Fraunces",
-          "Instrument Sans",
-          "Inter"
-        ],
-        "features": [
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [
-        {
-          "label": "CSS LED Challenge by Ben Evans (ivorjetski) on CodePen",
-          "href": "https://codepen.io/editor/ivorjetski/pen/01a07dcf-a1e8-7ab6-aea1-aa98135803b3",
-          "note": "The LED dot-matrix style the metro maps are adapted from"
-        }
-      ],
-      "files": {
-        "html": "pages/led-metro-tech-storefront/index.html",
-        "prompt": "pages/led-metro-tech-storefront/PROMPT.md",
-        "preview": "pages/led-metro-tech-storefront/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/meridian-led-storefront.html",
-      "page": "https://instalanding.ai/prompt/led-metro-tech-storefront"
     },
     {
       "slug": "hazard-terminal-security-page",

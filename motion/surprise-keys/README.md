@@ -50,4 +50,4 @@ playful brand marks and logo heroes, keyboard, gadget and hardware launches, int
 - [Squircle Keycap Product Page](../../pages/squircle-keycap-product-page)
 - [Machine Front Panel Page](../../pages/machine-front-panel-page)
 - [Notched Panel Catalog Page](../../pages/notched-panel-catalog-page)
-- [LED Metro Tech Storefront](../../pages/led-metro-tech-storefront)
+- [LED Metro Tech Storefront V2](../../pages/led-metro-tech-storefront-v2)

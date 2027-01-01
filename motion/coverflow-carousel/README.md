@@ -50,7 +50,7 @@ music and media libraries, portfolio and case-study rails, product galleries, ev
 - [Starfork Game Studio Landing Page](../../pages/starfork-game-studio-landing-page)
 - [Maasai-Inspired Event Landing Page](../../pages/maasai-inspired-event-landing-page)
 - [Holographic Ticket Landing Page](../../pages/holographic-ticket-landing-page)
-- [LED Metro Tech Storefront](../../pages/led-metro-tech-storefront)
+- [LED Metro Tech Storefront V2](../../pages/led-metro-tech-storefront-v2)
 
 ## Built on
 
