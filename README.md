@@ -41,7 +41,11 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Dec 31, 2026 · 105 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Jan 1, 2027 · 105 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+
+<p><a href="components/testimonial-carousel"><img src="components/testimonial-carousel/preview.jpg" width="400" alt="Testimonial Carousel"></a></p>
+<p><b><a href="components/testimonial-carousel">Testimonial Carousel</a></b> · <sub>COMPONENT · Jan 1, 2027</sub><br>A row of seven customer quotes where the open card shows the words beside an anime-style portrait and its neighbours shrink to slim strips joined by liquid necks: it moves along by itself, or click a strip, swipe or use the arrow keys, and the next card widens as its logo, quote and name fade in one after another<br><sub>Plain HTML, CSS and JS · seven portraits and logos drawn as SVG in code · layout set by container queries, with tablet and phone versions · autoplay, swipe and keys · Inter and Noto Serif inlined · no image files, no libraries · <a href="https://instalanding.ai/components/testimonial-carousel">Try it live</a> · <a href="components/testimonial-carousel/index.html">Code</a></sub></p>
+<br>
 
 <p><a href="pages/sexton-ai-on-call-page"><img src="pages/sexton-ai-on-call-page/preview.jpg" width="400" alt="Sexton AI On-Call Page"></a></p>
 <p><b><a href="pages/sexton-ai-on-call-page">Sexton AI On-Call Page</a></b> · <sub>PAGE · Dec 31, 2026</sub><br>A black, bone and red storybook page for an AI that takes the overnight on-call shift, where a skull's eye follows your pointer and a small mouse clears falling leaves through a simulated night until one alert needs you<br><sub><a href="pages/sexton-ai-on-call-page/index.html">Code</a> · <a href="pages/sexton-ai-on-call-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/sexton-ai-on-call.html">Live demo</a></sub></p>
@@ -1166,6 +1170,10 @@ choreography, or explore it live in the lab — slow motion, stepping and live k
 Each component is one HTML file with its art, motion and fonts inlined: no install, no build step.
 Open `index.html` to try it, copy it into your page, or try them at [instalanding.ai/components](https://instalanding.ai/components).
 The comment at the top of each file maps its settings, markup and scripts.
+<p><a href="components/testimonial-carousel"><img src="components/testimonial-carousel/preview.jpg" width="400" alt="Testimonial Carousel"></a></p>
+<p><b><a href="components/testimonial-carousel">Testimonial Carousel</a></b> · <sub>testimonials</sub><br>A row of seven customer quotes where the open card shows the words beside an anime-style portrait and its neighbours shrink to slim strips joined by liquid necks: it moves along by itself, or click a strip, swipe or use the arrow keys, and the next card widens as its logo, quote and name fade in one after another<br><sub>Plain HTML, CSS and JS · seven portraits and logos drawn as SVG in code · layout set by container queries, with tablet and phone versions · autoplay, swipe and keys · Inter and Noto Serif inlined · no image files, no libraries · <a href="https://instalanding.ai/components/testimonial-carousel">Try it live</a> · <a href="components/testimonial-carousel/index.html">Code</a></sub></p>
+<br>
+
 <p><a href="components/agent-layer-stack"><img src="components/agent-layer-stack/preview.jpg" width="400" alt="Agent Layer Stack"></a></p>
 <p><b><a href="components/agent-layer-stack">Agent Layer Stack</a></b> · <sub>feature explainer</sub><br>An exploded 3D stack of five plates that explains what an AI agent does after the prompt (intent, planning, reasoning, memory, action): a tour lifts each plate in turn with light pulses running between them while its headline rolls in word by word; hover or click a layer to pin it, pause the tour, or switch between dark and light<br><sub>Canvas 2D isometric plates on a damped spring · word-by-word text reveal in CSS · auto tour with pause · dark and light themes · Archivo variable font inlined · no libraries · <a href="https://instalanding.ai/components/agent-layer-stack">Try it live</a> · <a href="components/agent-layer-stack/index.html">Code</a></sub></p>
 <br>
