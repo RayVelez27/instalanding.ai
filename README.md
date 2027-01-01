@@ -41,7 +41,11 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Dec 31, 2026 · 104 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Dec 31, 2026 · 105 pages · 42 design systems · 18 motion studies · 10 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+
+<p><a href="pages/sexton-ai-on-call-page"><img src="pages/sexton-ai-on-call-page/preview.jpg" width="400" alt="Sexton AI On-Call Page"></a></p>
+<p><b><a href="pages/sexton-ai-on-call-page">Sexton AI On-Call Page</a></b> · <sub>PAGE · Dec 31, 2026</sub><br>A black, bone and red storybook page for an AI that takes the overnight on-call shift, where a skull's eye follows your pointer and a small mouse clears falling leaves through a simulated night until one alert needs you<br><sub><a href="pages/sexton-ai-on-call-page/index.html">Code</a> · <a href="pages/sexton-ai-on-call-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/sexton-ai-on-call.html">Live demo</a></sub></p>
+<br>
 
 <p><a href="systems/meridian-v2"><img src="systems/meridian-v2/preview.jpg" width="400" alt="Meridian V2 design system"></a></p>
 <p><b><a href="systems/meridian-v2">Meridian V2</a></b> · <sub>DESIGN SYSTEM · Dec 31, 2026</sub><br>Soft big-tech storefront: white panels on grey, oversized Inter, one coral accent and five fabric characters<br><sub>14 components · 59 tokens · from <a href="pages/led-metro-tech-storefront-v2">LED Metro Tech Storefront V2</a></sub></p>
@@ -481,6 +485,10 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/sexton-ai-on-call-page"><img src="pages/sexton-ai-on-call-page/preview.jpg" width="400" alt="Sexton AI On-Call Page"></a></p>
+<p><b><a href="pages/sexton-ai-on-call-page">Sexton AI On-Call Page</a></b><br>A black, bone and red storybook page for an AI that takes the overnight on-call shift, where a skull's eye follows your pointer and a small mouse clears falling leaves through a simulated night until one alert needs you<br><sub>dark · illustrated · handwritten · gothic</sub></p>
+<br>
+
 <p><a href="pages/led-metro-tech-storefront-v2"><img src="pages/led-metro-tech-storefront-v2/preview.jpg" width="400" alt="LED Metro Tech Storefront V2"></a></p>
 <p><b><a href="pages/led-metro-tech-storefront-v2">LED Metro Tech Storefront V2</a></b><br>A big-tech devices homepage hosted by five stitched fabric characters on a mossy branch, with a live assistant dashboard, a branch that grows as you scroll and one coral red accent<br><sub>light · 3d · characters · canvas</sub></p>
 <br>

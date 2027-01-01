@@ -2,8 +2,62 @@
   "name": "InstaLanding.ai",
   "url": "https://instalanding.ai",
   "license": "MIT",
-  "count": 104,
+  "count": 105,
   "pages": [
+    {
+      "slug": "sexton-ai-on-call-page",
+      "title": "Sexton AI On-Call Page",
+      "description": "A black, bone and red storybook page for an AI that takes the overnight on-call shift, where a skull's eye follows your pointer and a small mouse clears falling leaves through a simulated night until one alert needs you",
+      "category": "web",
+      "theme": "dark",
+      "added": "Dec 31, 2026",
+      "bestFor": [
+        "AI on-call and incident response tools",
+        "DevOps and SRE products",
+        "monitoring and alerting startups",
+        "AI agents that work overnight",
+        "developer tools with a strong character"
+      ],
+      "style": [
+        "dark",
+        "illustrated",
+        "handwritten",
+        "gothic",
+        "canvas",
+        "red"
+      ],
+      "sections": [
+        "hero",
+        "nav",
+        "night",
+        "how-it-works",
+        "limits",
+        "note",
+        "pricing",
+        "cta",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/sexton-ai-on-call-page/index.html",
+        "prompt": "pages/sexton-ai-on-call-page/PROMPT.md",
+        "preview": "pages/sexton-ai-on-call-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/sexton-ai-on-call.html",
+      "page": "https://instalanding.ai/prompt/sexton-ai-on-call-page"
+    },
     {
       "slug": "led-metro-tech-storefront-v2",
       "title": "LED Metro Tech Storefront V2",
