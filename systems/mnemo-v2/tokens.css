@@ -1,0 +1,124 @@
+/* InstaLanding design system · Mnemo V2 · mnemo-v2@2.0.0
+   Extracted from https://instalanding.ai/demos/mnemo-context-window-v2.html
+   Fonts: Barlow 400-700, Barlow Condensed 700 and 900 italic, Press Start 2P (Google Fonts) */
+:root {
+  /* Color · cabinet */
+  --mn-body: #0D0D0F;
+  --mn-ink: #060607;
+  --mn-rubber: #19191C;
+  --mn-rubber-hi: #29292E;
+  --mn-well: #08080A;
+  --mn-on-light: #141416;
+
+  /* Color · controls */
+  --mn-red: #ED2222;
+  --mn-red-hi: #FF6A58;
+  --mn-red-lo: #8E0808;
+  --mn-blue: #1A6AF3;
+  --mn-blue-hi: #6FA6FF;
+  --mn-blue-lo: #08318A;
+  --mn-white: #E9E9E6;
+  --mn-white-hi: #FFFFFF;
+  --mn-white-lo: #8F8F8C;
+
+  /* Color · lit edges */
+  --mn-led: #FFE94B;
+  --mn-led-glow: rgba(255, 225, 60, 0.5);
+  --mn-cyan: #61F7FF;
+  --mn-cyan-glow: rgba(70, 235, 255, 0.45);
+
+  /* Color · decals & HUD */
+  --mn-card: #F5C916;
+  --mn-card-ink: #17140A;
+  --mn-strip: #C8170F;
+  --mn-orange: #F59A2C;
+  --mn-teal: #29D6D3;
+  --mn-steel: #B0B9BC;
+  --mn-frame: #E1D3B4;
+  --mn-outline: #0A0A0A;
+  --mn-stone: #21363F;
+  --mn-alert: #FFC2B8;
+
+  /* Color · text */
+  --mn-text: #F6F4EE;
+  --mn-text-2: rgba(246, 244, 238, 0.78);
+  --mn-text-3: rgba(246, 244, 238, 0.58);
+  --mn-line: rgba(255, 255, 255, 0.1);
+
+  /* Color · night sky */
+  --mn-sky-1: #030814;
+  --mn-sky-2: #07378F;
+  --mn-sky-3: #2F84E8;
+  --mn-sky-4: #77B4ED;
+
+  /* Color · gradients */
+  --mn-fire: linear-gradient(180deg, #FFF3A0 4%, #FBD21A 38%, #F58A12 68%, #E93A06 96%);
+  --mn-drained: linear-gradient(180deg, #FF7A5E, #D31408 45%, #8D0A05);
+  --mn-bar-gloss: linear-gradient(180deg, rgba(255, 255, 255, 0.75), transparent 40%, rgba(0, 0, 0, 0.35));
+
+  /* Type · families */
+  --mn-font-sans: "Barlow", system-ui, sans-serif;
+  --mn-font-disp: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+  --mn-font-hud: "Press Start 2P", ui-monospace, monospace;
+  --mn-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Type · scale */
+  --mn-display: clamp(54px, 9vw, 128px);
+  --mn-h2-card: clamp(44px, 6.4vw, 78px);
+  --mn-h2: clamp(38px, 5.2vw, 64px);
+  --mn-score: clamp(24px, 3vw, 36px);
+  --mn-plan-name: 32px;
+  --mn-h3: 27px;
+  --mn-lead: 18px;
+  --mn-eyebrow: 17px;
+  --mn-body-size: 16.5px;
+  --mn-small: 15px;
+  --mn-code: 14px;
+  --mn-hud-size: 10px;
+
+  /* Shape · radii */
+  --mn-radius: 8px;
+  --mn-radius-s: 5px;
+  --mn-radius-xs: 3px;
+  --mn-radius-win: 14px;
+  --mn-radius-screen: 22px / 16px;
+  --mn-radius-dome: 999px;
+  --mn-round: 50%;
+
+  /* Depth · surfaces */
+  --mn-raised: inset 0 1px 0 rgba(255, 255, 255, 0.17), inset 1px 0 0 rgba(255, 255, 255, 0.05), inset 0 -2px 0 rgba(0, 0, 0, 0.6), 0 14px 30px -10px #000;
+  --mn-sunk: inset 0 3px 8px #000, inset 0 0 0 1px #000, 0 1px 0 rgba(255, 255, 255, 0.12);
+  --mn-plate-frame: inset 0 0 0 4px var(--mn-orange), inset 0 0 0 9px var(--mn-ink), inset 0 0 0 11px var(--mn-orange), inset 0 0 70px rgba(0, 0, 0, 0.55), 0 24px 50px -16px #000;
+  --mn-bar-frame: 0 0 0 2px var(--mn-outline), 0 0 0 4px var(--mn-frame), 0 0 0 5px var(--mn-outline);
+
+  /* Depth · lit edges */
+  --mn-lit-yellow: 0 0 0 2px var(--mn-led), 0 0 22px var(--mn-led-glow);
+  --mn-lit-cyan: 0 0 0 2px var(--mn-cyan), 0 0 24px var(--mn-cyan-glow);
+
+  /* Depth · textures */
+  --mn-tx-wear: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.32' numOctaves='3' seed='4' stitchTiles='stitch' result='a'/%3E%3CfeColorMatrix in='a' values='0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .94 5 0 0 0 -2.95' result='fl'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.014' numOctaves='3' seed='11' stitchTiles='stitch' result='b'/%3E%3CfeColorMatrix in='b' values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 .9 0 0 -.36' result='cl'/%3E%3CfeComposite in='fl' in2='cl' operator='in'/%3E%3C/filter%3E%3Crect width='512' height='512' filter='url(%23f)'/%3E%3C/svg%3E");
+  --mn-tx-stone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.03' numOctaves='6' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='2.2 0 0 0 -.6 2.2 0 0 0 -.6 2.2 0 0 0 -.6 0 0 0 0 1'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='table' tableValues='.06 .13 .2 .27'/%3E%3CfeFuncG type='table' tableValues='.12 .24 .36 .45'/%3E%3CfeFuncB type='table' tableValues='.16 .31 .45 .54'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='512' height='512' filter='url(%23f)'/%3E%3C/svg%3E");
+  --mn-tx-fence: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' fill='none' stroke-linecap='round'%3E%3Cg stroke='%23000' stroke-width='4'%3E%3Cpath d='M0 1L19 20q3 3 0 6L0 45M44 1L25 20q-3 3 0 6l19 19'/%3E%3C/g%3E%3Cg stroke='%23cab05f' stroke-width='2'%3E%3Cpath d='M0 0L19 19q3 3 0 6L0 44M44 0L25 19q-3 3 0 6l19 19'/%3E%3C/g%3E%3C/svg%3E");
+  --mn-tx-dots: radial-gradient(circle, currentColor 32%, transparent 36%);
+  --mn-tx-scan: repeating-linear-gradient(180deg, rgba(0,0,0,0.34) 0 1px, transparent 1px 3px);
+
+  /* Motion · easing */
+  --mn-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --mn-slam: cubic-bezier(0.5, 0, 0.9, 0.6);
+
+  /* Motion · durations */
+  --mn-press: 0.09s ease-out;
+  --mn-dur-knob: 0.16s;
+  --mn-dur-quick: 0.2s;
+  --mn-dur-slam: 0.34s;
+  --mn-dur-arc: 0.5s;
+  --mn-dur-strike: 1.1s;
+  --mn-dur-drain: 9s;
+
+  /* Space · layout */
+  --mn-wrap: 1140px;
+  --mn-gutter: 44px;
+  --mn-gap: 24px;
+  --mn-sec: 112px;
+  --mn-stage-top: 124px;
+}

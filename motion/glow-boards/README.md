@@ -45,4 +45,4 @@ AI and data product heroes, layered-stack or pipeline metaphors, dark launch pag
 - [Neon Glass App Landing Page](../../pages/neon-glass-app-landing-page)
 - [Icon-Cut Card Stack Page](../../pages/icon-cut-card-stack-page)
 - [Holographic Ticket Landing Page](../../pages/holographic-ticket-landing-page)
-- [Recessed Aperture Hero Page](../../pages/recessed-aperture-hero-page)
+- [Recessed Aperture Hero Page V2](../../pages/recessed-aperture-hero-page-v2)

@@ -1,0 +1,94 @@
+/* InstaLanding design system · Hollr V2 · hollr-v2@2.0.0
+   Extracted from https://instalanding.ai/demos/hollr-messenger-v2.html
+   Fonts (Google Fonts): Bagel Fat One, Neuton 400/700 + italic; Verdana and Tahoma are system faces */
+:root {
+  /* Color · night */
+  --hl-ink-2: #170838;
+  --hl-night-hi: #34157A;
+  --hl-vinyl: #0E0330;
+  --hl-rim: #6A3FC0;
+
+  /* Color · brand */
+  --hl-p1: #6A1FD6;
+  --hl-p2: #C0169F;
+  --hl-tab: #C9A4FF;
+  --hl-gold: #E6E82A;
+  --hl-ok: #3FBF5A;
+
+  /* Color · window */
+  --hl-win: #DCCDF8;
+  --hl-win-2: #F3ECFF;
+  --hl-win-top: #E9DEFC;
+  --hl-lilac: #F6F0FF;
+  --hl-bar-hi: #FBF7FF;
+  --hl-bar-lo: #CDB8F1;
+  --hl-line: #5B3F93;
+  --hl-line-soft: #C3AEEA;
+  --hl-well: #8A6CC4;
+  --hl-track: #B79AE6;
+  --hl-track-hi: #EFE6FF;
+
+  /* Color · text */
+  --hl-text: #22104A;
+  --hl-title: #35107E;
+  --hl-plum: #2B0A63;
+  --hl-navy: #43139C;
+  --hl-muted: #4B3A72;
+  --hl-whisper: #6B6F78;
+  --hl-lede: #EADFFF;
+  --hl-haze: #D9C6FF;
+  --hl-mist: #C1A9E0;
+
+  /* Type · families */
+  --hl-font-display: "Bagel Fat One", "Arial Rounded MT Bold", sans-serif;
+  --hl-font-copy: "Neuton", Georgia, serif;
+  --hl-font-body: Verdana, Tahoma, sans-serif;
+  --hl-font-mono: Tahoma, Verdana, sans-serif;
+
+  /* Type · scale */
+  --hl-step-hero: clamp(44px, 7.4vw, 108px);
+  --hl-step-xl: clamp(36px, 4.4vw, 60px);
+  --hl-step-lg: clamp(36px, 4vw, 56px);
+  --hl-step-num: 76px;
+  --hl-step-title: 24px;
+  --hl-step-ui: 14px;
+  --hl-step-small: 12px;
+  --hl-step-label: 11px;
+  --hl-step-micro: 10.5px;
+
+  /* Shape · radii */
+  --hl-r-out: 26px;
+  --hl-r-in: 12px;
+  --hl-radius-pill: 999px;
+  --hl-radius-well: 14px;
+  --hl-radius-bubble: 18px;
+  --hl-radius-sm: 7px;
+
+  /* Shape · vinyl */
+  --hl-tube: 14px;
+
+  /* Depth · shadows */
+  --hl-shadow-window: 0 50px 110px rgba(10, 2, 44, 0.7);
+  --hl-shadow-card: 0 26px 54px rgba(10, 2, 44, 0.5);
+  --hl-shadow-well: inset 0 3px 8px rgba(60, 20, 130, 0.22);
+  --hl-shadow-bar: 0 2px 0 var(--hl-rim), 0 14px 30px rgba(10, 2, 44, 0.5);
+
+  /* Motion · easing */
+  --hl-ease: cubic-bezier(.2,.8,.2,1);
+  --hl-ease-spring: cubic-bezier(.34,1.56,.64,1);
+  --hl-squish: cubic-bezier(.34,1.7,.5,1);
+
+  /* Motion · durations */
+  --hl-dur: .25s;
+  --hl-dur-press: .35s;
+  --hl-dur-msg: .45s;
+  --hl-dur-jelly: .7s;
+  --hl-dur-ring: 7s;
+
+  /* Space · layout */
+  --hl-page-max: 1200px;
+  --hl-gutter: 20px;
+  --hl-section-y: 110px;
+  --hl-gap: 20px;
+  --hl-pane-gap: 10px;
+}

@@ -2,8 +2,428 @@
   "name": "InstaLanding.ai",
   "url": "https://instalanding.ai",
   "license": "MIT",
-  "count": 105,
+  "count": 106,
   "pages": [
+    {
+      "slug": "retro-messenger-agent-page-v2",
+      "title": "Retro Messenger Agent Page V2",
+      "description": "An AI agent as your old instant-messenger buddy, rebuilt in glossy inflated plastic: puffed-up lettering, gel buttons, vinyl window frames and a chat window that really plans and runs tasks",
+      "category": "web",
+      "theme": "dark",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "consumer AI assistants",
+        "AI agents with a friendly face",
+        "chat and messaging products",
+        "nostalgic or playful brands"
+      ],
+      "style": [
+        "dark",
+        "y2k",
+        "inflated-3d",
+        "skeuomorphic",
+        "purple",
+        "interactive-demo"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "features",
+        "how",
+        "faq",
+        "cta"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“80s / 90s Computer Pack” by TheAlex",
+          "href": "https://sketchfab.com/",
+          "note": "One of four Sketchfab models (CC BY 4.0) that inspired the look, with “Win95 Icons” by Rixx, “Windows 95” by Windows PC NT 3.0 and “Microsoft Windows Logo flag 3D” by Ernesto Sanabria Gonzalez. No model, texture or logo is used"
+        }
+      ],
+      "files": {
+        "html": "pages/retro-messenger-agent-page-v2/index.html",
+        "prompt": "pages/retro-messenger-agent-page-v2/PROMPT.md",
+        "preview": "pages/retro-messenger-agent-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/hollr-messenger-v2.html",
+      "page": "https://instalanding.ai/prompt/retro-messenger-agent-page-v2"
+    },
+    {
+      "slug": "faceted-iceberg-platform-page-v2",
+      "title": "Faceted Iceberg Platform Page V2",
+      "description": "An AI agent platform in one electric blue on warm paper, with dithered grounds, six pixel-art agents and a dashboard that plays a whole request through as you scroll",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "AI agent platforms",
+        "enterprise AI and orchestration",
+        "workflow automation",
+        "B2B SaaS with per-seat pricing"
+      ],
+      "style": [
+        "dither",
+        "pixel-art",
+        "electric-blue",
+        "swiss",
+        "scroll-driven",
+        "light"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "demo",
+        "problem",
+        "how-it-works",
+        "features",
+        "audit-log",
+        "control",
+        "stats",
+        "pricing",
+        "faq",
+        "cta",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/faceted-iceberg-platform-page-v2/index.html",
+        "prompt": "pages/faceted-iceberg-platform-page-v2/PROMPT.md",
+        "preview": "pages/faceted-iceberg-platform-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/halcyra-agents-v2.html",
+      "page": "https://instalanding.ai/prompt/faceted-iceberg-platform-page-v2"
+    },
+    {
+      "slug": "many-hands-agent-swarm-page",
+      "title": "Many Hands Agent Swarm Page",
+      "description": "A quiet editorial page for a swarm of AI agents, where a cluster of glossy orange foil balls splits into a ring, scatters to work and comes back together as you scroll",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "AI agent platforms",
+        "multi-agent and research tools",
+        "developer and workflow products",
+        "studio and launch pages"
+      ],
+      "style": [
+        "3d",
+        "webgl",
+        "editorial",
+        "minimal",
+        "scroll-driven",
+        "orange"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "how-it-works",
+        "calculator",
+        "features",
+        "cta",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/many-hands-agent-swarm-page/index.html",
+        "prompt": "pages/many-hands-agent-swarm-page/PROMPT.md",
+        "preview": "pages/many-hands-agent-swarm-page/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/many-hands-agent-swarm.html",
+      "page": "https://instalanding.ai/prompt/many-hands-agent-swarm-page"
+    },
+    {
+      "slug": "clay-saas-platform-page-v2",
+      "title": "Clay SaaS Platform Page V2",
+      "description": "An AI agent platform seen from a starship bridge: a nebula through the forward window, blast-door module cards, tread-plate panels and textures generated in the browser",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "AI agent platforms",
+        "developer APIs",
+        "SaaS control planes",
+        "workflow automation",
+        "space and hardware brands"
+      ],
+      "style": [
+        "sci-fi",
+        "glass",
+        "metal",
+        "procedural textures",
+        "nebula",
+        "purple"
+      ],
+      "sections": [
+        "nav",
+        "menu",
+        "hero",
+        "platform",
+        "modules",
+        "how-it-works",
+        "pipelines",
+        "testimonials",
+        "faq",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "webgl",
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Sci-Fi Spaceship Bridge” by dylanheyes",
+          "href": "https://sketchfab.com/dylanheyes",
+          "note": "The materials were studied from this model (CC BY 4.0); nothing is copied from it"
+        },
+        {
+          "label": "Generate button by dexter-st on Uiverse",
+          "href": "https://uiverse.io/",
+          "note": "The split-letter button is adapted from this one"
+        }
+      ],
+      "files": {
+        "html": "pages/clay-saas-platform-page-v2/index.html",
+        "prompt": "pages/clay-saas-platform-page-v2/PROMPT.md",
+        "preview": "pages/clay-saas-platform-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/dermexcel-clay-hero-v2.html",
+      "page": "https://instalanding.ai/prompt/clay-saas-platform-page-v2"
+    },
+    {
+      "slug": "orrery-reasoning-engine-page-v2",
+      "title": "Orrery Reasoning Engine Page V2",
+      "description": "An AI reasoning engine drawn as a brass orrery: a working 3D instrument with enamel planets, built in code, shown through turned-brass windows on brushed metal",
+      "category": "web",
+      "theme": "dark",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "AI models and reasoning products",
+        "research and analytics tools",
+        "enterprise AI platforms",
+        "luxury and craft brands"
+      ],
+      "style": [
+        "3d",
+        "webgl",
+        "brass",
+        "skeuomorphic",
+        "scroll-driven",
+        "dark"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "intro",
+        "features",
+        "how-it-works",
+        "product",
+        "testimonials",
+        "pricing",
+        "faq",
+        "team",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Solar System Model (Orrery)” by Smoggybeard",
+          "href": "https://sketchfab.com/3d-models/solar-system-model-orrery-ca0a6f6971a94fcc8d47421342dc6f40",
+          "note": "The instrument's design follows this model (CC BY 4.0), rebuilt in code; keep the credit in the footer"
+        }
+      ],
+      "files": {
+        "html": "pages/orrery-reasoning-engine-page-v2/index.html",
+        "prompt": "pages/orrery-reasoning-engine-page-v2/PROMPT.md",
+        "preview": "pages/orrery-reasoning-engine-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/orrery-engine-v2.html",
+      "page": "https://instalanding.ai/prompt/orrery-reasoning-engine-page-v2"
+    },
+    {
+      "slug": "recessed-aperture-hero-page-v2",
+      "title": "Recessed Aperture Hero Page V2",
+      "description": "A context layer for agents built like an arcade cabinet: barbed wire, life bars, red dome buttons, pixel scores and a working eviction console around a yellow-lit aperture",
+      "category": "web",
+      "theme": "dark",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "agent memory infrastructure",
+        "LLM platform APIs",
+        "AI developer tools",
+        "gaming and esports products"
+      ],
+      "style": [
+        "dark",
+        "arcade",
+        "retro-gaming",
+        "skeuomorphic",
+        "condensed-type",
+        "interactive"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "features",
+        "stats",
+        "how-it-works",
+        "console",
+        "pricing",
+        "faq",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "Parallax 404 by Rafaela Lucas",
+          "href": "https://www.rafaelalucas.com",
+          "note": "The aperture and its drifting layers are adapted from this pen."
+        },
+        {
+          "label": "“Final Fight Arcade” by brysew",
+          "href": "https://sketchfab.com/3d-models/final-fight-arcade-c4e40934bb764f93b1d0ed42a0579fa2",
+          "note": "Studied for the cabinet materials (CC BY 4.0); no model, image or artwork from it is in the file"
+        }
+      ],
+      "files": {
+        "html": "pages/recessed-aperture-hero-page-v2/index.html",
+        "prompt": "pages/recessed-aperture-hero-page-v2/PROMPT.md",
+        "preview": "pages/recessed-aperture-hero-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/mnemo-context-window-v2.html",
+      "page": "https://instalanding.ai/prompt/recessed-aperture-hero-page-v2"
+    },
+    {
+      "slug": "bryo-ai-moss-cultivation-page-v2",
+      "title": "Bryo AI Moss Cultivation Page V2",
+      "description": "A page for an AI that grows moss, built on a forest floor generated in code: scroll flies you over a floating mossy mountain and down into hills of stone, leaf litter and green",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "climate and nature tech",
+        "agritech and biotech",
+        "AI that tends physical things",
+        "landscaping and green building"
+      ],
+      "style": [
+        "generated-terrain",
+        "canvas-art",
+        "scroll-driven",
+        "nature",
+        "earthy",
+        "interactive"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "use-cases",
+        "how-it-works",
+        "product",
+        "pricing",
+        "faq",
+        "cta",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [
+          "Inter Tight",
+          "JetBrains Mono"
+        ],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Moss and rocks” by Romain Salvini",
+          "href": "https://sketchfab.com/3d-models/moss-and-rocks-a8dba98125ec4e3db61e7e3fd86f4bb1",
+          "note": "Studied for the look and colours (CC BY-NC-SA 4.0); none of the scan is in the file"
+        }
+      ],
+      "files": {
+        "html": "pages/bryo-ai-moss-cultivation-page-v2/index.html",
+        "prompt": "pages/bryo-ai-moss-cultivation-page-v2/PROMPT.md",
+        "preview": "pages/bryo-ai-moss-cultivation-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/bryo-ai-moss-cultivation-v2.html",
+      "page": "https://instalanding.ai/prompt/bryo-ai-moss-cultivation-page-v2"
+    },
     {
       "slug": "ochre-ai-meditation-app-page-v2",
       "title": "Ochre AI Meditation App Page V2",
@@ -1115,61 +1535,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/nimbus-ai-assistant.html",
       "page": "https://instalanding.ai/prompt/nimbus-ai-assistant-page"
-    },
-    {
-      "slug": "bryo-ai-moss-cultivation-page",
-      "title": "Bryo AI Moss Cultivation Page",
-      "description": "A misty sage-and-lime page for an AI that grows moss, painted in code, where a scroll-driven camera dollies from a floating moss island down into a fogged conifer valley",
-      "category": "web",
-      "theme": "light",
-      "added": "Nov 8, 2026",
-      "bestFor": [
-        "climate and agritech startups",
-        "AI for the physical world",
-        "hardware with a cloud service",
-        "landscape and green-infrastructure teams"
-      ],
-      "style": [
-        "light",
-        "nature",
-        "scroll-story",
-        "canvas-art",
-        "lime"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "use-cases",
-        "how-it-works",
-        "product",
-        "pricing",
-        "faq",
-        "cta",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Inter Tight",
-          "JetBrains Mono"
-        ],
-        "features": [
-          "canvas-2d",
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/bryo-ai-moss-cultivation-page/index.html",
-        "prompt": "pages/bryo-ai-moss-cultivation-page/PROMPT.md",
-        "preview": "pages/bryo-ai-moss-cultivation-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/bryo-ai-moss-cultivation.html",
-      "page": "https://instalanding.ai/prompt/bryo-ai-moss-cultivation-page"
     },
     {
       "slug": "landra-ai-landing-page-generator-page",
@@ -3765,77 +4130,6 @@
       "page": "https://instalanding.ai/prompt/side-quest-adoption-center-page"
     },
     {
-      "slug": "orrery-reasoning-engine-page",
-      "title": "Orrery Reasoning Engine Page",
-      "description": "An AI reasoning engine that shows its work, where the hero window opens onto a canvas orrery and every picture is a live rendering drawn in code",
-      "category": "web",
-      "theme": "dark",
-      "added": "Oct 20, 2026",
-      "bestFor": [
-        "AI models and reasoning products",
-        "research and analytics tools",
-        "enterprise AI platforms",
-        "deep-tech launches"
-      ],
-      "style": [
-        "dark",
-        "generative",
-        "canvas",
-        "gsap",
-        "scroll-driven",
-        "editorial"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "brief",
-        "capabilities",
-        "process",
-        "gallery",
-        "results",
-        "team",
-        "reviews",
-        "pricing",
-        "faq",
-        "contact",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [
-          {
-            "name": "gsap",
-            "version": "3.13.0",
-            "cdn": "jsdelivr"
-          },
-          {
-            "name": "lenis",
-            "version": "1.3.4",
-            "cdn": "jsdelivr"
-          }
-        ],
-        "fonts": [
-          "Hubot Sans",
-          "Instrument Sans"
-        ],
-        "features": [
-          "canvas-2d",
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/orrery-reasoning-engine-page/index.html",
-        "prompt": "pages/orrery-reasoning-engine-page/PROMPT.md",
-        "preview": "pages/orrery-reasoning-engine-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/orrery-engine.html",
-      "page": "https://instalanding.ai/prompt/orrery-reasoning-engine-page"
-    },
-    {
       "slug": "siliq-ai-hardware-lab-page",
       "title": "Siliq AI Hardware Lab Page",
       "description": "A sticker-bright bento for a small-batch AI hardware lab and school, with SVG chips and GPUs and a hero board that breaks apart into a honey flood",
@@ -4684,57 +4978,6 @@
       "page": "https://instalanding.ai/prompt/hazard-terminal-security-page"
     },
     {
-      "slug": "retro-messenger-agent-page",
-      "title": "Retro Messenger Agent Page",
-      "description": "An AI agent pitched as your old instant-messenger buddy, with a working chat window that plans and runs tasks and nudges that shake the screen",
-      "category": "web",
-      "theme": "dark",
-      "added": "Oct 13, 2026",
-      "bestFor": [
-        "consumer AI assistants",
-        "AI agents with a friendly face",
-        "chat and messaging products",
-        "nostalgic or playful brands"
-      ],
-      "style": [
-        "dark",
-        "y2k",
-        "retro-ui",
-        "skeuomorphic",
-        "purple",
-        "interactive-demo"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "features",
-        "how",
-        "faq",
-        "cta"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Oswald",
-          "Neuton"
-        ],
-        "features": [
-          "inline-svg",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/retro-messenger-agent-page/index.html",
-        "prompt": "pages/retro-messenger-agent-page/PROMPT.md",
-        "preview": "pages/retro-messenger-agent-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/hollr-messenger.html",
-      "page": "https://instalanding.ai/prompt/retro-messenger-agent-page"
-    },
-    {
       "slug": "event-horizon-orbital-page",
       "title": "Event Horizon Orbital Page",
       "description": "Satellite servicing under a ray-marched black hole you can drag to orbit, with nine live three.js mission scenes inside amber glass cards",
@@ -4796,64 +5039,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/halcyon-orbital.html",
       "page": "https://instalanding.ai/prompt/event-horizon-orbital-page"
-    },
-    {
-      "slug": "faceted-iceberg-platform-page",
-      "title": "Faceted Iceberg Platform Page",
-      "description": "An AI agent platform drawn in low-poly crystal, with a shape-mosaic hero and an iceberg whose waterline drops as the platform takes on the stack",
-      "category": "web",
-      "theme": "dark",
-      "added": "Oct 13, 2026",
-      "bestFor": [
-        "AI agent platforms",
-        "enterprise AI and orchestration",
-        "developer platforms with a pricing page",
-        "B2B SaaS that needs a stack diagram"
-      ],
-      "style": [
-        "dark",
-        "low-poly",
-        "faceted",
-        "spectrum-gradient",
-        "glassmorphism",
-        "svg-illustration"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "logos",
-        "how",
-        "platform",
-        "stack",
-        "performance",
-        "use-cases",
-        "integrations",
-        "testimonial",
-        "pricing",
-        "faq",
-        "cta"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Outfit"
-        ],
-        "features": [
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/faceted-iceberg-platform-page/index.html",
-        "prompt": "pages/faceted-iceberg-platform-page/PROMPT.md",
-        "preview": "pages/faceted-iceberg-platform-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/halcyra-agents.html",
-      "page": "https://instalanding.ai/prompt/faceted-iceberg-platform-page"
     },
     {
       "slug": "card-scanner-finance-page",
@@ -5355,66 +5540,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/footnote-grounding.html",
       "page": "https://instalanding.ai/prompt/highlighter-markup-page"
-    },
-    {
-      "slug": "recessed-aperture-hero-page",
-      "title": "Recessed Aperture Hero Page",
-      "description": "Soft UI in a violet palette, with an aperture sunk into the page, tokens drifting across it and a working run dial below",
-      "category": "web",
-      "theme": "dark",
-      "added": "Sep 26, 2026",
-      "bestFor": [
-        "agent memory infrastructure",
-        "LLM platform APIs",
-        "AI developer tools",
-        "usage-priced dev products"
-      ],
-      "style": [
-        "purple",
-        "neumorphic",
-        "soft-ui",
-        "parallax",
-        "condensed-type"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "features",
-        "stats",
-        "how-it-works",
-        "console",
-        "pricing",
-        "faq",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Barlow Condensed",
-          "Barlow"
-        ],
-        "features": [
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [
-        {
-          "label": "Parallax 404 by Rafaela Lucas",
-          "href": "https://www.rafaelalucas.com",
-          "note": "The recessed discs, the drifting pills and the doubled figure come from this pen."
-        }
-      ],
-      "files": {
-        "html": "pages/recessed-aperture-hero-page/index.html",
-        "prompt": "pages/recessed-aperture-hero-page/PROMPT.md",
-        "preview": "pages/recessed-aperture-hero-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/mnemo-context-window.html",
-      "page": "https://instalanding.ai/prompt/recessed-aperture-hero-page"
     },
     {
       "slug": "stage-light-launch-page",
@@ -6347,69 +6472,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/monax-analytics.html",
       "page": "https://instalanding.ai/prompt/monax-analytics-landing-page"
-    },
-    {
-      "slug": "clay-saas-platform-page",
-      "title": "Clay SaaS Platform Page",
-      "description": "Liquid-glass agent platform with a three-theme switcher, dark terminal cards and circuit-trace module graphics",
-      "category": "web",
-      "theme": "light",
-      "added": "Sep 21, 2026",
-      "bestFor": [
-        "AI agent platforms",
-        "developer APIs",
-        "SaaS control planes",
-        "workflow automation",
-        "B2B infrastructure"
-      ],
-      "style": [
-        "light",
-        "clay",
-        "neumorphic",
-        "soft-ui",
-        "pastel",
-        "theme-switcher"
-      ],
-      "sections": [
-        "nav",
-        "menu",
-        "hero",
-        "platform",
-        "modules",
-        "how-it-works",
-        "pipelines",
-        "testimonials",
-        "faq",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Funnel Display",
-          "JetBrains Mono"
-        ],
-        "features": [
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [
-        {
-          "label": "Uiverse — generate button by dexter-st",
-          "href": "https://uiverse.io/",
-          "note": "The glossy button the page's accent and lighting are built from."
-        }
-      ],
-      "files": {
-        "html": "pages/clay-saas-platform-page/index.html",
-        "prompt": "pages/clay-saas-platform-page/PROMPT.md",
-        "preview": "pages/clay-saas-platform-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/dermexcel-clay-hero.html",
-      "page": "https://instalanding.ai/prompt/clay-saas-platform-page"
     },
     {
       "slug": "skewed-marquee-wall",

@@ -41,7 +41,35 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 ## New drops
 
 <!-- NEW-DROPS:START -->
-**Updated Jan 1, 2027 · 105 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+**Updated Jan 1, 2027 · 106 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
+
+<p><a href="pages/retro-messenger-agent-page-v2"><img src="pages/retro-messenger-agent-page-v2/preview.jpg" width="400" alt="Retro Messenger Agent Page V2"></a></p>
+<p><b><a href="pages/retro-messenger-agent-page-v2">Retro Messenger Agent Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>An AI agent as your old instant-messenger buddy, rebuilt in glossy inflated plastic: puffed-up lettering, gel buttons, vinyl window frames and a chat window that really plans and runs tasks<br><sub><a href="pages/retro-messenger-agent-page-v2/index.html">Code</a> · <a href="pages/retro-messenger-agent-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/hollr-messenger-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/faceted-iceberg-platform-page-v2"><img src="pages/faceted-iceberg-platform-page-v2/preview.jpg" width="400" alt="Faceted Iceberg Platform Page V2"></a></p>
+<p><b><a href="pages/faceted-iceberg-platform-page-v2">Faceted Iceberg Platform Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>An AI agent platform in one electric blue on warm paper, with dithered grounds, six pixel-art agents and a dashboard that plays a whole request through as you scroll<br><sub><a href="pages/faceted-iceberg-platform-page-v2/index.html">Code</a> · <a href="pages/faceted-iceberg-platform-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/halcyra-agents-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/many-hands-agent-swarm-page"><img src="pages/many-hands-agent-swarm-page/preview.jpg" width="400" alt="Many Hands Agent Swarm Page"></a></p>
+<p><b><a href="pages/many-hands-agent-swarm-page">Many Hands Agent Swarm Page</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A quiet editorial page for a swarm of AI agents, where a cluster of glossy orange foil balls splits into a ring, scatters to work and comes back together as you scroll<br><sub><a href="pages/many-hands-agent-swarm-page/index.html">Code</a> · <a href="pages/many-hands-agent-swarm-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/many-hands-agent-swarm.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/clay-saas-platform-page-v2"><img src="pages/clay-saas-platform-page-v2/preview.jpg" width="400" alt="Clay SaaS Platform Page V2"></a></p>
+<p><b><a href="pages/clay-saas-platform-page-v2">Clay SaaS Platform Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>An AI agent platform seen from a starship bridge: a nebula through the forward window, blast-door module cards, tread-plate panels and textures generated in the browser<br><sub><a href="pages/clay-saas-platform-page-v2/index.html">Code</a> · <a href="pages/clay-saas-platform-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/dermexcel-clay-hero-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/orrery-reasoning-engine-page-v2"><img src="pages/orrery-reasoning-engine-page-v2/preview.jpg" width="400" alt="Orrery Reasoning Engine Page V2"></a></p>
+<p><b><a href="pages/orrery-reasoning-engine-page-v2">Orrery Reasoning Engine Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>An AI reasoning engine drawn as a brass orrery: a working 3D instrument with enamel planets, built in code, shown through turned-brass windows on brushed metal<br><sub><a href="pages/orrery-reasoning-engine-page-v2/index.html">Code</a> · <a href="pages/orrery-reasoning-engine-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/orrery-engine-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/recessed-aperture-hero-page-v2"><img src="pages/recessed-aperture-hero-page-v2/preview.jpg" width="400" alt="Recessed Aperture Hero Page V2"></a></p>
+<p><b><a href="pages/recessed-aperture-hero-page-v2">Recessed Aperture Hero Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A context layer for agents built like an arcade cabinet: barbed wire, life bars, red dome buttons, pixel scores and a working eviction console around a yellow-lit aperture<br><sub><a href="pages/recessed-aperture-hero-page-v2/index.html">Code</a> · <a href="pages/recessed-aperture-hero-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/mnemo-context-window-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/bryo-ai-moss-cultivation-page-v2"><img src="pages/bryo-ai-moss-cultivation-page-v2/preview.jpg" width="400" alt="Bryo AI Moss Cultivation Page V2"></a></p>
+<p><b><a href="pages/bryo-ai-moss-cultivation-page-v2">Bryo AI Moss Cultivation Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A page for an AI that grows moss, built on a forest floor generated in code: scroll flies you over a floating mossy mountain and down into hills of stone, leaf litter and green<br><sub><a href="pages/bryo-ai-moss-cultivation-page-v2/index.html">Code</a> · <a href="pages/bryo-ai-moss-cultivation-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/bryo-ai-moss-cultivation-v2.html">Live demo</a></sub></p>
+<br>
 
 <p><a href="pages/ochre-ai-meditation-app-page-v2"><img src="pages/ochre-ai-meditation-app-page-v2/preview.jpg" width="400" alt="Ochre AI Meditation App Page V2"></a></p>
 <p><b><a href="pages/ochre-ai-meditation-app-page-v2">Ochre AI Meditation App Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A page for an AI meditation app carved into an ancient stone gate, where light follows your pointer across the rock and scrolling walks you through the doorway<br><sub><a href="pages/ochre-ai-meditation-app-page-v2/index.html">Code</a> · <a href="pages/ochre-ai-meditation-app-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/ochre-meditation-v2.html">Live demo</a></sub></p>
@@ -151,10 +179,6 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 
 <p><a href="systems/quillo"><img src="systems/quillo/preview.jpg" width="400" alt="Quillo design system"></a></p>
 <p><b><a href="systems/quillo">Quillo</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>A hand-made study canvas: graph paper, wide caps held in a design tool's selection box, cursor tags, draggable polaroids and a googly-eyed blob<br><sub>13 components · 76 tokens · from <a href="pages/quillo-ai-tutor-page">Quillo AI Tutor Page</a></sub></p>
-<br>
-
-<p><a href="systems/bryo"><img src="systems/bryo/preview.jpg" width="400" alt="Bryo design system"></a></p>
-<p><b><a href="systems/bryo">Bryo</a></b> · <sub>DESIGN SYSTEM · Dec 18, 2026</sub><br>Misty sage nature painted in code: a floating moss island, soft glass field cards, mono readouts and lime detection boxes tracking a living moss simulation<br><sub>14 components · 66 tokens · from <a href="pages/bryo-ai-moss-cultivation-page">Bryo AI Moss Cultivation Page</a></sub></p>
 <br>
 
 <p><a href="systems/refract"><img src="systems/refract/preview.jpg" width="400" alt="Refract design system"></a></p>
@@ -393,10 +417,6 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <p><b><a href="systems/oishi">Oishi</a></b> · <sub>DESIGN SYSTEM · Nov 22, 2026</sub><br>Japanese snack packaging in print: cream paper, ink borders, hard offset shadows, a red vending machine and tategaki strips<br><sub>9 components · 55 tokens · from <a href="pages/oishi-taiyaki-ice-cream-page">Oishi Taiyaki Ice Cream Page</a></sub></p>
 <br>
 
-<p><a href="systems/mnemo"><img src="systems/mnemo/preview.jpg" width="400" alt="Mnemo design system"></a></p>
-<p><b><a href="systems/mnemo">Mnemo</a></b> · <sub>DESIGN SYSTEM · Nov 22, 2026</sub><br>Violet soft-UI: a recessed aperture, drifting gradient pills, heavy Barlow and pressed-in controls<br><sub>14 components · 119 tokens · from <a href="pages/recessed-aperture-hero-page">Recessed Aperture Hero Page</a></sub></p>
-<br>
-
 <p><a href="systems/sundune"><img src="systems/sundune/preview.jpg" width="400" alt="Sundune design system"></a></p>
 <p><b><a href="systems/sundune">Sundune</a></b> · <sub>DESIGN SYSTEM · Nov 22, 2026</sub><br>Warm desert editorial: a burnt-orange sky, a pale sun, light serif display and silhouette figures in SVG<br><sub>13 components · 82 tokens · from <a href="pages/maasai-inspired-event-landing-page">Maasai-Inspired Event Landing Page</a></sub></p>
 <br>
@@ -465,10 +485,6 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <p><b><a href="pages/nimbus-ai-assistant-page">Nimbus AI Assistant Page</a></b> · <sub>Nov 8, 2026</sub><br>A light, coral-accented page for an all-in-one AI assistant, with two tilted phones under a parallax sky of canvas clouds and tool tiles orbiting the logo on three rings<br><sub><a href="pages/nimbus-ai-assistant-page/index.html">Code</a> · <a href="pages/nimbus-ai-assistant-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/nimbus-ai-assistant.html">Live demo</a></sub></p>
 <br>
 
-<p><a href="pages/bryo-ai-moss-cultivation-page"><img src="pages/bryo-ai-moss-cultivation-page/preview.jpg" width="400" alt="Bryo AI Moss Cultivation Page"></a></p>
-<p><b><a href="pages/bryo-ai-moss-cultivation-page">Bryo AI Moss Cultivation Page</a></b> · <sub>Nov 8, 2026</sub><br>A misty sage-and-lime page for an AI that grows moss, painted in code, where a scroll-driven camera dollies from a floating moss island down into a fogged conifer valley<br><sub><a href="pages/bryo-ai-moss-cultivation-page/index.html">Code</a> · <a href="pages/bryo-ai-moss-cultivation-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/bryo-ai-moss-cultivation.html">Live demo</a></sub></p>
-<br>
-
 <p><a href="pages/landra-ai-landing-page-generator-page"><img src="pages/landra-ai-landing-page-generator-page/preview.jpg" width="400" alt="Landra AI Landing Page Generator Page"></a></p>
 <p><b><a href="pages/landra-ai-landing-page-generator-page">Landra AI Landing Page Generator Page</a></b> · <sub>Nov 8, 2026</sub><br>A black-and-lime page for an AI that turns one sentence into a landing page, with a WebGL strip of generated pages that bends as you drag and a live demo that builds a mock site from your prompt<br><sub><a href="pages/landra-ai-landing-page-generator-page/index.html">Code</a> · <a href="pages/landra-ai-landing-page-generator-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/landra-ai-landing-page-generator.html">Live demo</a></sub></p>
 <br>
@@ -509,6 +525,34 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/retro-messenger-agent-page-v2"><img src="pages/retro-messenger-agent-page-v2/preview.jpg" width="400" alt="Retro Messenger Agent Page V2"></a></p>
+<p><b><a href="pages/retro-messenger-agent-page-v2">Retro Messenger Agent Page V2</a></b><br>An AI agent as your old instant-messenger buddy, rebuilt in glossy inflated plastic: puffed-up lettering, gel buttons, vinyl window frames and a chat window that really plans and runs tasks<br><sub>dark · y2k · inflated-3d · skeuomorphic</sub></p>
+<br>
+
+<p><a href="pages/faceted-iceberg-platform-page-v2"><img src="pages/faceted-iceberg-platform-page-v2/preview.jpg" width="400" alt="Faceted Iceberg Platform Page V2"></a></p>
+<p><b><a href="pages/faceted-iceberg-platform-page-v2">Faceted Iceberg Platform Page V2</a></b><br>An AI agent platform in one electric blue on warm paper, with dithered grounds, six pixel-art agents and a dashboard that plays a whole request through as you scroll<br><sub>dither · pixel-art · electric-blue · swiss</sub></p>
+<br>
+
+<p><a href="pages/many-hands-agent-swarm-page"><img src="pages/many-hands-agent-swarm-page/preview.jpg" width="400" alt="Many Hands Agent Swarm Page"></a></p>
+<p><b><a href="pages/many-hands-agent-swarm-page">Many Hands Agent Swarm Page</a></b><br>A quiet editorial page for a swarm of AI agents, where a cluster of glossy orange foil balls splits into a ring, scatters to work and comes back together as you scroll<br><sub>3d · webgl · editorial · minimal</sub></p>
+<br>
+
+<p><a href="pages/clay-saas-platform-page-v2"><img src="pages/clay-saas-platform-page-v2/preview.jpg" width="400" alt="Clay SaaS Platform Page V2"></a></p>
+<p><b><a href="pages/clay-saas-platform-page-v2">Clay SaaS Platform Page V2</a></b><br>An AI agent platform seen from a starship bridge: a nebula through the forward window, blast-door module cards, tread-plate panels and textures generated in the browser<br><sub>sci-fi · glass · metal · procedural textures</sub></p>
+<br>
+
+<p><a href="pages/orrery-reasoning-engine-page-v2"><img src="pages/orrery-reasoning-engine-page-v2/preview.jpg" width="400" alt="Orrery Reasoning Engine Page V2"></a></p>
+<p><b><a href="pages/orrery-reasoning-engine-page-v2">Orrery Reasoning Engine Page V2</a></b><br>An AI reasoning engine drawn as a brass orrery: a working 3D instrument with enamel planets, built in code, shown through turned-brass windows on brushed metal<br><sub>3d · webgl · brass · skeuomorphic</sub></p>
+<br>
+
+<p><a href="pages/recessed-aperture-hero-page-v2"><img src="pages/recessed-aperture-hero-page-v2/preview.jpg" width="400" alt="Recessed Aperture Hero Page V2"></a></p>
+<p><b><a href="pages/recessed-aperture-hero-page-v2">Recessed Aperture Hero Page V2</a></b><br>A context layer for agents built like an arcade cabinet: barbed wire, life bars, red dome buttons, pixel scores and a working eviction console around a yellow-lit aperture<br><sub>dark · arcade · retro-gaming · skeuomorphic</sub></p>
+<br>
+
+<p><a href="pages/bryo-ai-moss-cultivation-page-v2"><img src="pages/bryo-ai-moss-cultivation-page-v2/preview.jpg" width="400" alt="Bryo AI Moss Cultivation Page V2"></a></p>
+<p><b><a href="pages/bryo-ai-moss-cultivation-page-v2">Bryo AI Moss Cultivation Page V2</a></b><br>A page for an AI that grows moss, built on a forest floor generated in code: scroll flies you over a floating mossy mountain and down into hills of stone, leaf litter and green<br><sub>generated-terrain · canvas-art · scroll-driven · nature</sub></p>
+<br>
+
 <p><a href="pages/ochre-ai-meditation-app-page-v2"><img src="pages/ochre-ai-meditation-app-page-v2/preview.jpg" width="400" alt="Ochre AI Meditation App Page V2"></a></p>
 <p><b><a href="pages/ochre-ai-meditation-app-page-v2">Ochre AI Meditation App Page V2</a></b><br>A page for an AI meditation app carved into an ancient stone gate, where light follows your pointer across the rock and scrolling walks you through the doorway<br><sub>carved-stone · webgl · canvas-art · scroll-driven</sub></p>
 <br>
@@ -583,10 +627,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 
 <p><a href="pages/nimbus-ai-assistant-page"><img src="pages/nimbus-ai-assistant-page/preview.jpg" width="400" alt="Nimbus AI Assistant Page"></a></p>
 <p><b><a href="pages/nimbus-ai-assistant-page">Nimbus AI Assistant Page</a></b><br>A light, coral-accented page for an all-in-one AI assistant, with two tilted phones under a parallax sky of canvas clouds and tool tiles orbiting the logo on three rings<br><sub>light · serif-display · sky · glassmorphism</sub></p>
-<br>
-
-<p><a href="pages/bryo-ai-moss-cultivation-page"><img src="pages/bryo-ai-moss-cultivation-page/preview.jpg" width="400" alt="Bryo AI Moss Cultivation Page"></a></p>
-<p><b><a href="pages/bryo-ai-moss-cultivation-page">Bryo AI Moss Cultivation Page</a></b><br>A misty sage-and-lime page for an AI that grows moss, painted in code, where a scroll-driven camera dollies from a floating moss island down into a fogged conifer valley<br><sub>light · nature · scroll-story · canvas-art</sub></p>
 <br>
 
 <p><a href="pages/landra-ai-landing-page-generator-page"><img src="pages/landra-ai-landing-page-generator-page/preview.jpg" width="400" alt="Landra AI Landing Page Generator Page"></a></p>
@@ -753,10 +793,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 <p><b><a href="pages/side-quest-adoption-center-page">Side Quest Adoption Center Page</a></b><br>A butter-yellow adoption center for ideas you have no time for, with a waving mascot, six illustrated side quests to adopt with confetti and a spark-to-archive lifecycle<br><sub>light · playful · illustrated · svg</sub></p>
 <br>
 
-<p><a href="pages/orrery-reasoning-engine-page"><img src="pages/orrery-reasoning-engine-page/preview.jpg" width="400" alt="Orrery Reasoning Engine Page"></a></p>
-<p><b><a href="pages/orrery-reasoning-engine-page">Orrery Reasoning Engine Page</a></b><br>An AI reasoning engine that shows its work, where the hero window opens onto a canvas orrery and every picture is a live rendering drawn in code<br><sub>dark · generative · canvas · gsap</sub></p>
-<br>
-
 <p><a href="pages/siliq-ai-hardware-lab-page"><img src="pages/siliq-ai-hardware-lab-page/preview.jpg" width="400" alt="Siliq AI Hardware Lab Page"></a></p>
 <p><b><a href="pages/siliq-ai-hardware-lab-page">Siliq AI Hardware Lab Page</a></b><br>A sticker-bright bento for a small-batch AI hardware lab and school, with SVG chips and GPUs and a hero board that breaks apart into a honey flood<br><sub>light · bento · playful · illustrated</sub></p>
 <br>
@@ -813,16 +849,8 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 <p><b><a href="pages/hazard-terminal-security-page">Hazard Terminal Security Page</a></b><br>Antivirus as an amber hazard terminal, with a spinning seal HUD, a live scan where three cores vote and a searchable grid of 72 spirits guarding threats<br><sub>dark · hud · terminal · amber</sub></p>
 <br>
 
-<p><a href="pages/retro-messenger-agent-page"><img src="pages/retro-messenger-agent-page/preview.jpg" width="400" alt="Retro Messenger Agent Page"></a></p>
-<p><b><a href="pages/retro-messenger-agent-page">Retro Messenger Agent Page</a></b><br>An AI agent pitched as your old instant-messenger buddy, with a working chat window that plans and runs tasks and nudges that shake the screen<br><sub>dark · y2k · retro-ui · skeuomorphic</sub></p>
-<br>
-
 <p><a href="pages/event-horizon-orbital-page"><img src="pages/event-horizon-orbital-page/preview.jpg" width="400" alt="Event Horizon Orbital Page"></a></p>
 <p><b><a href="pages/event-horizon-orbital-page">Event Horizon Orbital Page</a></b><br>Satellite servicing under a ray-marched black hole you can drag to orbit, with nine live three.js mission scenes inside amber glass cards<br><sub>dark · amber · webgl · shader</sub></p>
-<br>
-
-<p><a href="pages/faceted-iceberg-platform-page"><img src="pages/faceted-iceberg-platform-page/preview.jpg" width="400" alt="Faceted Iceberg Platform Page"></a></p>
-<p><b><a href="pages/faceted-iceberg-platform-page">Faceted Iceberg Platform Page</a></b><br>An AI agent platform drawn in low-poly crystal, with a shape-mosaic hero and an iceberg whose waterline drops as the platform takes on the stack<br><sub>dark · low-poly · faceted · spectrum-gradient</sub></p>
 <br>
 
 <p><a href="pages/card-scanner-finance-page"><img src="pages/card-scanner-finance-page/preview.jpg" width="400" alt="Card Scanner Finance Page"></a></p>
@@ -855,10 +883,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 
 <p><a href="pages/highlighter-markup-page"><img src="pages/highlighter-markup-page/preview.jpg" width="400" alt="Highlighter Markup Page"></a></p>
 <p><b><a href="pages/highlighter-markup-page">Highlighter Markup Page</a></b><br>A marked-up document where every highlight is a real highlighter, rough-edged by an SVG displacement filter, with a colour per verdict<br><sub>light · editorial · paper · serif</sub></p>
-<br>
-
-<p><a href="pages/recessed-aperture-hero-page"><img src="pages/recessed-aperture-hero-page/preview.jpg" width="400" alt="Recessed Aperture Hero Page"></a></p>
-<p><b><a href="pages/recessed-aperture-hero-page">Recessed Aperture Hero Page</a></b><br>Soft UI in a violet palette, with an aperture sunk into the page, tokens drifting across it and a working run dial below<br><sub>dark · purple · neumorphic · soft-ui</sub></p>
 <br>
 
 <p><a href="pages/stage-light-launch-page"><img src="pages/stage-light-launch-page/preview.jpg" width="400" alt="Stage Light Launch Page"></a></p>
@@ -921,10 +945,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 <p><b><a href="pages/monax-analytics-landing-page">Monax Analytics Landing Page</a></b><br>Dithered WebGL halftone panels, glossy 3D orbs, tabbed product demo, bento + pricing<br><sub>light · warm-paper · 3d-orbs · webgl</sub></p>
 <br>
 
-<p><a href="pages/clay-saas-platform-page"><img src="pages/clay-saas-platform-page/preview.jpg" width="400" alt="Clay SaaS Platform Page"></a></p>
-<p><b><a href="pages/clay-saas-platform-page">Clay SaaS Platform Page</a></b><br>Liquid-glass agent platform with a three-theme switcher, dark terminal cards and circuit-trace module graphics<br><sub>light · clay · neumorphic · soft-ui</sub></p>
-<br>
-
 <p><a href="pages/skewed-marquee-wall"><img src="pages/skewed-marquee-wall/preview.jpg" width="400" alt="Skewed Marquee Wall"></a></p>
 <p><b><a href="pages/skewed-marquee-wall">Skewed Marquee Wall</a></b><br>Skewed marquee lanes of agent runs behind a working run console, with approval gates and a fleet kill switch<br><sub>dark · industrial · pixel-type · marquee</sub></p>
 <!-- PAGES:END -->
@@ -935,6 +955,22 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 Each system is extracted from one of the pages above. Open `specimen.html` to see every component,
 link the system's CSS to use it, or explore it live with a token playground at
 [instalanding.ai/systems](https://instalanding.ai/systems).
+
+<p><a href="systems/hollr-v2"><img src="systems/hollr-v2/preview.jpg" width="400" alt="Hollr V2 design system"></a></p>
+<p><b><a href="systems/hollr-v2">Hollr V2</a></b> · <sub><code>hollr-v2@2.0.0</code></sub><br>Inflated-plastic messenger: glossy gel cushions in black vinyl tubes, puffed-up lettering and twenty baked icons, all in purple<br><sub>15 components · 66 tokens · from <a href="pages/retro-messenger-agent-page-v2">Retro Messenger Agent Page V2</a></sub></p>
+<br>
+
+<p><a href="systems/orrery-v2"><img src="systems/orrery-v2/preview.jpg" width="400" alt="Orrery V2 design system"></a></p>
+<p><b><a href="systems/orrery-v2">Orrery V2</a></b> · <sub><code>orrery-v2@2.0.0</code></sub><br>A brass orrery as a design system: turned-metal rims, glossy enamel cards, engraved lettering and a working 3D instrument drawn in code<br><sub>15 components · 63 tokens · from <a href="pages/orrery-reasoning-engine-page-v2">Orrery Reasoning Engine Page V2</a></sub></p>
+<br>
+
+<p><a href="systems/mnemo-v2"><img src="systems/mnemo-v2/preview.jpg" width="400" alt="Mnemo V2 design system"></a></p>
+<p><b><a href="systems/mnemo-v2">Mnemo V2</a></b> · <sub><code>mnemo-v2@2.0.0</code></sub><br>An arcade cabinet in CSS: scuffed rubber, yellow and cyan lit edges, red dome buttons, life bars and pixel scores<br><sub>14 components · 88 tokens · from <a href="pages/recessed-aperture-hero-page-v2">Recessed Aperture Hero Page V2</a></sub></p>
+<br>
+
+<p><a href="systems/bryo-v2"><img src="systems/bryo-v2/preview.jpg" width="400" alt="Bryo V2 design system"></a></p>
+<p><b><a href="systems/bryo-v2">Bryo V2</a></b> · <sub><code>bryo-v2@2.0.0</code></sub><br>A forest floor generated in code: moss, pale stone and dry leaves, corners broken like rock, and mono readouts tracking what grows<br><sub>15 components · 63 tokens · from <a href="pages/bryo-ai-moss-cultivation-page-v2">Bryo AI Moss Cultivation Page V2</a></sub></p>
+<br>
 
 <p><a href="systems/ochre-v2"><img src="systems/ochre-v2/preview.jpg" width="400" alt="Ochre V2 design system"></a></p>
 <p><b><a href="systems/ochre-v2">Ochre V2</a></b> · <sub><code>ochre-v2@2.0.0</code></sub><br>One ancient stone gate: chiselled headings, dressed stone buttons, moss in the cuts and light that moves across the rock<br><sub>20 components · 53 tokens · from <a href="pages/ochre-ai-meditation-app-page-v2">Ochre AI Meditation App Page V2</a></sub></p>
@@ -960,10 +996,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 <p><b><a href="systems/quillo">Quillo</a></b> · <sub><code>quillo@1.0.0</code></sub><br>A hand-made study canvas: graph paper, wide caps held in a design tool's selection box, cursor tags, draggable polaroids and a googly-eyed blob<br><sub>13 components · 76 tokens · from <a href="pages/quillo-ai-tutor-page">Quillo AI Tutor Page</a></sub></p>
 <br>
 
-<p><a href="systems/bryo"><img src="systems/bryo/preview.jpg" width="400" alt="Bryo design system"></a></p>
-<p><b><a href="systems/bryo">Bryo</a></b> · <sub><code>bryo@1.0.0</code></sub><br>Misty sage nature painted in code: a floating moss island, soft glass field cards, mono readouts and lime detection boxes tracking a living moss simulation<br><sub>14 components · 66 tokens · from <a href="pages/bryo-ai-moss-cultivation-page">Bryo AI Moss Cultivation Page</a></sub></p>
-<br>
-
 <p><a href="systems/refract"><img src="systems/refract/preview.jpg" width="400" alt="Refract design system"></a></p>
 <p><b><a href="systems/refract">Refract</a></b> · <sub><code>refract@1.0.0</code></sub><br>Swiss monochrome for AI platforms: cool grey and one ink, edge-to-edge capitals bent by a turning glass knot, and colour only where light splits<br><sub>13 components · 88 tokens · from <a href="pages/craft-studio-webgl-landing-page">CRAFT Studio WebGL Landing Page</a></sub></p>
 <br>
@@ -984,10 +1016,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 <p><b><a href="systems/footnote">Footnote</a></b> · <sub><code>footnote@1.0.0</code></sub><br>Quiet editorial paper: serif type, mono labels and a real, rough-edged highlighter<br><sub>14 components · 65 tokens · from <a href="pages/highlighter-markup-page">Highlighter Markup Page</a></sub></p>
 <br>
 
-<p><a href="systems/hollr"><img src="systems/hollr/preview.jpg" width="400" alt="Hollr design system"></a></p>
-<p><b><a href="systems/hollr">Hollr</a></b> · <sub><code>hollr@1.0.0</code></sub><br>Y2K messenger chrome on a night-indigo page: glossy titlebars, bevelled buttons, a purple-to-magenta glow<br><sub>14 components · 88 tokens · from <a href="pages/retro-messenger-agent-page">Retro Messenger Agent Page</a></sub></p>
-<br>
-
 <p><a href="systems/overclock"><img src="systems/overclock/preview.jpg" width="400" alt="Overclock design system"></a></p>
 <p><b><a href="systems/overclock">Overclock</a></b> · <sub><code>overclock@1.0.0</code></sub><br>A black-and-white manga issue: ink panels, screentone, shouted lettering and a sliced retro sun<br><sub>14 components · 69 tokens · from <a href="pages/manga-panel-dev-tool-page">Manga Panel Dev Tool Page</a></sub></p>
 <br>
@@ -1006,10 +1034,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 
 <p><a href="systems/siliq"><img src="systems/siliq/preview.jpg" width="400" alt="Siliq design system"></a></p>
 <p><b><a href="systems/siliq">Siliq</a></b> · <sub><code>siliq@1.0.0</code></sub><br>Sticker-bright bento: rounded tone tiles, Climate Crisis fitted to every tile and glossy SVG products on squircle blobs<br><sub>14 components · 44 tokens · from <a href="pages/siliq-ai-hardware-lab-page">Siliq AI Hardware Lab Page</a></sub></p>
-<br>
-
-<p><a href="systems/orrery"><img src="systems/orrery/preview.jpg" width="400" alt="Orrery design system"></a></p>
-<p><b><a href="systems/orrery">Orrery</a></b> · <sub><code>orrery@1.0.0</code></sub><br>Dark cinematic AI lab: warm greys, one ember accent, wide Hubot caps, corner brackets and live art drawn in code<br><sub>14 components · 47 tokens · from <a href="pages/orrery-reasoning-engine-page">Orrery Reasoning Engine Page</a></sub></p>
 <br>
 
 <p><a href="systems/halden"><img src="systems/halden/preview.jpg" width="400" alt="Halden design system"></a></p>
@@ -1070,10 +1094,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 
 <p><a href="systems/oishi"><img src="systems/oishi/preview.jpg" width="400" alt="Oishi design system"></a></p>
 <p><b><a href="systems/oishi">Oishi</a></b> · <sub><code>oishi@1.0.0</code></sub><br>Japanese snack packaging in print: cream paper, ink borders, hard offset shadows, a red vending machine and tategaki strips<br><sub>9 components · 55 tokens · from <a href="pages/oishi-taiyaki-ice-cream-page">Oishi Taiyaki Ice Cream Page</a></sub></p>
-<br>
-
-<p><a href="systems/mnemo"><img src="systems/mnemo/preview.jpg" width="400" alt="Mnemo design system"></a></p>
-<p><b><a href="systems/mnemo">Mnemo</a></b> · <sub><code>mnemo@1.0.0</code></sub><br>Violet soft-UI: a recessed aperture, drifting gradient pills, heavy Barlow and pressed-in controls<br><sub>14 components · 119 tokens · from <a href="pages/recessed-aperture-hero-page">Recessed Aperture Hero Page</a></sub></p>
 <br>
 
 <p><a href="systems/sundune"><img src="systems/sundune/preview.jpg" width="400" alt="Sundune design system"></a></p>
