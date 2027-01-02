@@ -43,6 +43,10 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <!-- NEW-DROPS:START -->
 **Updated Jan 1, 2027 · 105 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
 
+<p><a href="pages/kestrel-ai-finance-landing-page-v2"><img src="pages/kestrel-ai-finance-landing-page-v2/preview.jpg" width="400" alt="Kestrel AI Finance Landing Page V2"></a></p>
+<p><b><a href="pages/kestrel-ai-finance-landing-page-v2">Kestrel AI Finance Landing Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A solarpunk page for an AI finance platform, built around a chunky plant-powered 3D handheld you can drag to turn, standing in living green landscapes painted in code<br><sub><a href="pages/kestrel-ai-finance-landing-page-v2/index.html">Code</a> · <a href="pages/kestrel-ai-finance-landing-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/kestrel-finance-v2.html">Live demo</a></sub></p>
+<br>
+
 <p><a href="pages/blackletter-biology-workbench-v2"><img src="pages/blackletter-biology-workbench-v2/preview.jpg" width="400" alt="Blackletter Biology Workbench V2"></a></p>
 <p><b><a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A computational biology platform in blackletter and one living green, where every picture is a glassy cell of proteins, helices and beads ray traced live in the browser<br><sub><a href="pages/blackletter-biology-workbench-v2/index.html">Code</a> · <a href="pages/blackletter-biology-workbench-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/mistfold-biology-workbench-v2.html">Live demo</a></sub></p>
 <br>
@@ -501,6 +505,10 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/kestrel-ai-finance-landing-page-v2"><img src="pages/kestrel-ai-finance-landing-page-v2/preview.jpg" width="400" alt="Kestrel AI Finance Landing Page V2"></a></p>
+<p><b><a href="pages/kestrel-ai-finance-landing-page-v2">Kestrel AI Finance Landing Page V2</a></b><br>A solarpunk page for an AI finance platform, built around a chunky plant-powered 3D handheld you can drag to turn, standing in living green landscapes painted in code<br><sub>light · 3d · solarpunk · webgl</sub></p>
+<br>
+
 <p><a href="pages/blackletter-biology-workbench-v2"><img src="pages/blackletter-biology-workbench-v2/preview.jpg" width="400" alt="Blackletter Biology Workbench V2"></a></p>
 <p><b><a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></b><br>A computational biology platform in blackletter and one living green, where every picture is a glassy cell of proteins, helices and beads ray traced live in the browser<br><sub>light · editorial · blackletter · webgl</sub></p>
 <br>
@@ -767,10 +775,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 
 <p><a href="pages/calibre-grading-bench-page"><img src="pages/calibre-grading-bench-page/preview.jpg" width="400" alt="Calibre Grading Bench Page"></a></p>
 <p><b><a href="pages/calibre-grading-bench-page">Calibre Grading Bench Page</a></b><br>A glass grading bench on a planet horizon that reads an AI answer claim by claim, highlights each in its verdict colour and swings a needle to the score<br><sub>dark · glass · glow · highlighter</sub></p>
-<br>
-
-<p><a href="pages/kestrel-ai-finance-landing-page"><img src="pages/kestrel-ai-finance-landing-page/preview.jpg" width="400" alt="Kestrel AI Finance Landing Page"></a></p>
-<p><b><a href="pages/kestrel-ai-finance-landing-page">Kestrel AI Finance Landing Page</a></b><br>A bright fintech page for an AI finance platform, with a 3D-tilting cash-runway dashboard, a self-drawing forecast chart and a live agent feed<br><sub>light · fintech · glassmorphism · 3d-tilt</sub></p>
 <br>
 
 <p><a href="pages/facetry-security-landing-page"><img src="pages/facetry-security-landing-page/preview.jpg" width="400" alt="Facetry Security Landing Page"></a></p>

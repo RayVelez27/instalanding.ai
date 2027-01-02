@@ -46,7 +46,7 @@ premium card and fintech launches, luxury and membership brands, dramatic hero e
 ## Pairs with
 
 - [Card Scanner Finance Page](../../pages/card-scanner-finance-page)
-- [Kestrel AI Finance Landing Page](../../pages/kestrel-ai-finance-landing-page)
+- [Kestrel AI Finance Landing Page V2](../../pages/kestrel-ai-finance-landing-page-v2)
 - [Facetry Security Landing Page](../../pages/facetry-security-landing-page)
 - [Holographic Ticket Landing Page](../../pages/holographic-ticket-landing-page)
 - [Stage Light Launch Page](../../pages/stage-light-launch-page)

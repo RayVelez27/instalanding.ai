@@ -5,6 +5,70 @@
   "count": 105,
   "pages": [
     {
+      "slug": "kestrel-ai-finance-landing-page-v2",
+      "title": "Kestrel AI Finance Landing Page V2",
+      "description": "A solarpunk page for an AI finance platform, built around a chunky plant-powered 3D handheld you can drag to turn, standing in living green landscapes painted in code",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "fintech and finance software",
+        "AI agent platforms",
+        "climate and green tech",
+        "hardware and gadget launches"
+      ],
+      "style": [
+        "light",
+        "3d",
+        "solarpunk",
+        "webgl",
+        "three.js",
+        "playful",
+        "interactive"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "customers-strip",
+        "platform",
+        "how-it-works",
+        "agents",
+        "product",
+        "customers",
+        "pricing",
+        "stories",
+        "book-a-demo",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Solarpunk Mobile Phone - Plant Powered” by Berk Gedik",
+          "href": "https://sketchfab.com/3d-models/solarpunk-mobile-phone-plant-powered-96b18fac800140339c54a5a7687a3d6e",
+          "note": "The 3D device (CC BY 4.0), with its screen and textures modified; keep the footer credit"
+        }
+      ],
+      "files": {
+        "html": "pages/kestrel-ai-finance-landing-page-v2/index.html",
+        "prompt": "pages/kestrel-ai-finance-landing-page-v2/PROMPT.md",
+        "preview": "pages/kestrel-ai-finance-landing-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/kestrel-finance-v2.html",
+      "page": "https://instalanding.ai/prompt/kestrel-ai-finance-landing-page-v2"
+    },
+    {
       "slug": "blackletter-biology-workbench-v2",
       "title": "Blackletter Biology Workbench V2",
       "description": "A computational biology platform in blackletter and one living green, where every picture is a glassy cell of proteins, helices and beads ray traced live in the browser",
@@ -4269,63 +4333,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/facetry-security.html",
       "page": "https://instalanding.ai/prompt/facetry-security-landing-page"
-    },
-    {
-      "slug": "kestrel-ai-finance-landing-page",
-      "title": "Kestrel AI Finance Landing Page",
-      "description": "A bright fintech page for an AI finance platform, with a 3D-tilting cash-runway dashboard, a self-drawing forecast chart and a live agent feed",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 18, 2026",
-      "bestFor": [
-        "fintech and finance software",
-        "AI agent platforms",
-        "B2B SaaS dashboards",
-        "CFO and accounting tools"
-      ],
-      "style": [
-        "light",
-        "fintech",
-        "glassmorphism",
-        "3d-tilt",
-        "dashboard",
-        "interactive"
-      ],
-      "sections": [
-        "ticker",
-        "nav",
-        "hero",
-        "about",
-        "platform",
-        "how-it-works",
-        "agents",
-        "proof",
-        "pricing",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Bagel Fat One",
-          "Poppins",
-          "Space Mono"
-        ],
-        "features": [
-          "canvas-2d",
-          "inline-svg",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/kestrel-ai-finance-landing-page/index.html",
-        "prompt": "pages/kestrel-ai-finance-landing-page/PROMPT.md",
-        "preview": "pages/kestrel-ai-finance-landing-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/kestrel-finance.html",
-      "page": "https://instalanding.ai/prompt/kestrel-ai-finance-landing-page"
     },
     {
       "slug": "starfork-game-studio-landing-page",
