@@ -43,14 +43,6 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <!-- NEW-DROPS:START -->
 **Updated Jan 1, 2027 · 105 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
 
-<p><a href="systems/mistfold-v2"><img src="systems/mistfold-v2/preview.jpg" width="400" alt="Mistfold V2 design system"></a></p>
-<p><b><a href="systems/mistfold-v2">Mistfold V2</a></b> · <sub>DESIGN SYSTEM · Jan 1, 2027</sub><br>Blackletter on clean paper, one living green, and glassy ray-traced cells<br><sub>20 components · 61 tokens · from <a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></sub></p>
-<br>
-
-<p><a href="systems/kind-swarm-v2"><img src="systems/kind-swarm-v2/preview.jpg" width="400" alt="Kind Swarm V2 design system"></a></p>
-<p><b><a href="systems/kind-swarm-v2">Kind Swarm V2</a></b> · <sub>DESIGN SYSTEM · Jan 1, 2027</sub><br>Loud neo-brutalism: stencil type, op-art rings, hard shadows and nine robots<br><sub>18 components · 70 tokens · from <a href="pages/social-work-agent-swarm-landing-page-v2">Social Work Agent Swarm Landing Page V2</a></sub></p>
-<br>
-
 <p><a href="pages/blackletter-biology-workbench-v2"><img src="pages/blackletter-biology-workbench-v2/preview.jpg" width="400" alt="Blackletter Biology Workbench V2"></a></p>
 <p><b><a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A computational biology platform in blackletter and one living green, where every picture is a glassy cell of proteins, helices and beads ray traced live in the browser<br><sub><a href="pages/blackletter-biology-workbench-v2/index.html">Code</a> · <a href="pages/blackletter-biology-workbench-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/mistfold-biology-workbench-v2.html">Live demo</a></sub></p>
 <br>
