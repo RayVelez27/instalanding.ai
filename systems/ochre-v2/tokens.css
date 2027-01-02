@@ -1,0 +1,79 @@
+/* InstaLanding design system · Ochre V2 · ochre-v2@2.0.0
+   Extracted from https://instalanding.ai/demos/ochre-meditation-v2.html
+   Fonts (Google Fonts): Anybody 540-700, stretched 102-130% (display), Reddit Sans 400-600 (text) */
+:root {
+  /* Color · stone */
+  --oh-paper: #D3BFB1;
+  --oh-stone-hi: #E6D6CA;
+  --oh-stone-lo: #B4A493;
+  --oh-stain: #8F8267;
+  --oh-iron: #A5674A;
+
+  /* Color · cut & growth */
+  --oh-ink: #211F11;
+  --oh-moss: #4F4A20;
+  --oh-lichen: #ABA173;
+
+  /* Color · derived */
+  --oh-dim-on-ink: color-mix(in oklab, var(--oh-paper) 26%, var(--oh-ink));
+  --oh-soft-on-ink: color-mix(in oklab, var(--oh-paper) 72%, var(--oh-ink));
+  --oh-soft-on-paper: color-mix(in oklab, var(--oh-ink) 90%, var(--oh-paper));
+
+  /* Type · families */
+  --oh-font-display: "Anybody", "Reddit Sans", system-ui, sans-serif;
+  --oh-font-text: "Reddit Sans", system-ui, sans-serif;
+
+  /* Type · scale */
+  --oh-numeral: clamp(84px, 10vw, 168px);
+  --oh-date: clamp(80px, 9vw, 150px);
+  --oh-call: clamp(42px, 7.6vw, 132px);
+  --oh-display: clamp(38px, 5.7vw, 96px);
+  --oh-statement: clamp(29px, 3.9vw, 64px);
+  --oh-row: clamp(29px, 3.1vw, 52px);
+  --oh-ticker: clamp(24px, 2.7vw, 42px);
+  --oh-h3: clamp(21px, 1.8vw, 29px);
+  --oh-slot: clamp(19px, 1.55vw, 25px);
+  --oh-quote: clamp(19px, 1.45vw, 23px);
+  --oh-lead: clamp(18px, 1.1vw + 10px, 23px);
+  --oh-text: clamp(16px, .45vw + 12px, 18px);
+  --oh-button: 15px;
+  --oh-note: 14px;
+  --oh-meta: 13px;
+  --oh-label: 12.5px;
+
+  /* Shape · radii */
+  --oh-r: 5px;
+
+  /* Shape · borders */
+  --oh-rule: 1px;
+  --oh-rule-moss: 2px;
+  --oh-rule-double: 5px;
+
+  /* Depth · cut edges, frames and recesses */
+  --oh-carved: 0 1px 0 rgba(255,246,236,.55), 0 -1px 0 rgba(33,31,17,.35);
+  --oh-carved-dark: 0 -1px 0 rgba(0,0,0,.75), 0 1px 0 rgba(255,240,220,.16);
+  --oh-frame: 0 0 0 5px var(--oh-stone-hi), 0 0 0 8px var(--oh-moss), 0 0 0 15px var(--oh-stone-lo), 0 0 0 16px rgba(33,31,17,.5), 0 34px 50px -18px rgba(33,31,17,.75);
+  --oh-recess: inset 0 14px 20px -8px rgba(0,0,0,.6), inset 8px 0 14px -8px rgba(0,0,0,.45);
+
+  /* Motion · easing */
+  --oh-ease: cubic-bezier(.2, .7, .1, 1);
+  --oh-ease-breath: cubic-bezier(.45,0,.55,1);
+
+  /* Motion · durations */
+  --oh-dur-quick: .35s;
+  --oh-dur: .45s;
+  --oh-dur-fill: .5s;
+  --oh-dur-wipe: .55s;
+  --oh-dur-row: .6s;
+  --oh-dur-line: .8s;
+  --oh-dur-image: 1.4s;
+  --oh-breath: 10s;
+  --oh-tick: 46s;
+
+  /* Space · layout */
+  --oh-gut: clamp(16px, 3.4vw, 48px);
+  --oh-maxw: 1520px;
+  --oh-head-h: 64px;
+  --oh-tile: 1024px;
+  --oh-sec: clamp(96px, 12vw, 180px);
+}

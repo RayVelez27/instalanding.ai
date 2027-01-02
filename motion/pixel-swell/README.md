@@ -49,5 +49,5 @@ surf, travel and ocean brands, climate and water products, story and portfolio i
 ## Pairs with
 
 - [Sunset Scroll Story Page](../../pages/sunset-scroll-story-page)
-- [Ochre AI Meditation App Page](../../pages/ochre-ai-meditation-app-page)
+- [Ochre AI Meditation App Page V2](../../pages/ochre-ai-meditation-app-page-v2)
 - [Paper Sun Agent Page](../../pages/paper-sun-agent-page)

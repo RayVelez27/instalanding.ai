@@ -5,6 +5,72 @@
   "count": 105,
   "pages": [
     {
+      "slug": "ochre-ai-meditation-app-page-v2",
+      "title": "Ochre AI Meditation App Page V2",
+      "description": "A page for an AI meditation app carved into an ancient stone gate, where light follows your pointer across the rock and scrolling walks you through the doorway",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "wellness and meditation apps",
+        "consumer AI apps",
+        "museums, heritage and travel",
+        "mobile app launches"
+      ],
+      "style": [
+        "carved-stone",
+        "webgl",
+        "canvas-art",
+        "scroll-driven",
+        "earthy",
+        "interactive"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "ticker",
+        "manifesto",
+        "features",
+        "soundscapes",
+        "privacy",
+        "day",
+        "pricing",
+        "gallery",
+        "reviews",
+        "trial",
+        "faq",
+        "contact",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "webgl",
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“The Gate of the Sun” by Albert Gregl",
+          "href": "https://sketchfab.com/AlbertGregl",
+          "note": "Studied for the look (CC BY 4.0); none of its geometry or textures are in the file"
+        }
+      ],
+      "files": {
+        "html": "pages/ochre-ai-meditation-app-page-v2/index.html",
+        "prompt": "pages/ochre-ai-meditation-app-page-v2/PROMPT.md",
+        "preview": "pages/ochre-ai-meditation-app-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/ochre-meditation-v2.html",
+      "page": "https://instalanding.ai/prompt/ochre-ai-meditation-app-page-v2"
+    },
+    {
       "slug": "kestrel-ai-finance-landing-page-v2",
       "title": "Kestrel AI Finance Landing Page V2",
       "description": "A solarpunk page for an AI finance platform, built around a chunky plant-powered 3D handheld you can drag to turn, standing in living green landscapes painted in code",
@@ -2510,78 +2576,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/easel-artist-assistant.html",
       "page": "https://instalanding.ai/prompt/easel-ai-artist-assistant-page"
-    },
-    {
-      "slug": "ochre-ai-meditation-app-page",
-      "title": "Ochre AI Meditation App Page",
-      "description": "A sunset-poster page for an AI meditation app, where a dark field sweeps across the title as the sun sets and the hero phone breathes over a live WebGL ocean",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 24, 2026",
-      "bestFor": [
-        "wellness and meditation apps",
-        "consumer AI apps",
-        "health and sleep products",
-        "mobile app launches"
-      ],
-      "style": [
-        "sunset-poster",
-        "minimal-type",
-        "canvas-art",
-        "webgl",
-        "scroll-driven"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "ticker",
-        "manifesto",
-        "features",
-        "soundscapes",
-        "privacy",
-        "day",
-        "pricing",
-        "gallery",
-        "reviews",
-        "trial",
-        "faq",
-        "contact",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [
-          {
-            "name": "gsap",
-            "version": "3.13.0",
-            "cdn": "jsdelivr"
-          },
-          {
-            "name": "lenis",
-            "version": "1.3.4",
-            "cdn": "jsdelivr"
-          }
-        ],
-        "fonts": [
-          "Reddit Sans"
-        ],
-        "features": [
-          "webgl",
-          "canvas-2d",
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/ochre-ai-meditation-app-page/index.html",
-        "prompt": "pages/ochre-ai-meditation-app-page/PROMPT.md",
-        "preview": "pages/ochre-ai-meditation-app-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/ochre-meditation.html",
-      "page": "https://instalanding.ai/prompt/ochre-ai-meditation-app-page"
     },
     {
       "slug": "tokenhaus-ai-design-system-academy-page",

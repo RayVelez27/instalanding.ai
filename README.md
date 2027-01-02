@@ -43,6 +43,10 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <!-- NEW-DROPS:START -->
 **Updated Jan 1, 2027 · 105 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
 
+<p><a href="pages/ochre-ai-meditation-app-page-v2"><img src="pages/ochre-ai-meditation-app-page-v2/preview.jpg" width="400" alt="Ochre AI Meditation App Page V2"></a></p>
+<p><b><a href="pages/ochre-ai-meditation-app-page-v2">Ochre AI Meditation App Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A page for an AI meditation app carved into an ancient stone gate, where light follows your pointer across the rock and scrolling walks you through the doorway<br><sub><a href="pages/ochre-ai-meditation-app-page-v2/index.html">Code</a> · <a href="pages/ochre-ai-meditation-app-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/ochre-meditation-v2.html">Live demo</a></sub></p>
+<br>
+
 <p><a href="pages/kestrel-ai-finance-landing-page-v2"><img src="pages/kestrel-ai-finance-landing-page-v2/preview.jpg" width="400" alt="Kestrel AI Finance Landing Page V2"></a></p>
 <p><b><a href="pages/kestrel-ai-finance-landing-page-v2">Kestrel AI Finance Landing Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A solarpunk page for an AI finance platform, built around a chunky plant-powered 3D handheld you can drag to turn, standing in living green landscapes painted in code<br><sub><a href="pages/kestrel-ai-finance-landing-page-v2/index.html">Code</a> · <a href="pages/kestrel-ai-finance-landing-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/kestrel-finance-v2.html">Live demo</a></sub></p>
 <br>
@@ -505,6 +509,10 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/ochre-ai-meditation-app-page-v2"><img src="pages/ochre-ai-meditation-app-page-v2/preview.jpg" width="400" alt="Ochre AI Meditation App Page V2"></a></p>
+<p><b><a href="pages/ochre-ai-meditation-app-page-v2">Ochre AI Meditation App Page V2</a></b><br>A page for an AI meditation app carved into an ancient stone gate, where light follows your pointer across the rock and scrolling walks you through the doorway<br><sub>carved-stone · webgl · canvas-art · scroll-driven</sub></p>
+<br>
+
 <p><a href="pages/kestrel-ai-finance-landing-page-v2"><img src="pages/kestrel-ai-finance-landing-page-v2/preview.jpg" width="400" alt="Kestrel AI Finance Landing Page V2"></a></p>
 <p><b><a href="pages/kestrel-ai-finance-landing-page-v2">Kestrel AI Finance Landing Page V2</a></b><br>A solarpunk page for an AI finance platform, built around a chunky plant-powered 3D handheld you can drag to turn, standing in living green landscapes painted in code<br><sub>light · 3d · solarpunk · webgl</sub></p>
 <br>
@@ -671,10 +679,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 
 <p><a href="pages/easel-ai-artist-assistant-page"><img src="pages/easel-ai-artist-assistant-page/preview.jpg" width="400" alt="Easel AI Artist Assistant Page"></a></p>
 <p><b><a href="pages/easel-ai-artist-assistant-page">Easel AI Artist Assistant Page</a></b><br>A two-ink risograph page for an AI assistant for artists, where four pink ink drums roll down the hero and print a panel as you scroll<br><sub>risograph · two-color · bold-type · svg-illustration</sub></p>
-<br>
-
-<p><a href="pages/ochre-ai-meditation-app-page"><img src="pages/ochre-ai-meditation-app-page/preview.jpg" width="400" alt="Ochre AI Meditation App Page"></a></p>
-<p><b><a href="pages/ochre-ai-meditation-app-page">Ochre AI Meditation App Page</a></b><br>A sunset-poster page for an AI meditation app, where a dark field sweeps across the title as the sun sets and the hero phone breathes over a live WebGL ocean<br><sub>sunset-poster · minimal-type · canvas-art · webgl</sub></p>
 <br>
 
 <p><a href="pages/tokenhaus-ai-design-system-academy-page"><img src="pages/tokenhaus-ai-design-system-academy-page/preview.jpg" width="400" alt="tokenhaus AI Design System Academy Page"></a></p>
@@ -932,6 +936,10 @@ Each system is extracted from one of the pages above. Open `specimen.html` to se
 link the system's CSS to use it, or explore it live with a token playground at
 [instalanding.ai/systems](https://instalanding.ai/systems).
 
+<p><a href="systems/ochre-v2"><img src="systems/ochre-v2/preview.jpg" width="400" alt="Ochre V2 design system"></a></p>
+<p><b><a href="systems/ochre-v2">Ochre V2</a></b> · <sub><code>ochre-v2@2.0.0</code></sub><br>One ancient stone gate: chiselled headings, dressed stone buttons, moss in the cuts and light that moves across the rock<br><sub>20 components · 53 tokens · from <a href="pages/ochre-ai-meditation-app-page-v2">Ochre AI Meditation App Page V2</a></sub></p>
+<br>
+
 <p><a href="systems/mistfold-v2"><img src="systems/mistfold-v2/preview.jpg" width="400" alt="Mistfold V2 design system"></a></p>
 <p><b><a href="systems/mistfold-v2">Mistfold V2</a></b> · <sub><code>mistfold-v2@2.0.0</code></sub><br>Blackletter on clean paper, one living green, and glassy ray-traced cells<br><sub>20 components · 61 tokens · from <a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></sub></p>
 <br>
@@ -1026,10 +1034,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 
 <p><a href="systems/lemegeton"><img src="systems/lemegeton/preview.jpg" width="400" alt="Lemegeton design system"></a></p>
 <p><b><a href="systems/lemegeton">Lemegeton</a></b> · <sub><code>lemegeton@1.0.0</code></sub><br>Hazard-terminal HUD: outlined amber chips on black, red danger labels, kanji stamps, hex-cell meters and an occult seal drawn in SVG<br><sub>18 components · 67 tokens · from <a href="pages/hazard-terminal-security-page">Hazard Terminal Security Page</a></sub></p>
-<br>
-
-<p><a href="systems/ochre"><img src="systems/ochre/preview.jpg" width="400" alt="Ochre design system"></a></p>
-<p><b><a href="systems/ochre">Ochre</a></b> · <sub><code>ochre@1.0.0</code></sub><br>Mid-century poster calm: a teal field split against ochre, a giant thin wordmark, an orange sun disc and muted colour blocks<br><sub>18 components · 49 tokens · from <a href="pages/ochre-ai-meditation-app-page">Ochre AI Meditation App Page</a></sub></p>
 <br>
 
 <p><a href="systems/easel"><img src="systems/easel/preview.jpg" width="400" alt="Easel design system"></a></p>
