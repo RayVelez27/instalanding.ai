@@ -5,6 +5,329 @@
   "count": 105,
   "pages": [
     {
+      "slug": "blackletter-biology-workbench-v2",
+      "title": "Blackletter Biology Workbench V2",
+      "description": "A computational biology platform in blackletter and one living green, where every picture is a glassy cell of proteins, helices and beads ray traced live in the browser",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "biotech and life-science platforms",
+        "scientific and research software",
+        "computational tools for academic labs",
+        "brands with a literary or archival voice"
+      ],
+      "style": [
+        "light",
+        "editorial",
+        "blackletter",
+        "webgl",
+        "3d",
+        "ray traced",
+        "green"
+      ],
+      "sections": [
+        "hero",
+        "about",
+        "modules",
+        "pricing",
+        "instruments",
+        "record",
+        "workflow",
+        "atlas",
+        "sdk",
+        "notes",
+        "faq",
+        "access",
+        "insights",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "webgl",
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Cellular Oddity” by Tycho Magnetic Anomaly",
+          "href": "https://creativecommons.org/licenses/by/4.0/",
+          "note": "The look of the cells was studied from this 3D model (CC BY 4.0); no model data is used"
+        }
+      ],
+      "files": {
+        "html": "pages/blackletter-biology-workbench-v2/index.html",
+        "prompt": "pages/blackletter-biology-workbench-v2/PROMPT.md",
+        "preview": "pages/blackletter-biology-workbench-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/mistfold-biology-workbench-v2.html",
+      "page": "https://instalanding.ai/prompt/blackletter-biology-workbench-v2"
+    },
+    {
+      "slug": "orrery-ai-services-ring-page-v2",
+      "title": "Orrery AI Services Ring Page V2",
+      "description": "A single-screen carousel for an AI platform of nine services, where each one is a detailed 3D habitat pod on a turning ring, lit and furnished entirely in code",
+      "category": "web",
+      "theme": "dark",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "AI platforms with many products",
+        "multi-product SaaS",
+        "AI agencies and studios",
+        "immersive brand launches"
+      ],
+      "style": [
+        "dark",
+        "3d",
+        "webgl",
+        "retro-futuristic",
+        "carousel",
+        "immersive",
+        "isometric"
+      ],
+      "sections": [
+        "nav",
+        "ring",
+        "hud",
+        "about",
+        "contact"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "webgl",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Cyberpunk Micro-Apartments” by Mikita_Hubanau",
+          "href": "https://sketchfab.com/Mikita_Hubanau",
+          "note": "The design language was studied from this 3D model (CC BY-NC 4.0); no geometry or texture from it is included"
+        }
+      ],
+      "files": {
+        "html": "pages/orrery-ai-services-ring-page-v2/index.html",
+        "prompt": "pages/orrery-ai-services-ring-page-v2/PROMPT.md",
+        "preview": "pages/orrery-ai-services-ring-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/orrery-services-ring-v2.html",
+      "page": "https://instalanding.ai/prompt/orrery-ai-services-ring-page-v2"
+    },
+    {
+      "slug": "lumora-ai-home-solar-page-v2",
+      "title": "Lumora AI Home Solar Page V2",
+      "description": "A warm, sunlit page for an AI that runs a home's solar and battery, with a faceted 3D villa, street and neighbourhood generated in code that turn to evening with one switch, and a working energy dashboard",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "climate tech and home energy",
+        "smart home and IoT apps",
+        "consumer AI products",
+        "subscription apps with a dashboard"
+      ],
+      "style": [
+        "light",
+        "3d",
+        "low-poly",
+        "webgl",
+        "three.js",
+        "scroll-driven",
+        "interactive"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "partners",
+        "manifesto",
+        "product",
+        "solutions",
+        "results",
+        "how-it-works",
+        "about",
+        "faq",
+        "estimate",
+        "early-access",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [
+          "Inter",
+          "Inter Tight",
+          "Newsreader",
+          "JetBrains Mono"
+        ],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [],
+      "files": {
+        "html": "pages/lumora-ai-home-solar-page-v2/index.html",
+        "prompt": "pages/lumora-ai-home-solar-page-v2/PROMPT.md",
+        "preview": "pages/lumora-ai-home-solar-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/lumora-home-solar-v2.html",
+      "page": "https://instalanding.ai/prompt/lumora-ai-home-solar-page-v2"
+    },
+    {
+      "slug": "social-work-agent-swarm-landing-page-v2",
+      "title": "Social Work Agent Swarm Landing Page V2",
+      "description": "A loud neo-brutalist page for a swarm of social work agents, with nine 3D robots made in code, a staff badge you can grab and swing, and huge stencil type over op-art rings",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "AI agent and multi-agent products",
+        "social services and nonprofit tech",
+        "B2B products with pricing tiers",
+        "character-led brands"
+      ],
+      "style": [
+        "bold",
+        "playful",
+        "neo-brutalist",
+        "stencil-type",
+        "3d",
+        "webgl",
+        "robots",
+        "interactive"
+      ],
+      "sections": [
+        "hero",
+        "marquee",
+        "how",
+        "lanes",
+        "crew",
+        "queue",
+        "rails",
+        "pricing",
+        "book"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-fonts",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "Aleksander Malin",
+          "href": "https://sketchfab.com/3d-models/xyzschool-hw-detailing-l-aa5e79866f894f9a88afcab3d3de832b",
+          "note": "The robot design is inspired by “XYZschool HW: Detailing” (CC BY 4.0)"
+        },
+        {
+          "label": "three.js",
+          "href": "https://threejs.org",
+          "note": "r170, MIT licence, inlined in the file"
+        }
+      ],
+      "files": {
+        "html": "pages/social-work-agent-swarm-landing-page-v2/index.html",
+        "prompt": "pages/social-work-agent-swarm-landing-page-v2/PROMPT.md",
+        "preview": "pages/social-work-agent-swarm-landing-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/kindswarm-casework-v2.html",
+      "page": "https://instalanding.ai/prompt/social-work-agent-swarm-landing-page-v2"
+    },
+    {
+      "slug": "forgewave-vibe-manufacturing-studio-page-v2",
+      "title": "Forgewave Vibe-Manufacturing Studio Page V2",
+      "description": "A red-and-ink page for a studio that turns a described vibe into a real product, where every picture is live 3D made in code, from an orange and white robot arm in the hero to robot portraits and a working factory line",
+      "category": "web",
+      "theme": "dark",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "hardware and product studios",
+        "manufacturing and prototyping services",
+        "industrial design agencies",
+        "AI-to-physical product startups"
+      ],
+      "style": [
+        "dark",
+        "factory-red",
+        "3d",
+        "webgl",
+        "robots",
+        "sticky-cards"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "about",
+        "services",
+        "projects",
+        "team",
+        "pricing",
+        "strategic",
+        "testimonials",
+        "blog",
+        "footer",
+        "menu"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [
+          "Fragment Mono",
+          "Inter",
+          "Oswald",
+          "Plus Jakarta Sans"
+        ],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "Waida Studio",
+          "href": "https://www.framer.com/@waidastudio/",
+          "note": "The layout started as a Framer template by Waida Studio; the brand, copy and all the 3D are new"
+        },
+        {
+          "label": "three.js",
+          "href": "https://threejs.org",
+          "note": "r170, MIT licence, inlined in the file"
+        }
+      ],
+      "files": {
+        "html": "pages/forgewave-vibe-manufacturing-studio-page-v2/index.html",
+        "prompt": "pages/forgewave-vibe-manufacturing-studio-page-v2/PROMPT.md",
+        "preview": "pages/forgewave-vibe-manufacturing-studio-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/forgewave-vibe-manufacturing-studio-v2.html",
+      "page": "https://instalanding.ai/prompt/forgewave-vibe-manufacturing-studio-page-v2"
+    },
+    {
       "slug": "sexton-ai-on-call-page",
       "title": "Sexton AI On-Call Page",
       "description": "A black, bone and red storybook page for an AI that takes the overnight on-call shift, where a skull's eye follows your pointer and a small mouse clears falling leaves through a simulated night until one alert needs you",
@@ -851,65 +1174,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/buttonzilla-glass-console.html",
       "page": "https://instalanding.ai/prompt/buttonzilla-glass-console-page"
-    },
-    {
-      "slug": "forgewave-vibe-manufacturing-studio-page",
-      "title": "Forgewave Vibe-Manufacturing Studio Page",
-      "description": "A red-and-ink page for a studio that turns a described vibe into a real product, drawn entirely in animated SVG from a robot arm loading a conveyor to a factory-belt footer",
-      "category": "web",
-      "theme": "dark",
-      "added": "Nov 8, 2026",
-      "bestFor": [
-        "hardware and product studios",
-        "manufacturing and prototyping services",
-        "industrial design agencies",
-        "AI-to-physical product startups"
-      ],
-      "style": [
-        "dark",
-        "factory-red",
-        "illustrated",
-        "svg-animation",
-        "sticky-cards"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "about",
-        "services",
-        "projects",
-        "team",
-        "pricing",
-        "strategic",
-        "testimonials",
-        "blog",
-        "footer",
-        "menu"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Plus Jakarta Sans",
-          "Inter",
-          "Oswald",
-          "Fragment Mono"
-        ],
-        "features": [
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/forgewave-vibe-manufacturing-studio-page/index.html",
-        "prompt": "pages/forgewave-vibe-manufacturing-studio-page/PROMPT.md",
-        "preview": "pages/forgewave-vibe-manufacturing-studio-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/forgewave-vibe-manufacturing-studio.html",
-      "page": "https://instalanding.ai/prompt/forgewave-vibe-manufacturing-studio-page"
     },
     {
       "slug": "kyma-ai-automation-agency-page",
@@ -1795,118 +2059,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/auren-ai-meditation.html",
       "page": "https://instalanding.ai/prompt/auren-ai-meditation-guide-page"
-    },
-    {
-      "slug": "lumora-ai-home-solar-page",
-      "title": "Lumora AI Home Solar Page",
-      "description": "A warm, sunlit page for an AI that runs a home's solar and battery, with a 3D villa built from CSS boxes that turns to evening with one switch and a working energy dashboard",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 26, 2026",
-      "bestFor": [
-        "climate tech and home energy",
-        "smart home and IoT apps",
-        "consumer AI products",
-        "subscription apps with a dashboard"
-      ],
-      "style": [
-        "light",
-        "3d-css",
-        "svg-illustration",
-        "scroll-driven",
-        "interactive"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "partners",
-        "manifesto",
-        "product",
-        "solutions",
-        "results",
-        "how-it-works",
-        "about",
-        "faq",
-        "estimate",
-        "early-access",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Inter",
-          "Inter Tight",
-          "Newsreader",
-          "JetBrains Mono"
-        ],
-        "features": [
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/lumora-ai-home-solar-page/index.html",
-        "prompt": "pages/lumora-ai-home-solar-page/PROMPT.md",
-        "preview": "pages/lumora-ai-home-solar-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/lumora-home-solar.html",
-      "page": "https://instalanding.ai/prompt/lumora-ai-home-solar-page"
-    },
-    {
-      "slug": "orrery-ai-services-ring-page",
-      "title": "Orrery AI Services Ring Page",
-      "description": "A single-screen carousel for an AI platform of nine services, where glass lenses on a ticked ring each open a full-screen world painted live in canvas",
-      "category": "web",
-      "theme": "dark",
-      "added": "Oct 26, 2026",
-      "bestFor": [
-        "AI platforms with many products",
-        "multi-product SaaS",
-        "AI agencies and studios",
-        "immersive brand launches"
-      ],
-      "style": [
-        "dark",
-        "canvas-art",
-        "glassmorphism",
-        "carousel",
-        "immersive"
-      ],
-      "sections": [
-        "nav",
-        "ring",
-        "hud",
-        "about",
-        "contact"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Instrument Serif",
-          "Geist",
-          "Geist Mono"
-        ],
-        "features": [
-          "canvas-2d",
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/orrery-ai-services-ring-page/index.html",
-        "prompt": "pages/orrery-ai-services-ring-page/PROMPT.md",
-        "preview": "pages/orrery-ai-services-ring-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/orrery-services-ring.html",
-      "page": "https://instalanding.ai/prompt/orrery-ai-services-ring-page"
     },
     {
       "slug": "orvane-ai-lidar-drone-page",
@@ -4176,63 +4328,6 @@
       "page": "https://instalanding.ai/prompt/kestrel-ai-finance-landing-page"
     },
     {
-      "slug": "social-work-agent-swarm-landing-page",
-      "title": "Social Work Agent Swarm Landing Page",
-      "description": "A loud neo-brutalist page for a swarm of AI agents that help social workers, with huge stencil type over op-art rings and animoji characters whose eyes follow the cursor",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 17, 2026",
-      "bestFor": [
-        "AI agent and multi-agent products",
-        "social services and nonprofit tech",
-        "B2B products with pricing tiers",
-        "character-led brands"
-      ],
-      "style": [
-        "bold",
-        "playful",
-        "neo-brutalist",
-        "stencil-type",
-        "characters",
-        "interactive"
-      ],
-      "sections": [
-        "hero",
-        "nav",
-        "marquee",
-        "how",
-        "zero",
-        "crew",
-        "queue",
-        "guardrails",
-        "pricing",
-        "book",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Stardos Stencil",
-          "IBM Plex Sans Condensed",
-          "IBM Plex Mono"
-        ],
-        "features": [
-          "inline-svg",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/social-work-agent-swarm-landing-page/index.html",
-        "prompt": "pages/social-work-agent-swarm-landing-page/PROMPT.md",
-        "preview": "pages/social-work-agent-swarm-landing-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/kindswarm-casework.html",
-      "page": "https://instalanding.ai/prompt/social-work-agent-swarm-landing-page"
-    },
-    {
       "slug": "starfork-game-studio-landing-page",
       "title": "Starfork Game Studio Landing Page",
       "description": "A premium indie game studio page in a cosmic toy world, with eight sprite-rigged characters on a glowing planet and a playable 30-second endless runner",
@@ -4533,74 +4628,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/cosmos-peptides.html",
       "page": "https://instalanding.ai/prompt/peptide-skincare-store-landing-page"
-    },
-    {
-      "slug": "blackletter-biology-workbench",
-      "title": "Blackletter Biology Workbench",
-      "description": "A computational biology platform set like an illuminated manuscript, with blackletter headings lit by a WebGL shader and hand-drawn lab sketches in the margins",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 15, 2026",
-      "bestFor": [
-        "biotech and life-science platforms",
-        "scientific and research software",
-        "computational tools for academic labs",
-        "brands with a literary or archival voice"
-      ],
-      "style": [
-        "light",
-        "editorial",
-        "blackletter",
-        "webgl",
-        "hand-drawn",
-        "manuscript"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "modules",
-        "workflow",
-        "pricing",
-        "cta-footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [
-          {
-            "name": "roughjs",
-            "version": "4.6.6",
-            "cdn": "jsdelivr"
-          }
-        ],
-        "fonts": [
-          "Fanwood Text",
-          "Cinzel",
-          "UnifrakturMaguntia",
-          "JetBrains Mono"
-        ],
-        "features": [
-          "webgl",
-          "canvas-2d",
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [
-        {
-          "label": "Rough.js by Preet Shihn",
-          "href": "https://roughjs.com",
-          "note": "The hand-drawn rendering library behind the margin sketches (MIT)"
-        }
-      ],
-      "files": {
-        "html": "pages/blackletter-biology-workbench/index.html",
-        "prompt": "pages/blackletter-biology-workbench/PROMPT.md",
-        "preview": "pages/blackletter-biology-workbench/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/mistfold-biology-workbench.html",
-      "page": "https://instalanding.ai/prompt/blackletter-biology-workbench"
     },
     {
       "slug": "hazard-terminal-security-page",

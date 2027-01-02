@@ -1,0 +1,100 @@
+/* InstaLanding design system · Kind Swarm V2 · kind-swarm-v2@2.0.0
+   Extracted from https://instalanding.ai/demos/kindswarm-casework-v2.html
+   Fonts (Google Fonts): Stardos Stencil 700, IBM Plex Sans Condensed 400-700 + italics, IBM Plex Mono 500/600 */
+:root {
+  /* Color · core */
+  --ks-ink: #15111F;
+  --ks-paper: #F4EFE6;
+  --ks-white: #FFFFFF;
+  --ks-flame: #FF5A3C;
+  --ks-flame-deep: #F0361A;
+  --ks-lime: #D4FF3A;
+  --ks-lime-deep: #C6F230;
+  --ks-focus: #3D7BFF;
+
+  /* Color · text */
+  --ks-text-soft: #3A3347;
+  --ks-on-ink-soft: #CFC6E8;
+
+  /* Color · dark surfaces */
+  --ks-ink-raised: #1F1A2E;
+  --ks-ink-line: #3B3358;
+  --ks-ink-ring: #221C3A;
+
+  /* Color · stage pastels */
+  --ks-stage-1: #9CC8FF;
+  --ks-stage-1-ring: #84B6F7;
+  --ks-stage-2: #FFE08A;
+  --ks-stage-2-ring: #FFD15C;
+  --ks-stage-3: #FFC4A8;
+  --ks-stage-3-ring: #FFAE8A;
+  --ks-stage-4: #D6C2FF;
+  --ks-stage-4-ring: #C3A8FF;
+  --ks-stage-5: #FFB8D9;
+  --ks-stage-5-ring: #FF9CC8;
+  --ks-stage-6: #C9F26B;
+  --ks-stage-6-ring: #B6E34A;
+  --ks-stage-7: #A8E6FF;
+  --ks-stage-7-ring: #86D8F7;
+  --ks-stage-8: #F2C4FF;
+  --ks-stage-8-ring: #E6A8FA;
+
+  /* Type · families */
+  --ks-font-display: "Stardos Stencil", "Courier New", serif;
+  --ks-font-body: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --ks-font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  /* Type · scale */
+  --ks-display-xl: clamp(50px, 10.4vw, 186px);
+  --ks-display-lg: clamp(50px, 8.6vw, 160px);
+  --ks-display-md: clamp(38px, 5.2vw, 92px);
+  --ks-display-sm: 30px;
+  --ks-body-lg: 20px;
+  --ks-body: 18px;
+  --ks-label: 14px;
+  --ks-label-tracking: .14em;
+  --ks-leading-display: .9;
+  --ks-leading-body: 1.5;
+
+  /* Shape · radii */
+  --ks-radius-pill: 99px;
+  --ks-radius-card: 28px;
+  --ks-radius-panel: 26px;
+  --ks-radius-tile: 22px;
+  --ks-radius-stage: 20px;
+  --ks-radius-inset: 14px;
+
+  /* Shape · borders */
+  --ks-border: 3px;
+  --ks-border-thin: 2px;
+
+  /* Depth · hard shadows */
+  --ks-shadow-offset: 8px;
+  --ks-shadow-offset-sm: 6px;
+  --ks-shadow: var(--ks-shadow-offset) var(--ks-shadow-offset) 0 var(--ks-ink);
+  --ks-shadow-sm: var(--ks-shadow-offset-sm) var(--ks-shadow-offset-sm) 0 var(--ks-ink);
+  --ks-shadow-lime: var(--ks-shadow-offset) var(--ks-shadow-offset) 0 var(--ks-lime);
+  --ks-shadow-flame: var(--ks-shadow-offset) var(--ks-shadow-offset) 0 var(--ks-flame);
+
+  /* Pattern · rings */
+  --ks-ring-size: 120px;
+  --ks-ring-size-sm: 90px;
+  --ks-ring-size-stage: 76px;
+
+  /* Space · layout */
+  --ks-gutter: clamp(20px, 4.4vw, 64px);
+  --ks-section-y: clamp(96px, 11vw, 170px);
+  --ks-gap: 28px;
+  --ks-gap-sm: 16px;
+
+  /* Motion · easing */
+  --ks-ease: cubic-bezier(.22, 1, .36, 1);
+  --ks-ease-spring: cubic-bezier(.3, 1.5, .5, 1);
+
+  /* Motion · durations */
+  --ks-dur-press: .14s;
+  --ks-dur-hover: .35s;
+  --ks-dur-hop: .75s;
+  --ks-dur-swing: 5s;
+  --ks-dur-marquee: 56s;
+}

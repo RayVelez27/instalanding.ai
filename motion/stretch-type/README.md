@@ -45,7 +45,7 @@ event and conference heroes, music and festival sites, studio and agency intros,
 ## Pairs with
 
 - [KYMA AI Automation Agency Page](../../pages/kyma-ai-automation-agency-page)
-- [Forgewave Vibe-Manufacturing Studio Page](../../pages/forgewave-vibe-manufacturing-studio-page)
+- [Forgewave Vibe-Manufacturing Studio Page V2](../../pages/forgewave-vibe-manufacturing-studio-page-v2)
 - [Cutcrew AI Video Agents Page](../../pages/cutcrew-ai-video-agents-page)
 
 ## Built on

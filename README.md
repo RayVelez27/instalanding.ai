@@ -43,6 +43,38 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <!-- NEW-DROPS:START -->
 **Updated Jan 1, 2027 · 105 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
 
+<p><a href="systems/mistfold-v2"><img src="systems/mistfold-v2/preview.jpg" width="400" alt="Mistfold V2 design system"></a></p>
+<p><b><a href="systems/mistfold-v2">Mistfold V2</a></b> · <sub>DESIGN SYSTEM · Jan 1, 2027</sub><br>Blackletter on clean paper, one living green, and glassy ray-traced cells<br><sub>20 components · 61 tokens · from <a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></sub></p>
+<br>
+
+<p><a href="systems/kind-swarm-v2"><img src="systems/kind-swarm-v2/preview.jpg" width="400" alt="Kind Swarm V2 design system"></a></p>
+<p><b><a href="systems/kind-swarm-v2">Kind Swarm V2</a></b> · <sub>DESIGN SYSTEM · Jan 1, 2027</sub><br>Loud neo-brutalism: stencil type, op-art rings, hard shadows and nine robots<br><sub>18 components · 70 tokens · from <a href="pages/social-work-agent-swarm-landing-page-v2">Social Work Agent Swarm Landing Page V2</a></sub></p>
+<br>
+
+<p><a href="pages/blackletter-biology-workbench-v2"><img src="pages/blackletter-biology-workbench-v2/preview.jpg" width="400" alt="Blackletter Biology Workbench V2"></a></p>
+<p><b><a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A computational biology platform in blackletter and one living green, where every picture is a glassy cell of proteins, helices and beads ray traced live in the browser<br><sub><a href="pages/blackletter-biology-workbench-v2/index.html">Code</a> · <a href="pages/blackletter-biology-workbench-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/mistfold-biology-workbench-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/orrery-ai-services-ring-page-v2"><img src="pages/orrery-ai-services-ring-page-v2/preview.jpg" width="400" alt="Orrery AI Services Ring Page V2"></a></p>
+<p><b><a href="pages/orrery-ai-services-ring-page-v2">Orrery AI Services Ring Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A single-screen carousel for an AI platform of nine services, where each one is a detailed 3D habitat pod on a turning ring, lit and furnished entirely in code<br><sub><a href="pages/orrery-ai-services-ring-page-v2/index.html">Code</a> · <a href="pages/orrery-ai-services-ring-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/orrery-services-ring-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/lumora-ai-home-solar-page-v2"><img src="pages/lumora-ai-home-solar-page-v2/preview.jpg" width="400" alt="Lumora AI Home Solar Page V2"></a></p>
+<p><b><a href="pages/lumora-ai-home-solar-page-v2">Lumora AI Home Solar Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A warm, sunlit page for an AI that runs a home's solar and battery, with a faceted 3D villa, street and neighbourhood generated in code that turn to evening with one switch, and a working energy dashboard<br><sub><a href="pages/lumora-ai-home-solar-page-v2/index.html">Code</a> · <a href="pages/lumora-ai-home-solar-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/lumora-home-solar-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/social-work-agent-swarm-landing-page-v2"><img src="pages/social-work-agent-swarm-landing-page-v2/preview.jpg" width="400" alt="Social Work Agent Swarm Landing Page V2"></a></p>
+<p><b><a href="pages/social-work-agent-swarm-landing-page-v2">Social Work Agent Swarm Landing Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A loud neo-brutalist page for a swarm of social work agents, with nine 3D robots made in code, a staff badge you can grab and swing, and huge stencil type over op-art rings<br><sub><a href="pages/social-work-agent-swarm-landing-page-v2/index.html">Code</a> · <a href="pages/social-work-agent-swarm-landing-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/kindswarm-casework-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/forgewave-vibe-manufacturing-studio-page-v2"><img src="pages/forgewave-vibe-manufacturing-studio-page-v2/preview.jpg" width="400" alt="Forgewave Vibe-Manufacturing Studio Page V2"></a></p>
+<p><b><a href="pages/forgewave-vibe-manufacturing-studio-page-v2">Forgewave Vibe-Manufacturing Studio Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A red-and-ink page for a studio that turns a described vibe into a real product, where every picture is live 3D made in code, from an orange and white robot arm in the hero to robot portraits and a working factory line<br><sub><a href="pages/forgewave-vibe-manufacturing-studio-page-v2/index.html">Code</a> · <a href="pages/forgewave-vibe-manufacturing-studio-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/forgewave-vibe-manufacturing-studio-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="games/corgi-pilot-v2"><img src="games/corgi-pilot-v2/preview.jpg" width="400" alt="Corgi Pilot V2"></a></p>
+<p><b><a href="games/corgi-pilot-v2">Corgi Pilot V2</a></b> · <sub>GAME · Jan 1, 2027</sub><br>A golden-hour 3D flight down a cherry-blossom road: pick one of four astronaut corgis, take the stick of their enamelled toy biplane and fly through all 24 sakura tokens against the clock, past balloons and snowy hills under thick blossom, with your best run remembered<br><sub><a href="games/corgi-pilot-v2/index.html">Code</a> · <a href="https://instalanding.ai/games/corgi-pilot-v2">Play it</a></sub></p>
+<br>
+
 <p><a href="components/testimonial-carousel"><img src="components/testimonial-carousel/preview.jpg" width="400" alt="Testimonial Carousel"></a></p>
 <p><b><a href="components/testimonial-carousel">Testimonial Carousel</a></b> · <sub>COMPONENT · Jan 1, 2027</sub><br>A row of seven customer quotes where the open card shows the words beside an anime-style portrait and its neighbours shrink to slim strips joined by liquid necks: it moves along by itself, or click a strip, swipe or use the arrow keys, and the next card widens as its logo, quote and name fade in one after another<br><sub>Plain HTML, CSS and JS · seven portraits and logos drawn as SVG in code · layout set by container queries, with tablet and phone versions · autoplay, swipe and keys · Inter and Noto Serif inlined · no image files, no libraries · <a href="https://instalanding.ai/components/testimonial-carousel">Try it live</a> · <a href="components/testimonial-carousel/index.html">Code</a></sub></p>
 <br>
@@ -167,10 +199,6 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 
 <p><a href="games/night-house"><img src="games/night-house/preview.jpg" width="400" alt="Night House: Orb Hunt"></a></p>
 <p><b><a href="games/night-house">Night House: Orb Hunt</a></b> · <sub>GAME · Dec 3, 2026</sub><br>A cosy night-time explore in a cutaway CSS 3D house: walk a rigged cartoon hero through the living room, kitchen, bedroom and garden, with a follow camera that tilts toward your pointer, fireflies, a glowing pool and lamps, and eight floating orbs to find<br><sub>HTML + CSS 3D transforms · decoded Rive character on WebGL · procedural walk cycle · no libraries · 5 controls · <a href="https://instalanding.ai/games/night-house">Play it live</a> · <a href="games/night-house/index.html">Code</a></sub></p>
-<br>
-
-<p><a href="games/corgi-pilot"><img src="games/corgi-pilot/preview.jpg" width="400" alt="Corgi Pilot"></a></p>
-<p><b><a href="games/corgi-pilot">Corgi Pilot</a></b> · <sub>GAME · Dec 3, 2026</sub><br>A cosy 3D flight down a low-poly cherry-blossom road: pick one of four corgi pilots, take the stick of their toy biplane and fly through all 24 glowing petals against the clock, with swaying trees, falling blossom, smoke puffs, a tilt-shift diorama look and your best run remembered<br><sub>HTML + CSS + three.js 0.170 (WebGL) · bloom + tilt-shift · Web Audio · everything generated in code · 9 controls · <a href="https://instalanding.ai/games/corgi-pilot">Play it live</a> · <a href="games/corgi-pilot/index.html">Code</a></sub></p>
 <br>
 
 <p><a href="games/lighthouse"><img src="games/lighthouse/preview.jpg" width="400" alt="Lighthouse: Pack the Island"></a></p>
@@ -429,10 +457,6 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <p><b><a href="systems/cyber-bird">Cyber Bird</a></b> · <sub>DESIGN SYSTEM · Nov 8, 2026</sub><br>Pixel night arcade: Jersey 10 with a hard black step, one cyan glow, keycaps with a key hint and a Night / Dawn / Day sky switch<br><sub>12 components · 79 tokens · from <a href="pages/cyber-bird-arcade-game-page">Cyber Bird Arcade Game Page</a></sub></p>
 <br>
 
-<p><a href="systems/mistfold"><img src="systems/mistfold/preview.jpg" width="400" alt="Mistfold design system"></a></p>
-<p><b><a href="systems/mistfold">Mistfold</a></b> · <sub>DESIGN SYSTEM · Nov 8, 2026</sub><br>An illuminated manuscript for a biology lab: shader-lit blackletter, sage and violet ink on cream, scooped frames ringed in turning colour<br><sub>12 components · 115 tokens · from <a href="pages/blackletter-biology-workbench">Blackletter Biology Workbench</a></sub></p>
-<br>
-
 <p><a href="systems/modelyard"><img src="systems/modelyard/preview.jpg" width="400" alt="Modelyard design system"></a></p>
 <p><b><a href="systems/modelyard">Modelyard</a></b> · <sub>DESIGN SYSTEM · Nov 8, 2026</sub><br>A cobalt-and-yellow poster: notched panels that interlock, huge Anton capitals, moulded yellow pills and every number in mono<br><sub>14 components · 67 tokens · from <a href="pages/notched-panel-catalog-page">Notched Panel Catalog Page</a></sub></p>
 <br>
@@ -451,10 +475,6 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 
 <p><a href="pages/buttonzilla-glass-console-page"><img src="pages/buttonzilla-glass-console-page/preview.jpg" width="400" alt="ButtonZilla Glass Console Page"></a></p>
 <p><b><a href="pages/buttonzilla-glass-console-page">ButtonZilla Glass Console Page</a></b> · <sub>Nov 8, 2026</sub><br>A dark hardware-style console for live 3D glass buttons, with a refracting pill that tilts, squashes and ripples on press, an amber LCD readout and rotary knobs for shape, glass and scene<br><sub><a href="pages/buttonzilla-glass-console-page/index.html">Code</a> · <a href="pages/buttonzilla-glass-console-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/buttonzilla-glass-console.html">Live demo</a></sub></p>
-<br>
-
-<p><a href="pages/forgewave-vibe-manufacturing-studio-page"><img src="pages/forgewave-vibe-manufacturing-studio-page/preview.jpg" width="400" alt="Forgewave Vibe-Manufacturing Studio Page"></a></p>
-<p><b><a href="pages/forgewave-vibe-manufacturing-studio-page">Forgewave Vibe-Manufacturing Studio Page</a></b> · <sub>Nov 8, 2026</sub><br>A red-and-ink page for a studio that turns a described vibe into a real product, drawn entirely in animated SVG from a robot arm loading a conveyor to a factory-belt footer<br><sub><a href="pages/forgewave-vibe-manufacturing-studio-page/index.html">Code</a> · <a href="pages/forgewave-vibe-manufacturing-studio-page/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/forgewave-vibe-manufacturing-studio.html">Live demo</a></sub></p>
 <br>
 
 <p><a href="pages/kyma-ai-automation-agency-page"><img src="pages/kyma-ai-automation-agency-page/preview.jpg" width="400" alt="KYMA AI Automation Agency Page"></a></p>
@@ -489,6 +509,26 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/blackletter-biology-workbench-v2"><img src="pages/blackletter-biology-workbench-v2/preview.jpg" width="400" alt="Blackletter Biology Workbench V2"></a></p>
+<p><b><a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></b><br>A computational biology platform in blackletter and one living green, where every picture is a glassy cell of proteins, helices and beads ray traced live in the browser<br><sub>light · editorial · blackletter · webgl</sub></p>
+<br>
+
+<p><a href="pages/orrery-ai-services-ring-page-v2"><img src="pages/orrery-ai-services-ring-page-v2/preview.jpg" width="400" alt="Orrery AI Services Ring Page V2"></a></p>
+<p><b><a href="pages/orrery-ai-services-ring-page-v2">Orrery AI Services Ring Page V2</a></b><br>A single-screen carousel for an AI platform of nine services, where each one is a detailed 3D habitat pod on a turning ring, lit and furnished entirely in code<br><sub>dark · 3d · webgl · retro-futuristic</sub></p>
+<br>
+
+<p><a href="pages/lumora-ai-home-solar-page-v2"><img src="pages/lumora-ai-home-solar-page-v2/preview.jpg" width="400" alt="Lumora AI Home Solar Page V2"></a></p>
+<p><b><a href="pages/lumora-ai-home-solar-page-v2">Lumora AI Home Solar Page V2</a></b><br>A warm, sunlit page for an AI that runs a home's solar and battery, with a faceted 3D villa, street and neighbourhood generated in code that turn to evening with one switch, and a working energy dashboard<br><sub>light · 3d · low-poly · webgl</sub></p>
+<br>
+
+<p><a href="pages/social-work-agent-swarm-landing-page-v2"><img src="pages/social-work-agent-swarm-landing-page-v2/preview.jpg" width="400" alt="Social Work Agent Swarm Landing Page V2"></a></p>
+<p><b><a href="pages/social-work-agent-swarm-landing-page-v2">Social Work Agent Swarm Landing Page V2</a></b><br>A loud neo-brutalist page for a swarm of social work agents, with nine 3D robots made in code, a staff badge you can grab and swing, and huge stencil type over op-art rings<br><sub>bold · playful · neo-brutalist · stencil-type</sub></p>
+<br>
+
+<p><a href="pages/forgewave-vibe-manufacturing-studio-page-v2"><img src="pages/forgewave-vibe-manufacturing-studio-page-v2/preview.jpg" width="400" alt="Forgewave Vibe-Manufacturing Studio Page V2"></a></p>
+<p><b><a href="pages/forgewave-vibe-manufacturing-studio-page-v2">Forgewave Vibe-Manufacturing Studio Page V2</a></b><br>A red-and-ink page for a studio that turns a described vibe into a real product, where every picture is live 3D made in code, from an orange and white robot arm in the hero to robot portraits and a working factory line<br><sub>dark · factory-red · 3d · webgl</sub></p>
+<br>
+
 <p><a href="pages/sexton-ai-on-call-page"><img src="pages/sexton-ai-on-call-page/preview.jpg" width="400" alt="Sexton AI On-Call Page"></a></p>
 <p><b><a href="pages/sexton-ai-on-call-page">Sexton AI On-Call Page</a></b><br>A black, bone and red storybook page for an AI that takes the overnight on-call shift, where a skull's eye follows your pointer and a small mouse clears falling leaves through a simulated night until one alert needs you<br><sub>dark · illustrated · handwritten · gothic</sub></p>
 <br>
@@ -549,10 +589,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 <p><b><a href="pages/buttonzilla-glass-console-page">ButtonZilla Glass Console Page</a></b><br>A dark hardware-style console for live 3D glass buttons, with a refracting pill that tilts, squashes and ripples on press, an amber LCD readout and rotary knobs for shape, glass and scene<br><sub>dark · hardware · webgl · glass</sub></p>
 <br>
 
-<p><a href="pages/forgewave-vibe-manufacturing-studio-page"><img src="pages/forgewave-vibe-manufacturing-studio-page/preview.jpg" width="400" alt="Forgewave Vibe-Manufacturing Studio Page"></a></p>
-<p><b><a href="pages/forgewave-vibe-manufacturing-studio-page">Forgewave Vibe-Manufacturing Studio Page</a></b><br>A red-and-ink page for a studio that turns a described vibe into a real product, drawn entirely in animated SVG from a robot arm loading a conveyor to a factory-belt footer<br><sub>dark · factory-red · illustrated · svg-animation</sub></p>
-<br>
-
 <p><a href="pages/kyma-ai-automation-agency-page"><img src="pages/kyma-ai-automation-agency-page/preview.jpg" width="400" alt="KYMA AI Automation Agency Page"></a></p>
 <p><b><a href="pages/kyma-ai-automation-agency-page">KYMA AI Automation Agency Page</a></b><br>A brutalist black, paper and lime page for an AI automation agency on a visible four-column grid, with a playable automation pipeline, pain points that fly off as you scroll and an ROI calculator<br><sub>dark · brutalist · acid-lime · grid-lines</sub></p>
 <br>
@@ -611,14 +647,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 
 <p><a href="pages/auren-ai-meditation-guide-page"><img src="pages/auren-ai-meditation-guide-page/preview.jpg" width="400" alt="Auren AI Meditation Guide Page"></a></p>
 <p><b><a href="pages/auren-ai-meditation-guide-page">Auren AI Meditation Guide Page</a></b><br>A hushed, near-black landing page for an AI meditation guide, with a full-width AUREN wordmark, a WebGL aurora band and seventeen generative art scenes drawn in code<br><sub>dark · minimal · generative-art · webgl</sub></p>
-<br>
-
-<p><a href="pages/lumora-ai-home-solar-page"><img src="pages/lumora-ai-home-solar-page/preview.jpg" width="400" alt="Lumora AI Home Solar Page"></a></p>
-<p><b><a href="pages/lumora-ai-home-solar-page">Lumora AI Home Solar Page</a></b><br>A warm, sunlit page for an AI that runs a home's solar and battery, with a 3D villa built from CSS boxes that turns to evening with one switch and a working energy dashboard<br><sub>light · 3d-css · svg-illustration · scroll-driven</sub></p>
-<br>
-
-<p><a href="pages/orrery-ai-services-ring-page"><img src="pages/orrery-ai-services-ring-page/preview.jpg" width="400" alt="Orrery AI Services Ring Page"></a></p>
-<p><b><a href="pages/orrery-ai-services-ring-page">Orrery AI Services Ring Page</a></b><br>A single-screen carousel for an AI platform of nine services, where glass lenses on a ticked ring each open a full-screen world painted live in canvas<br><sub>dark · canvas-art · glassmorphism · carousel</sub></p>
 <br>
 
 <p><a href="pages/orvane-ai-lidar-drone-page"><img src="pages/orvane-ai-lidar-drone-page/preview.jpg" width="400" alt="Orvane AI LiDAR Drone Page"></a></p>
@@ -765,10 +793,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 <p><b><a href="pages/starfork-game-studio-landing-page">Starfork Game Studio Landing Page</a></b><br>A premium indie game studio page in a cosmic toy world, with eight sprite-rigged characters on a glowing planet and a playable 30-second endless runner<br><sub>dark · playful · cosmic · characters</sub></p>
 <br>
 
-<p><a href="pages/social-work-agent-swarm-landing-page"><img src="pages/social-work-agent-swarm-landing-page/preview.jpg" width="400" alt="Social Work Agent Swarm Landing Page"></a></p>
-<p><b><a href="pages/social-work-agent-swarm-landing-page">Social Work Agent Swarm Landing Page</a></b><br>A loud neo-brutalist page for a swarm of AI agents that help social workers, with huge stencil type over op-art rings and animoji characters whose eyes follow the cursor<br><sub>bold · playful · neo-brutalist · stencil-type</sub></p>
-<br>
-
 <p><a href="pages/game-dev-agent-landing-page"><img src="pages/game-dev-agent-landing-page/preview.jpg" width="400" alt="Game Dev Agent Landing Page"></a></p>
 <p><b><a href="pages/game-dev-agent-landing-page">Game Dev Agent Landing Page</a></b><br>An AI agent for game studios whose hero is a playable three.js diorama of a corgi-piloted toy biplane flying a low-poly cherry-blossom road<br><sub>light · playful · three.js · low-poly</sub></p>
 <br>
@@ -783,10 +807,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 
 <p><a href="pages/maasai-inspired-event-landing-page"><img src="pages/maasai-inspired-event-landing-page/preview.jpg" width="400" alt="Maasai-Inspired Event Landing Page"></a></p>
 <p><b><a href="pages/maasai-inspired-event-landing-page">Maasai-Inspired Event Landing Page</a></b><br>A cultural events studio page on a Maasai-inspired dusk, with a hero where four warriors leap into the adumu and a scroll-driven frieze of leaping silhouettes<br><sub>light · warm · editorial · illustrated</sub></p>
-<br>
-
-<p><a href="pages/blackletter-biology-workbench"><img src="pages/blackletter-biology-workbench/preview.jpg" width="400" alt="Blackletter Biology Workbench"></a></p>
-<p><b><a href="pages/blackletter-biology-workbench">Blackletter Biology Workbench</a></b><br>A computational biology platform set like an illuminated manuscript, with blackletter headings lit by a WebGL shader and hand-drawn lab sketches in the margins<br><sub>light · editorial · blackletter · webgl</sub></p>
 <br>
 
 <p><a href="pages/hazard-terminal-security-page"><img src="pages/hazard-terminal-security-page/preview.jpg" width="400" alt="Hazard Terminal Security Page"></a></p>
@@ -916,6 +936,14 @@ Each system is extracted from one of the pages above. Open `specimen.html` to se
 link the system's CSS to use it, or explore it live with a token playground at
 [instalanding.ai/systems](https://instalanding.ai/systems).
 
+<p><a href="systems/mistfold-v2"><img src="systems/mistfold-v2/preview.jpg" width="400" alt="Mistfold V2 design system"></a></p>
+<p><b><a href="systems/mistfold-v2">Mistfold V2</a></b> · <sub><code>mistfold-v2@2.0.0</code></sub><br>Blackletter on clean paper, one living green, and glassy ray-traced cells<br><sub>20 components · 61 tokens · from <a href="pages/blackletter-biology-workbench-v2">Blackletter Biology Workbench V2</a></sub></p>
+<br>
+
+<p><a href="systems/kind-swarm-v2"><img src="systems/kind-swarm-v2/preview.jpg" width="400" alt="Kind Swarm V2 design system"></a></p>
+<p><b><a href="systems/kind-swarm-v2">Kind Swarm V2</a></b> · <sub><code>kind-swarm-v2@2.0.0</code></sub><br>Loud neo-brutalism: stencil type, op-art rings, hard shadows and nine robots<br><sub>18 components · 70 tokens · from <a href="pages/social-work-agent-swarm-landing-page-v2">Social Work Agent Swarm Landing Page V2</a></sub></p>
+<br>
+
 <p><a href="systems/meridian-v2"><img src="systems/meridian-v2/preview.jpg" width="400" alt="Meridian V2 design system"></a></p>
 <p><b><a href="systems/meridian-v2">Meridian V2</a></b> · <sub><code>meridian-v2@2.0.0</code></sub><br>Soft big-tech storefront: white panels on grey, oversized Inter, one coral accent and five fabric characters<br><sub>14 components · 59 tokens · from <a href="pages/led-metro-tech-storefront-v2">LED Metro Tech Storefront V2</a></sub></p>
 <br>
@@ -942,10 +970,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 
 <p><a href="systems/hyperlink"><img src="systems/hyperlink/preview.jpg" width="400" alt="Hyperlink design system"></a></p>
 <p><b><a href="systems/hyperlink">Hyperlink</a></b> · <sub><code>hyperlink@1.0.0</code></sub><br>A pastel desktop OS for communities: periwinkle wallpaper, paper windows with hard two-step drops, 8px pixel caps and outlined pixel titles<br><sub>23 components · 67 tokens · from a standalone file</sub></p>
-<br>
-
-<p><a href="systems/kind-swarm"><img src="systems/kind-swarm/preview.jpg" width="400" alt="Kind Swarm design system"></a></p>
-<p><b><a href="systems/kind-swarm">Kind Swarm</a></b> · <sub><code>kind-swarm@1.0.0</code></sub><br>Loud neo-brutalism: stencil type, op-art rings, hard shadows and animoji<br><sub>14 components · 89 tokens · from <a href="pages/social-work-agent-swarm-landing-page">Social Work Agent Swarm Landing Page</a></sub></p>
 <br>
 
 <p><a href="systems/kiln"><img src="systems/kiln/preview.jpg" width="400" alt="Kiln design system"></a></p>
@@ -1026,10 +1050,6 @@ link the system's CSS to use it, or explore it live with a token playground at
 
 <p><a href="systems/cyber-bird"><img src="systems/cyber-bird/preview.jpg" width="400" alt="Cyber Bird design system"></a></p>
 <p><b><a href="systems/cyber-bird">Cyber Bird</a></b> · <sub><code>cyber-bird@1.0.0</code></sub><br>Pixel night arcade: Jersey 10 with a hard black step, one cyan glow, keycaps with a key hint and a Night / Dawn / Day sky switch<br><sub>12 components · 79 tokens · from <a href="pages/cyber-bird-arcade-game-page">Cyber Bird Arcade Game Page</a></sub></p>
-<br>
-
-<p><a href="systems/mistfold"><img src="systems/mistfold/preview.jpg" width="400" alt="Mistfold design system"></a></p>
-<p><b><a href="systems/mistfold">Mistfold</a></b> · <sub><code>mistfold@1.0.0</code></sub><br>An illuminated manuscript for a biology lab: shader-lit blackletter, sage and violet ink on cream, scooped frames ringed in turning colour<br><sub>12 components · 115 tokens · from <a href="pages/blackletter-biology-workbench">Blackletter Biology Workbench</a></sub></p>
 <br>
 
 <p><a href="systems/modelyard"><img src="systems/modelyard/preview.jpg" width="400" alt="Modelyard design system"></a></p>
@@ -1276,6 +1296,10 @@ inlined: no video file, no install. Open `index.html` and press play, or watch t
 Each game is one HTML file with its art, sound and every control inlined: no install, no build
 step. Open `index.html` and play, or play them at [instalanding.ai/games](https://instalanding.ai/games).
 
+<p><a href="games/corgi-pilot-v2"><img src="games/corgi-pilot-v2/preview.jpg" width="400" alt="Corgi Pilot V2"></a></p>
+<p><b><a href="games/corgi-pilot-v2">Corgi Pilot V2</a></b> · <sub>3d flying game</sub><br>A golden-hour 3D flight down a cherry-blossom road: pick one of four astronaut corgis, take the stick of their enamelled toy biplane and fly through all 24 sakura tokens against the clock, past balloons and snowy hills under thick blossom, with your best run remembered<br><sub><a href="games/corgi-pilot-v2/index.html">Code</a> · <a href="https://instalanding.ai/games/corgi-pilot-v2">Play it</a></sub></p>
+<br>
+
 <p><a href="games/the-keeper-below"><img src="games/the-keeper-below/preview.jpg" width="400" alt="The Keeper Below"></a></p>
 <p><b><a href="games/the-keeper-below">The Keeper Below</a></b> · <sub>exploration game</sub><br>A quiet pixel-art descent in a raycast 3D dungeon: walk a caped wanderer with a swinging lantern down through torchlit stone halls, gather the embers glowing in the dark, and reach the old skull that keeps the bottom, whose words change with how many embers you carried, with a minimap of where you've been and your time kept<br><sub>Canvas 2D raycaster with per-pixel lantern and torch light · pixel-art sprites · procedural Web Audio · no libraries · 7 controls · <a href="https://instalanding.ai/games/the-keeper-below">Play it live</a> · <a href="games/the-keeper-below/index.html">Code</a></sub></p>
 <br>
@@ -1294,10 +1318,6 @@ step. Open `index.html` and play, or play them at [instalanding.ai/games](https:
 
 <p><a href="games/night-house"><img src="games/night-house/preview.jpg" width="400" alt="Night House: Orb Hunt"></a></p>
 <p><b><a href="games/night-house">Night House: Orb Hunt</a></b> · <sub>exploration game</sub><br>A cosy night-time explore in a cutaway CSS 3D house: walk a rigged cartoon hero through the living room, kitchen, bedroom and garden, with a follow camera that tilts toward your pointer, fireflies, a glowing pool and lamps, and eight floating orbs to find<br><sub>HTML + CSS 3D transforms · decoded Rive character on WebGL · procedural walk cycle · no libraries · 5 controls · <a href="https://instalanding.ai/games/night-house">Play it live</a> · <a href="games/night-house/index.html">Code</a></sub></p>
-<br>
-
-<p><a href="games/corgi-pilot"><img src="games/corgi-pilot/preview.jpg" width="400" alt="Corgi Pilot"></a></p>
-<p><b><a href="games/corgi-pilot">Corgi Pilot</a></b> · <sub>3d flying game</sub><br>A cosy 3D flight down a low-poly cherry-blossom road: pick one of four corgi pilots, take the stick of their toy biplane and fly through all 24 glowing petals against the clock, with swaying trees, falling blossom, smoke puffs, a tilt-shift diorama look and your best run remembered<br><sub>HTML + CSS + three.js 0.170 (WebGL) · bloom + tilt-shift · Web Audio · everything generated in code · 9 controls · <a href="https://instalanding.ai/games/corgi-pilot">Play it live</a> · <a href="games/corgi-pilot/index.html">Code</a></sub></p>
 <br>
 
 <p><a href="games/lighthouse"><img src="games/lighthouse/preview.jpg" width="400" alt="Lighthouse: Pack the Island"></a></p>

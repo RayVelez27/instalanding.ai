@@ -1,0 +1,89 @@
+/* InstaLanding design system · Mistfold V2 · mistfold-v2@2.0.0
+   Extracted from https://instalanding.ai/demos/mistfold-biology-workbench-v2.html
+   Fonts (Google Fonts): UnifrakturMaguntia (display), Fanwood Text 400 + italic (text), Cinzel (numerals), JetBrains Mono (code) */
+:root {
+  /* Color · paper & ink */
+  --mf-paper: #FFFDFA;
+  --mf-soft: #F5F6EE;
+  --mf-mist: #EFF0E8;
+  --mf-ink: #202024;
+  --mf-ink-soft: #5E6069;
+  --mf-line: #EBEBEB;
+
+  /* Color · cell green */
+  --mf-green: #588800;
+  --mf-green-deep: #2D4508;
+  --mf-green-pale: #CFE39F;
+  --mf-on-green: #FFFFFF;
+  --mf-on-deep: #FFFAF5;
+  --mf-culture: #DFE4CD;
+
+  /* Color · code */
+  --mf-code-ink: #2B3A12;
+  --mf-code-comment: #73766A;
+  --mf-code-string: #8A6A1E;
+
+  /* Color · beads */
+  --mf-bead: radial-gradient(circle at 34% 28%, #E4F5A6 0, #7FB01C 34%, #335200 78%, #6D9A1A 100%);
+  --mf-bead-ivory: radial-gradient(circle at 34% 28%, #FFFFFF 0, #E6E3D2 38%, #85836C 80%, #C9C6AE 100%);
+  --mf-bead-off: radial-gradient(circle at 34% 28%, #FFFFFF 0, #ECEBDD 45%, #C0BFA9 82%, #E0DFCE 100%);
+  --mf-bead-lit: radial-gradient(circle at 34% 28%, #FFFFFF 0, #F4FFD0 22%, #B9DD4E 55%, #5F8A0A 100%);
+
+  /* Type · families */
+  --mf-font-display: "UnifrakturMaguntia", serif;
+  --mf-font-text: "Fanwood Text", Georgia, serif;
+  --mf-font-numeral: "Cinzel", serif;
+  --mf-font-mono: "JetBrains Mono", monospace;
+
+  /* Type · scale */
+  --mf-display: clamp(64px, 7.3vw, 104px);
+  --mf-title-lg: clamp(48px, 5.5vw, 78px);
+  --mf-title: clamp(36px, 3.8vw, 54px);
+  --mf-name: 34px;
+  --mf-name-sm: 28px;
+  --mf-numeral: 62px;
+  --mf-quote: clamp(25px, 2.2vw, 31px);
+  --mf-lead: 27px;
+  --mf-item: 21px;
+  --mf-text: 18px;
+  --mf-small: 16.5px;
+  --mf-label: 14.5px;
+  --mf-code: 14.5px;
+  --mf-label-tracking: 1.1px;
+
+  /* Shape · radii */
+  --mf-radius-pill: 99px;
+  --mf-radius-bead: 50%;
+  --mf-radius: 0px;
+
+  /* Shape · borders and sizes */
+  --mf-hair: 1px;
+  --mf-spine: 3px;
+  --mf-control: 42px;
+  --mf-round: 40px;
+  --mf-bead-size: 12px;
+
+  /* Depth · shadows and gloss */
+  --mf-shadow-bead: 0 1px 2px #1F300047;
+  --mf-shadow-card: 0 20px 45px #0000001A, 0 82px 82px #00000017, 0 184px 111px #0000000D;
+  --mf-gloss: radial-gradient(circle at 32% 24%, #FFFFFFB0 0, #FFFFFF38 24%, transparent 46%), radial-gradient(circle at 50% 120%, #FFFFFF50 0, transparent 42%);
+  --mf-gloss-shadow: inset 0 -5px 9px #0000001F, inset 0 1px 1px #FFFFFF80;
+  --mf-round-shadow: inset 0 -5px 9px #4A5A1E1F, inset 0 1px 1px #FFFFFF, 0 2px 5px #2B3A0A14;
+
+  /* Motion · easing */
+  --mf-ease: cubic-bezier(.22, .8, .26, 1);
+
+  /* Motion · durations */
+  --mf-dur: .3s;
+  --mf-dur-fill: .55s;
+  --mf-dur-reveal: .8s;
+  --mf-dur-trace: 7s;
+  --mf-dur-marquee: 60s;
+
+  /* Space · layout */
+  --mf-gutter: clamp(16px, 3.4vw, 48px);
+  --mf-section-y: clamp(64px, 8.4vw, 120px);
+  --mf-gap: 20px;
+  --mf-card-pad: 32px;
+  --mf-head-gap: 72px;
+}
