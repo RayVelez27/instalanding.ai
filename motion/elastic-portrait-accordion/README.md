@@ -47,5 +47,5 @@ team and speaker pages, portfolio and editorial galleries, product or plan picke
 
 - [Maasai-Inspired Event Landing Page](../../pages/maasai-inspired-event-landing-page)
 - [Generative Editorial Product Page](../../pages/generative-editorial-product-page)
-- [Peptide Skincare Store Landing Page](../../pages/peptide-skincare-store-landing-page)
+- [Peptide Skincare Store Landing Page V2](../../pages/peptide-skincare-store-landing-page-v2)
 - [Social Work Agent Swarm Landing Page V2](../../pages/social-work-agent-swarm-landing-page-v2)

@@ -43,6 +43,14 @@ Browse them live at **[instalanding.ai/pages](https://instalanding.ai/pages)**, 
 <!-- NEW-DROPS:START -->
 **Updated Jan 1, 2027 · 106 pages · 42 design systems · 18 motion studies · 11 components · 12 videos · 9 games · 7 icon sets · 18 products.** Everything new lands here first: pages, design systems, motion studies, components, videos, games, icons and products. Each one is also listed in its own section below.
 
+<p><a href="pages/nota-wearable-ai-page-v2"><img src="pages/nota-wearable-ai-page-v2/preview.jpg" width="400" alt="NOTA Wearable AI Page V2"></a></p>
+<p><b><a href="pages/nota-wearable-ai-page-v2">NOTA Wearable AI Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A titanium AI wearable presented as a moulded instrument: a live device with a knurled crown, sliding switches and an L-shaped glass display you can hold to ask, over a dark circuit-board window<br><sub><a href="pages/nota-wearable-ai-page-v2/index.html">Code</a> · <a href="pages/nota-wearable-ai-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/nota-wearable-v2.html">Live demo</a></sub></p>
+<br>
+
+<p><a href="pages/peptide-skincare-store-landing-page-v2"><img src="pages/peptide-skincare-store-landing-page-v2/preview.jpg" width="400" alt="Peptide Skincare Store Landing Page V2"></a></p>
+<p><b><a href="pages/peptide-skincare-store-landing-page-v2">Peptide Skincare Store Landing Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>A cream peptide skincare store built like a piece of furniture: fluted timber walls, granite shelves, a marble ingredient table and glass bottles that slosh, all of it drawn in code<br><sub><a href="pages/peptide-skincare-store-landing-page-v2/index.html">Code</a> · <a href="pages/peptide-skincare-store-landing-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/cosmos-peptides-v2.html">Live demo</a></sub></p>
+<br>
+
 <p><a href="pages/retro-messenger-agent-page-v2"><img src="pages/retro-messenger-agent-page-v2/preview.jpg" width="400" alt="Retro Messenger Agent Page V2"></a></p>
 <p><b><a href="pages/retro-messenger-agent-page-v2">Retro Messenger Agent Page V2</a></b> · <sub>PAGE · Jan 1, 2027</sub><br>An AI agent as your old instant-messenger buddy, rebuilt in glossy inflated plastic: puffed-up lettering, gel buttons, vinyl window frames and a chat window that really plans and runs tasks<br><sub><a href="pages/retro-messenger-agent-page-v2/index.html">Code</a> · <a href="pages/retro-messenger-agent-page-v2/PROMPT.md">Prompt</a> · <a href="https://instalanding.ai/demos/hollr-messenger-v2.html">Live demo</a></sub></p>
 <br>
@@ -525,6 +533,14 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 ## The pages
 
 <!-- PAGES:START -->
+<p><a href="pages/nota-wearable-ai-page-v2"><img src="pages/nota-wearable-ai-page-v2/preview.jpg" width="400" alt="NOTA Wearable AI Page V2"></a></p>
+<p><b><a href="pages/nota-wearable-ai-page-v2">NOTA Wearable AI Page V2</a></b><br>A titanium AI wearable presented as a moulded instrument: a live device with a knurled crown, sliding switches and an L-shaped glass display you can hold to ask, over a dark circuit-board window<br><sub>light · skeuomorphic · interactive · hardware</sub></p>
+<br>
+
+<p><a href="pages/peptide-skincare-store-landing-page-v2"><img src="pages/peptide-skincare-store-landing-page-v2/preview.jpg" width="400" alt="Peptide Skincare Store Landing Page V2"></a></p>
+<p><b><a href="pages/peptide-skincare-store-landing-page-v2">Peptide Skincare Store Landing Page V2</a></b><br>A cream peptide skincare store built like a piece of furniture: fluted timber walls, granite shelves, a marble ingredient table and glass bottles that slosh, all of it drawn in code<br><sub>light · warm · premium · skeuomorphic</sub></p>
+<br>
+
 <p><a href="pages/retro-messenger-agent-page-v2"><img src="pages/retro-messenger-agent-page-v2/preview.jpg" width="400" alt="Retro Messenger Agent Page V2"></a></p>
 <p><b><a href="pages/retro-messenger-agent-page-v2">Retro Messenger Agent Page V2</a></b><br>An AI agent as your old instant-messenger buddy, rebuilt in glossy inflated plastic: puffed-up lettering, gel buttons, vinyl window frames and a chat window that really plans and runs tasks<br><sub>dark · y2k · inflated-3d · skeuomorphic</sub></p>
 <br>
@@ -769,10 +785,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 <p><b><a href="pages/hearthly-ai-home-care-page">Hearthly AI Home Care Page</a></b><br>A warm, illustrated page for an AI home assistant, with a floating collage of glossy home-system cards that floods open into a night scene of the house<br><sub>light · illustrated · svg · gsap</sub></p>
 <br>
 
-<p><a href="pages/nota-wearable-ai-page"><img src="pages/nota-wearable-ai-page/preview.jpg" width="400" alt="NOTA Wearable AI Page"></a></p>
-<p><b><a href="pages/nota-wearable-ai-page">NOTA Wearable AI Page</a></b><br>A quiet-luxury catalogue for a titanium AI wearable, with a live device in the hero you can hold to ask, turn by the crown and mute with the mic switch<br><sub>light · skeuomorphic · interactive · hardware</sub></p>
-<br>
-
 <p><a href="pages/mirai-ai-companion-page"><img src="pages/mirai-ai-companion-page/preview.jpg" width="400" alt="Mirai AI Companion Page"></a></p>
 <p><b><a href="pages/mirai-ai-companion-page">Mirai AI Companion Page</a></b><br>A purple, mint and charcoal page for an AI companion, with an illustrated character who peeks over giant type, follows your cursor, blinks and frowns when you poke her<br><sub>dark · illustrated · svg · character</sub></p>
 <br>
@@ -831,10 +843,6 @@ at [instalanding.ai/llms.txt](https://instalanding.ai/llms.txt),
 
 <p><a href="pages/game-dev-agent-landing-page"><img src="pages/game-dev-agent-landing-page/preview.jpg" width="400" alt="Game Dev Agent Landing Page"></a></p>
 <p><b><a href="pages/game-dev-agent-landing-page">Game Dev Agent Landing Page</a></b><br>An AI agent for game studios whose hero is a playable three.js diorama of a corgi-piloted toy biplane flying a low-poly cherry-blossom road<br><sub>light · playful · three.js · low-poly</sub></p>
-<br>
-
-<p><a href="pages/peptide-skincare-store-landing-page"><img src="pages/peptide-skincare-store-landing-page/preview.jpg" width="400" alt="Peptide Skincare Store Landing Page"></a></p>
-<p><b><a href="pages/peptide-skincare-store-landing-page">Peptide Skincare Store Landing Page</a></b><br>A warm, cream-toned peptide skincare store whose hero is a spinning sphere of code-drawn product tiles behind a glass search bar that types its own queries<br><sub>light · warm · premium · glassmorphism</sub></p>
 <br>
 
 <p><a href="pages/ai-work-assistant-chat-landing-page"><img src="pages/ai-work-assistant-chat-landing-page/preview.jpg" width="400" alt="AI Work Assistant Chat Landing Page"></a></p>

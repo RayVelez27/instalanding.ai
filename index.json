@@ -5,6 +5,132 @@
   "count": 106,
   "pages": [
     {
+      "slug": "nota-wearable-ai-page-v2",
+      "title": "NOTA Wearable AI Page V2",
+      "description": "A titanium AI wearable presented as a moulded instrument: a live device with a knurled crown, sliding switches and an L-shaped glass display you can hold to ask, over a dark circuit-board window",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "hardware and wearable launches",
+        "AI devices and gadgets",
+        "premium product catalogues",
+        "privacy-first products"
+      ],
+      "style": [
+        "light",
+        "skeuomorphic",
+        "interactive",
+        "hardware",
+        "industrial",
+        "svg"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "stats",
+        "how-it-works",
+        "anatomy",
+        "privacy",
+        "modes",
+        "build",
+        "specs",
+        "order",
+        "footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [
+          "Archivo",
+          "Instrument Sans",
+          "JetBrains Mono",
+          "Noto Sans JP"
+        ],
+        "features": [
+          "canvas-2d",
+          "inline-svg",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Device-1” by Diamonddogkz",
+          "href": "https://sketchfab.com/3d-models/device-1-e0f7b1fe588a42f4afc76d944dda99cd",
+          "note": "The 3D model (CC BY 4.0) whose materials inspired the device. No model data or textures are used"
+        }
+      ],
+      "files": {
+        "html": "pages/nota-wearable-ai-page-v2/index.html",
+        "prompt": "pages/nota-wearable-ai-page-v2/PROMPT.md",
+        "preview": "pages/nota-wearable-ai-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/nota-wearable-v2.html",
+      "page": "https://instalanding.ai/prompt/nota-wearable-ai-page-v2"
+    },
+    {
+      "slug": "peptide-skincare-store-landing-page-v2",
+      "title": "Peptide Skincare Store Landing Page V2",
+      "description": "A cream peptide skincare store built like a piece of furniture: fluted timber walls, granite shelves, a marble ingredient table and glass bottles that slosh, all of it drawn in code",
+      "category": "web",
+      "theme": "light",
+      "added": "Jan 1, 2027",
+      "bestFor": [
+        "skincare and beauty brands",
+        "DTC ecommerce stores",
+        "ingredient-led or science-backed products",
+        "furniture, interiors and homeware"
+      ],
+      "style": [
+        "light",
+        "warm",
+        "premium",
+        "skeuomorphic",
+        "svg",
+        "generative",
+        "gsap"
+      ],
+      "sections": [
+        "nav",
+        "hero",
+        "ticker",
+        "how-it-works",
+        "formulas",
+        "dose-lab",
+        "ingredients",
+        "routine",
+        "journal-footer"
+      ],
+      "stack": {
+        "format": "single-file-html",
+        "buildStep": false,
+        "libraries": [],
+        "fonts": [],
+        "features": [
+          "inline-svg",
+          "inlined-fonts",
+          "inlined-images",
+          "reduced-motion"
+        ]
+      },
+      "credits": [
+        {
+          "label": "“Tv Unit” by projectkaizen",
+          "href": "https://sketchfab.com/project_kaizen",
+          "note": "The 3D model (CC BY 4.0) whose shelves, slats and materials inspired the page. No model data is used"
+        }
+      ],
+      "files": {
+        "html": "pages/peptide-skincare-store-landing-page-v2/index.html",
+        "prompt": "pages/peptide-skincare-store-landing-page-v2/PROMPT.md",
+        "preview": "pages/peptide-skincare-store-landing-page-v2/preview.jpg"
+      },
+      "liveDemo": "https://instalanding.ai/demos/cosmos-peptides-v2.html",
+      "page": "https://instalanding.ai/prompt/peptide-skincare-store-landing-page-v2"
+    },
+    {
       "slug": "retro-messenger-agent-page-v2",
       "title": "Retro Messenger Agent Page V2",
       "description": "An AI agent as your old instant-messenger buddy, rebuilt in glossy inflated plastic: puffed-up lettering, gel buttons, vinyl window frames and a chat window that really plans and runs tasks",
@@ -3777,66 +3903,6 @@
       "page": "https://instalanding.ai/prompt/hearthly-ai-home-care-page"
     },
     {
-      "slug": "nota-wearable-ai-page",
-      "title": "NOTA Wearable AI Page",
-      "description": "A quiet-luxury catalogue for a titanium AI wearable, with a live device in the hero you can hold to ask, turn by the crown and mute with the mic switch",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 22, 2026",
-      "bestFor": [
-        "hardware and wearable launches",
-        "AI devices and gadgets",
-        "premium product catalogues",
-        "privacy-first products"
-      ],
-      "style": [
-        "light",
-        "skeuomorphic",
-        "interactive",
-        "hardware",
-        "editorial",
-        "svg"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "stats",
-        "how-it-works",
-        "anatomy",
-        "privacy",
-        "modes",
-        "build",
-        "specs",
-        "order",
-        "footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [],
-        "fonts": [
-          "Archivo",
-          "Instrument Sans",
-          "JetBrains Mono",
-          "Noto Sans JP"
-        ],
-        "features": [
-          "canvas-2d",
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/nota-wearable-ai-page/index.html",
-        "prompt": "pages/nota-wearable-ai-page/PROMPT.md",
-        "preview": "pages/nota-wearable-ai-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/nota-wearable.html",
-      "page": "https://instalanding.ai/prompt/nota-wearable-ai-page"
-    },
-    {
       "slug": "mirai-ai-companion-page",
       "title": "Mirai AI Companion Page",
       "description": "A purple, mint and charcoal page for an AI companion, with an illustrated character who peeks over giant type, follows your cursor, blinks and frowns when you poke her",
@@ -4860,69 +4926,6 @@
       },
       "liveDemo": "https://instalanding.ai/demos/tidewell-ai-for-work.html",
       "page": "https://instalanding.ai/prompt/ai-work-assistant-chat-landing-page"
-    },
-    {
-      "slug": "peptide-skincare-store-landing-page",
-      "title": "Peptide Skincare Store Landing Page",
-      "description": "A warm, cream-toned peptide skincare store whose hero is a spinning sphere of code-drawn product tiles behind a glass search bar that types its own queries",
-      "category": "web",
-      "theme": "light",
-      "added": "Oct 17, 2026",
-      "bestFor": [
-        "skincare and beauty brands",
-        "DTC ecommerce stores",
-        "ingredient-led or science-backed products",
-        "product catalogs with filters"
-      ],
-      "style": [
-        "light",
-        "warm",
-        "premium",
-        "glassmorphism",
-        "svg",
-        "generative",
-        "gsap"
-      ],
-      "sections": [
-        "nav",
-        "hero",
-        "ticker",
-        "how-it-works",
-        "formulas",
-        "dose-lab",
-        "ingredients",
-        "routine",
-        "journal-footer"
-      ],
-      "stack": {
-        "format": "single-file-html",
-        "buildStep": false,
-        "libraries": [
-          {
-            "name": "gsap",
-            "version": "3.12.5",
-            "cdn": "cdnjs"
-          }
-        ],
-        "fonts": [
-          "Wix Madefor Display",
-          "Wix Madefor Text",
-          "IBM Plex Mono"
-        ],
-        "features": [
-          "inline-svg",
-          "inlined-images",
-          "reduced-motion"
-        ]
-      },
-      "credits": [],
-      "files": {
-        "html": "pages/peptide-skincare-store-landing-page/index.html",
-        "prompt": "pages/peptide-skincare-store-landing-page/PROMPT.md",
-        "preview": "pages/peptide-skincare-store-landing-page/preview.jpg"
-      },
-      "liveDemo": "https://instalanding.ai/demos/cosmos-peptides.html",
-      "page": "https://instalanding.ai/prompt/peptide-skincare-store-landing-page"
     },
     {
       "slug": "hazard-terminal-security-page",

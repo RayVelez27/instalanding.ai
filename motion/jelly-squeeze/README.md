@@ -46,7 +46,7 @@ playful product heroes, loading and empty states, toy-like onboarding moments, f
 
 ## Pairs with
 
-- [Peptide Skincare Store Landing Page](../../pages/peptide-skincare-store-landing-page)
+- [Peptide Skincare Store Landing Page V2](../../pages/peptide-skincare-store-landing-page-v2)
 - [Fullday AI Money Agent Page](../../pages/fullday-ai-money-agent-page)
 - [Fortix AI Money Copilot App Page](../../pages/fortix-ai-money-copilot-app-page)
 - [Generative Editorial Product Page](../../pages/generative-editorial-product-page)
